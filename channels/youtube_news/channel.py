@@ -655,8 +655,8 @@ def run(dry_run: bool = False, max_stories: int = 4) -> list[dict[str, str]]:
             "title": script["title"],
             "format": chosen_format,
             "layout": chosen_layout,
-            "playlist": script["playlist"],
-            "pinned_comment": script["pinned_comment"],
+            "playlist": script.get("playlist", ""),
+            "pinned_comment": script.get("pinned_comment", ""),
         }
         results.append(payload)
 
