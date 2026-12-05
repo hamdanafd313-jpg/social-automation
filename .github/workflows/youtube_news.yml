@@ -10,6 +10,11 @@ on:
         type: boolean
         required: false
         default: true
+      max_items:
+        description: "Optional max stories to process (blank uses config default)"
+        type: string
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -61,11 +66,14 @@ jobs:
 
       - name: Run YouTube News pipeline
         run: |
+          ARGS=""
           if [ "$DRY_RUN" = "true" ]; then
-            python -m channels.youtube_news.run --dry-run
-          else
-            python -m channels.youtube_news.run
+            ARGS="$ARGS --dry-run"
           fi
+          if [ -n "${{ inputs.max_items }}" ]; then
+            ARGS="$ARGS --max-stories ${{ inputs.max_items }}"
+          fi
+          python -m channels.youtube_news.run $ARGS
 
       - name: Commit updated state
         run: |

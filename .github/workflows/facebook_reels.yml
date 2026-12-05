@@ -10,6 +10,11 @@ on:
         type: boolean
         required: false
         default: true
+      max_items:
+        description: "Optional max topics to process (blank uses config default)"
+        type: string
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -61,11 +66,14 @@ jobs:
 
       - name: Run Facebook Reels pipeline
         run: |
+          ARGS=""
           if [ "$DRY_RUN" = "true" ]; then
-            python -m channels.facebook_reels.run --dry-run
-          else
-            python -m channels.facebook_reels.run
+            ARGS="$ARGS --dry-run"
           fi
+          if [ -n "${{ inputs.max_items }}" ]; then
+            ARGS="$ARGS --max-topics ${{ inputs.max_items }}"
+          fi
+          python -m channels.facebook_reels.run $ARGS
 
       - name: Commit updated state
         run: |
