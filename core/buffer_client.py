@@ -1,4 +1,4 @@
-"""Buffer Free API client with quota and queue-size enforcement."""
+"""Buffer GraphQL API client (https://api.buffer.com) with quota and queue-size enforcement."""
 
 from __future__ import annotations
 
@@ -17,12 +17,72 @@ load_dotenv()
 
 logger = logging.getLogger(__name__)
 
-BUFFER_API_BASE = "https://api.bufferapp.com/1"
+BUFFER_GRAPHQL_URL = "https://api.buffer.com"
 MAX_QUEUE_SIZE = 10
+
+QUERY_ORGANIZATIONS = """
+query GetOrganizations {
+  account {
+    organizations {
+      id
+      name
+    }
+  }
+}
+"""
+
+QUERY_CHANNELS = """
+query GetChannels($organizationId: OrganizationId!) {
+  channels(input: { organizationId: $organizationId }) {
+    id
+    name
+    service
+  }
+}
+"""
+
+QUERY_SCHEDULED_POSTS = """
+query GetScheduledPosts($organizationId: OrganizationId!, $channelIds: [ChannelId!]) {
+  posts(
+    input: {
+      organizationId: $organizationId
+      filter: { status: [scheduled], channelIds: $channelIds }
+    }
+  ) {
+    edges {
+      node {
+        id
+      }
+    }
+  }
+}
+"""
+
+MUTATION_CREATE_POST = """
+mutation CreatePost($input: CreatePostInput!) {
+  createPost(input: $input) {
+    ... on PostActionSuccess {
+      post {
+        id
+        text
+        dueAt
+        status
+      }
+    }
+    ... on MutationError {
+      message
+    }
+  }
+}
+"""
+
+
+class BufferAPIError(RuntimeError):
+    """Raised when the Buffer GraphQL API returns an error."""
 
 
 class BufferClient:
-    """Client for Buffer's Free API respecting monthly and queue limits."""
+    """Client for Buffer's GraphQL API respecting monthly and queue limits."""
 
     def __init__(
         self,
@@ -39,49 +99,67 @@ class BufferClient:
         self.max_queue_size = max_queue_size
         self.max_retries = max_retries
         self.backoff_base = backoff_base
+        self._org_id_cache: str | None = None
 
-    def _request(
-        self,
-        method: str,
-        endpoint: str,
-        *,
-        params: dict[str, Any] | None = None,
-        data: dict[str, Any] | None = None,
-    ) -> Any:
-        url = f"{BUFFER_API_BASE}{endpoint}"
-        query = dict(params or {})
-        query["access_token"] = self.token
+    def _graphql(self, query: str, variables: dict[str, Any] | None = None) -> dict[str, Any]:
+        headers = {
+            "Authorization": f"Bearer {self.token}",
+            "Content-Type": "application/json",
+        }
+        payload: dict[str, Any] = {"query": query}
+        if variables is not None:
+            payload["variables"] = variables
 
         for attempt in range(self.max_retries):
             require_quota(cost=1, path=self.quota_path)
-            resp = requests.request(method, url, params=query, data=data, timeout=30)
+            resp = requests.post(
+                BUFFER_GRAPHQL_URL,
+                headers=headers,
+                json=payload,
+                timeout=30,
+            )
             record_request(cost=1, path=self.quota_path)
 
             if resp.status_code in (429, 500, 502, 503, 504) and attempt < self.max_retries - 1:
                 wait_s = self.backoff_base ** attempt
-                logger.warning("Buffer API %s returned %s; retrying in %.1fs", endpoint, resp.status_code, wait_s)
+                logger.warning("Buffer API returned %s; retrying in %.1fs", resp.status_code, wait_s)
                 time.sleep(wait_s)
                 continue
 
             resp.raise_for_status()
-            return resp.json()
+            body = resp.json()
+            if body.get("errors"):
+                raise BufferAPIError(f"Buffer GraphQL error: {body['errors']}")
+            return body.get("data", {})
 
-        raise RuntimeError(f"Buffer API request failed after {self.max_retries} attempts: {endpoint}")
+        raise RuntimeError(f"Buffer API request failed after {self.max_retries} attempts.")
+
+    def _get_organization_id(self) -> str:
+        if self._org_id_cache:
+            return self._org_id_cache
+        data = self._graphql(QUERY_ORGANIZATIONS)
+        orgs = data.get("account", {}).get("organizations", [])
+        if not orgs:
+            raise BufferAPIError("No Buffer organizations found for this account.")
+        self._org_id_cache = str(orgs[0]["id"])
+        return self._org_id_cache
 
     def list_channels(self) -> list[dict[str, Any]]:
-        """List connected Buffer profiles/channels."""
-        result = self._request("GET", "/profiles.json")
-        return result if isinstance(result, list) else []
+        """List connected Buffer channels with id, name, and service."""
+        org_id = self._get_organization_id()
+        data = self._graphql(QUERY_CHANNELS, {"organizationId": org_id})
+        channels = data.get("channels", [])
+        return channels if isinstance(channels, list) else []
 
     def count_queued_posts(self, profile_id: str) -> int:
-        """Return the number of pending/queued posts for a Buffer profile."""
-        data = self._request("GET", f"/profiles/{profile_id}/updates/pending.json")
-        if isinstance(data, dict):
-            if "total" in data:
-                return int(data["total"])
-            updates = data.get("updates", [])
-            return len(updates) if isinstance(updates, list) else 0
-        return 0
+        """Return the number of scheduled/queued posts for a Buffer channel."""
+        org_id = self._get_organization_id()
+        data = self._graphql(
+            QUERY_SCHEDULED_POSTS,
+            {"organizationId": org_id, "channelIds": [profile_id]},
+        )
+        edges = data.get("posts", {}).get("edges", [])
+        return len(edges) if isinstance(edges, list) else 0
 
     def publish_video(
         self,
@@ -91,11 +169,11 @@ class BufferClient:
         title: str = "",
         now: bool = False,
     ) -> dict[str, Any]:
-        """Queue or publish a video to a Buffer profile, skipping if queue is full."""
+        """Queue or publish a video to a Buffer channel, skipping if queue is full."""
         queued = self.count_queued_posts(profile_id)
         if queued >= self.max_queue_size:
             logger.warning(
-                "Skipping Buffer post for profile %s: queue full (%d/%d).",
+                "Skipping Buffer post for channel %s: queue full (%d/%d).",
                 profile_id,
                 queued,
                 self.max_queue_size,
@@ -107,15 +185,20 @@ class BufferClient:
                 "max_queue_size": self.max_queue_size,
             }
 
-        payload: dict[str, Any] = {
-            "profile_ids[]": profile_id,
-            "text": caption,
-            "media[video]": video_url,
-            "now": "true" if now else "false",
-        }
+        video_asset: dict[str, Any] = {"url": video_url}
         if title:
-            payload["media[title]"] = title
+            video_asset["metadata"] = {"title": title}
 
-        result = self._request("POST", "/updates/create.json", data=payload)
-        logger.info("Scheduled video on Buffer profile %s.", profile_id)
+        post_input: dict[str, Any] = {
+            "channelId": profile_id,
+            "text": caption,
+            "schedulingType": "automatic",
+            "mode": "shareNow" if now else "addToQueue",
+            "assets": [{"video": video_asset}],
+        }
+        data = self._graphql(MUTATION_CREATE_POST, {"input": post_input})
+        result = data.get("createPost", {})
+        if "message" in result:
+            raise BufferAPIError(f"Buffer createPost failed: {result['message']}")
+        logger.info("Scheduled video on Buffer channel %s.", profile_id)
         return result

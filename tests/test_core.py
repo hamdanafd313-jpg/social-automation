@@ -180,12 +180,18 @@ def test_buffer_client_respects_queue_limit(tmp_path: Path) -> None:
     qfile = tmp_path / "quota.json"
     client = BufferClient(token="fake-token", quota_path=qfile)
 
+    org_resp = MagicMock()
+    org_resp.status_code = 200
+    org_resp.json.return_value = {"data": {"account": {"organizations": [{"id": "org1", "name": "Main"}]}}}
+
     full_resp = MagicMock()
     full_resp.status_code = 200
-    full_resp.json.return_value = {"total": 10}
+    full_resp.json.return_value = {
+        "data": {"posts": {"edges": [{"node": {"id": f"p{i}"}} for i in range(10)]}}
+    }
 
-    with patch("core.buffer_client.requests.request", return_value=full_resp) as mock_req:
+    with patch("core.buffer_client.requests.post", side_effect=[org_resp, full_resp]) as mock_post:
         res = client.publish_video("prof123", "https://example.com/v.mp4", "Caption")
         assert res["skipped"] is True
         assert res["reason"] == "queue_full"
-        assert mock_req.call_count == 1
+        assert mock_post.call_count == 2
