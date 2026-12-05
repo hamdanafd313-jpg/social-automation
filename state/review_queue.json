@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:massacre",
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "Al Jazeera English",
+      "DW",
+      "France 24",
+      "The Guardian"
+    ],
+    "queued_at": "2026-12-05T20:20:09.093049+00:00"
+  }
+]
