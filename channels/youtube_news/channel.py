@@ -1,4 +1,4 @@
-"""YouTube AI News Shorts pipeline."""
+"""YouTube International & Pakistan News Shorts pipeline with 2-source verification gate."""
 
 from __future__ import annotations
 
@@ -40,6 +40,11 @@ OUTPUT_DIR = Path("output/youtube_news")
 BLOCKLIST_KEYWORDS = (
     "graphic violence",
     "unconfirmed deaths",
+    "child victim",
+    "child victims",
+    "children killed",
+    "children injured",
+    "minor killed",
     "beheading",
     "decapitation",
     "massacre",
@@ -49,6 +54,16 @@ BLOCKLIST_KEYWORDS = (
     "torture",
     "sexual assault",
     "mutilation",
+)
+
+OPINION_OR_RUMOUR_PATTERNS = (
+    r"\bopinion\b",
+    r"\beditorial\b",
+    r"\bcommentary\b",
+    r"\bsatire\b",
+    r"\bparody\b",
+    r"\brumou?r\b",
+    r"\bop-ed\b",
 )
 
 STOPWORDS = {
@@ -157,7 +172,8 @@ def poll_feeds(
                 {
                     "id": item_hash,
                     "source": src.get("name", "Unknown"),
-                    "category": src.get("category", "general"),
+                    "category": src.get("category", "international"),
+                    "trust_level": src.get("trust_level", "high"),
                     "title": str(entry.get("title", "")).strip(),
                     "link": str(entry.get("link", "")).strip(),
                     "summary": re.sub(r"<[^>]+>", " ", str(entry.get("summary", ""))).strip(),
@@ -174,7 +190,7 @@ def _tokenize(text: str) -> set[str]:
 
 def cluster_stories(
     items: list[dict[str, Any]],
-    similarity_threshold: float = 0.35,
+    similarity_threshold: float = 0.30,
 ) -> list[list[dict[str, Any]]]:
     """Group duplicate stories from different outlets into clusters."""
     clusters: list[list[dict[str, Any]]] = []
@@ -229,7 +245,75 @@ def matches_blocklist(
     return None
 
 
-def fetch_article_text(url: str, max_chars: int = 4000) -> str:
+def is_opinion_or_rumour(text: str) -> bool:
+    """Return True if the text looks like opinion, editorial, satire, or rumour."""
+    lowered = text.lower()
+    return any(re.search(pat, lowered) for pat in OPINION_OR_RUMOUR_PATTERNS)
+
+
+def resolve_conflicting_numbers(texts: list[str]) -> int | None:
+    """Extract casualty/incident counts across sources and return the lowest if they differ."""
+    counts: list[int] = []
+    pattern = re.compile(r"\b(\d{1,5})\s+(?:people\s+)?(?:killed|dead|deaths|injured|wounded)\b", re.I)
+    for t in texts:
+        for match in pattern.findall(t):
+            try:
+                counts.append(int(match))
+            except ValueError:
+                continue
+    if len(set(counts)) > 1:
+        return min(counts)
+    return None
+
+
+def verify_cluster(cluster: list[dict[str, Any]]) -> tuple[bool, str]:
+    """Enforce the 2-source verification gate, rumour filter, and blocklist check."""
+    unique_outlets = {item["source"] for item in cluster}
+    if len(unique_outlets) < 2:
+        return False, "single_source"
+
+    combined_text = " ".join(f"{i['title']} {i.get('summary', '')}" for i in cluster)
+    blocked_kw = matches_blocklist(combined_text)
+    if blocked_kw:
+        return False, f"blocklist:{blocked_kw}"
+
+    if is_opinion_or_rumour(combined_text):
+        return False, "opinion_or_rumour"
+
+    return True, "verified"
+
+
+def check_for_story_update(
+    cluster: list[dict[str, Any]],
+    published_history: list[dict[str, Any]],
+    similarity_threshold: float = 0.45,
+) -> dict[str, Any] | None:
+    """Detect if a cluster is an update to an already-published story."""
+    cluster_tokens = _tokenize(" ".join(i["title"] for i in cluster))
+    if not cluster_tokens:
+        return None
+
+    for prev in published_history:
+        prev_tokens = _tokenize(str(prev.get("title", "")))
+        if not prev_tokens:
+            continue
+        sim = len(cluster_tokens & prev_tokens) / len(cluster_tokens | prev_tokens)
+        if sim >= similarity_threshold:
+            return prev
+    return None
+
+
+def count_posts_today(published_history: list[dict[str, Any]], now: datetime | None = None) -> int:
+    """Count how many videos were published today (UTC)."""
+    today = (now or datetime.now(timezone.utc)).strftime("%Y-%m-%d")
+    return sum(
+        1
+        for entry in published_history
+        if str(entry.get("published_at", "")).startswith(today)
+    )
+
+
+def fetch_article_text(url: str, max_chars: int = 3500) -> str:
     """Fetch and extract readable paragraph text from an article URL."""
     if not url:
         return ""
@@ -249,42 +333,71 @@ def fetch_article_text(url: str, max_chars: int = 4000) -> str:
         return ""
 
 
-def generate_news_script(cluster: list[dict[str, Any]], article_text: str) -> dict[str, Any]:
-    """Use the LLM to write a 30-60s neutral, factual script in its own words."""
-    primary = cluster[0]
-    outlets = ", ".join(sorted({item["source"] for item in cluster}))
-    combined_notes = "\n".join(
-        f"- [{item['source']}] {item['title']}: {item.get('summary', '')}"
-        for item in cluster[:3]
+def generate_news_script(
+    cluster: list[dict[str, Any]],
+    article_texts: list[str],
+) -> dict[str, Any]:
+    """Use the LLM to write a 30-45s neutral script from facts verified in 2+ sources."""
+    unique_sources: list[dict[str, Any]] = []
+    seen_outlets: set[str] = set()
+    for item in cluster:
+        if item["source"] not in seen_outlets:
+            seen_outlets.add(item["source"])
+            unique_sources.append(item)
+
+    source_texts = [f"{i['title']} {i.get('summary', '')}" for i in cluster] + article_texts
+    lowest_count = resolve_conflicting_numbers(source_texts)
+    number_rule = (
+        f"4. Sources report differing casualty numbers; say 'at least {lowest_count} were reported' "
+        "or omit numbers.\n"
+        if lowest_count is not None
+        else "4. Include numbers ONLY if confirmed by 2+ sources; otherwise use 'at least' or omit.\n"
     )
 
+    combined_notes = "\n".join(
+        f"- [{item['source']}] {item['title']}: {item.get('summary', '')}"
+        for item in unique_sources[:4]
+    )
+    excerpt_block = "\n---\n".join(t[:1200] for t in article_texts[:2] if t)
+
     prompt = (
-        "You are a factual news editor creating a 30-60 second YouTube Short.\n"
+        "You are a neutral international news editor creating a 30-45 second English YouTube Short "
+        "for viewers in the USA, UK, Canada, Europe, and the Gulf.\n"
         "STRICT RULES:\n"
-        "1. Write 100% IN YOUR OWN WORDS. Never copy sentences from the source.\n"
-        "2. Stay neutral, factual, and avoid unverified claims.\n"
-        "3. Title MUST be under 70 characters.\n"
-        "4. Include 3 to 4 scenes totaling 75 to 135 words of narration.\n"
-        "5. Image prompts MUST describe editorial digital illustrations or symbolic "
-        "scenes with NO real people, NO faces, and NO news channel logos.\n\n"
-        f"Outlets: {outlets}\n"
-        f"Summaries:\n{combined_notes}\n\n"
-        f"Article excerpt:\n{article_text[:2500]}\n\n"
+        "1. Write 100% IN YOUR OWN WORDS. Never copy sentences from any outlet.\n"
+        "2. Include ONLY facts that appear in at least 2 independent sources.\n"
+        "3. Use careful attribution ('reported', 'according to officials'). Never name a suspect, "
+        "cause, or group as responsible unless 2+ sources say officials confirmed it.\n"
+        + number_rule
+        + "5. Title MUST be under 70 characters, in English, and never misleading.\n"
+        "6. Write 3 to 4 scenes totaling 70 to 105 words (30-45 seconds spoken).\n"
+        "7. Visuals MUST be simple flat vector illustrations, a clean map of the region/country, "
+        "or a headline card—NEVER realistic photos, NEVER real people, NEVER faces, NEVER disaster realism.\n"
+        "8. Tags must be in English and include relevant country/region tags (e.g. USA, UK, Europe, Gulf, WorldNews).\n\n"
+        f"Independent Sources:\n{combined_notes}\n\n"
+        f"Article Excerpts:\n{excerpt_block}\n\n"
         "Return JSON with keys:\n"
         '  "title": string (< 70 chars),\n'
         '  "headline": string (short 3-6 word banner),\n'
-        '  "tags": list of 5 short tags,\n'
+        '  "tags": list of 6 English tags including country/region,\n'
         '  "scenes": list of {"narration": string, "image_prompt": string}\n'
     )
     script = ask(prompt, json_mode=True)
     if not isinstance(script, dict) or not script.get("scenes"):
-        raise ValueError(f"Invalid LLM script output for {primary['title']}")
+        raise ValueError(f"Invalid LLM script output for {unique_sources[0]['title']}")
 
-    title = str(script.get("title", primary["title"]))[:69].strip()
-    tags = [str(t).lstrip("#").strip() for t in script.get("tags", ["AINews", "Shorts"])]
-    source_line = f"Source: {primary['source']} ({primary['link']})"
-    hashtag_line = " ".join(f"#{t.replace(' ', '')}" for t in tags[:5] if t)
-    description = f"{title}\n\n{source_line}\n\n{hashtag_line} #Shorts".strip()
+    title = str(script.get("title", unique_sources[0]["title"]))[:69].strip()
+    tags = [str(t).lstrip("#").strip() for t in script.get("tags", ["WorldNews", "Shorts"])]
+    sources_str = ", ".join(f"{s['source']} ({s['link']})" for s in unique_sources[:3])
+    hashtag_line = " ".join(f"#{t.replace(' ', '')}" for t in tags[:6] if t)
+
+    description = (
+        f"{title}\n\n"
+        f"Source: {sources_str}. Summary written by AI.\n"
+        "We update if facts change.\n"
+        "Altered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n"
+        f"{hashtag_line} #Shorts"
+    ).strip()
 
     return {
         "title": title,
@@ -292,10 +405,15 @@ def generate_news_script(cluster: list[dict[str, Any]], article_text: str) -> di
         "description": description,
         "tags": tags,
         "scenes": script["scenes"],
+        "sources": unique_sources,
     }
 
 
-def _append_review_queue(cluster: list[dict[str, Any]], keyword: str) -> None:
+def _append_review_queue(
+    cluster: list[dict[str, Any]],
+    reason: str,
+    item_type: str = "review",
+) -> None:
     queue = read_state(REVIEW_QUEUE_PATH, default=[])
     if not isinstance(queue, list):
         queue = []
@@ -303,10 +421,11 @@ def _append_review_queue(cluster: list[dict[str, Any]], keyword: str) -> None:
     queue.append(
         {
             "channel": "youtube_news",
-            "reason": f"blocklist:{keyword}",
+            "type": item_type,
+            "reason": reason,
             "title": primary["title"],
             "link": primary["link"],
-            "source": primary["source"],
+            "sources": [i["source"] for i in cluster],
             "queued_at": datetime.now(timezone.utc).isoformat(),
         }
     )
@@ -322,13 +441,26 @@ def _log_published(entry: dict[str, Any]) -> None:
 
 
 def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
-    """Run the YouTube AI News Shorts pipeline and return created video payloads."""
+    """Run the YouTube International News Shorts pipeline."""
     cfg = load_channel_config()
     if cfg and not cfg.get("enabled", True):
         logger.info("youtube_news is disabled in config/channels.yaml.")
         return []
 
+    published_history = read_state(PUBLISHED_STATE_PATH, default=[])
+    if not isinstance(published_history, list):
+        published_history = []
+
+    max_per_day = int(cfg.get("max_posts_per_day", 12))
+    posted_today = count_posts_today(published_history)
+    if not dry_run and posted_today >= max_per_day:
+        logger.info("Daily post cap reached (%d/%d); exiting.", posted_today, max_per_day)
+        return []
+
     limit = min(max_stories, int(cfg.get("daily_limit", max_stories)))
+    if not dry_run:
+        limit = min(limit, max_per_day - posted_today)
+
     voice = str(cfg.get("voice", DEFAULT_VOICE))
     profile_id = str(cfg.get("buffer_profile_id", ""))
 
@@ -338,28 +470,48 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
 
     new_items = poll_feeds(sources, seen_ids)
     if not new_items:
-        logger.info("No new RSS items found.")
+        logger.info("No new RSS items found; exiting quickly.")
         return []
 
     clusters = cluster_stories(new_items)
-    top_clusters = rank_clusters(clusters, max_stories=limit)
+    ranked_clusters = rank_clusters(clusters, max_stories=len(clusters))
 
     results: list[dict[str, str]] = []
     buffer_client = None if dry_run else BufferClient()
 
-    for idx, cluster in enumerate(top_clusters):
+    for idx, cluster in enumerate(ranked_clusters):
+        if len(results) >= limit:
+            break
+
         primary = cluster[0]
-        combined_text = " ".join(f"{i['title']} {i.get('summary', '')}" for i in cluster)
-        blocked_kw = matches_blocklist(combined_text)
-        if blocked_kw:
-            logger.warning("Story matched blocklist (%s); sending to review queue: %s", blocked_kw, primary["title"])
-            _append_review_queue(cluster, blocked_kw)
+        passed, reason = verify_cluster(cluster)
+        if not passed:
+            if reason.startswith("blocklist:"):
+                logger.warning("Story matched %s; routing to review queue: %s", reason, primary["title"])
+                _append_review_queue(cluster, reason, item_type="review")
+                for item in cluster:
+                    seen_ids.add(item["id"])
+            elif reason == "opinion_or_rumour":
+                logger.info("Skipping opinion/rumour story: %s", primary["title"])
+                for item in cluster:
+                    seen_ids.add(item["id"])
+            else:
+                logger.info("Skipping unverified single-source story: %s", primary["title"])
+            continue
+
+        prev_post = check_for_story_update(cluster, published_history)
+        if prev_post is not None:
+            logger.info("Detected update to published story '%s'; adding to review queue.", prev_post.get("title"))
+            _append_review_queue(cluster, f"update_to:{prev_post.get('title', '')}", item_type="update")
             for item in cluster:
                 seen_ids.add(item["id"])
             continue
 
-        article_text = fetch_article_text(primary["link"]) or primary.get("summary", "")
-        script = generate_news_script(cluster, article_text)
+        article_texts = [
+            fetch_article_text(item["link"]) or item.get("summary", "")
+            for item in cluster[:2]
+        ]
+        script = generate_news_script(cluster, article_texts)
 
         stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
         work_dir = OUTPUT_DIR / f"{stamp}_{idx}"
@@ -369,8 +521,8 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
         for s_idx, scene in enumerate(script["scenes"]):
             narration = str(scene.get("narration", "")).strip()
             img_prompt = (
-                "editorial digital illustration, clean news graphic style, "
-                "no real people, no faces, "
+                "minimalist flat vector map or news headline card illustration, "
+                "clean geometric shapes, no realistic photos, no real people, no faces, "
                 + str(scene.get("image_prompt", primary["title"]))
             )
             audio_path, timestamps = synthesize(
@@ -412,16 +564,17 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
                 caption=script["description"],
                 title=script["title"],
             )
-            _log_published(
-                {
-                    "title": script["title"],
-                    "source": primary["source"],
-                    "link": primary["link"],
-                    "video_url": public_url,
-                    "buffer_response": pub_resp,
-                    "published_at": datetime.now(timezone.utc).isoformat(),
-                }
-            )
+            entry = {
+                "title": script["title"],
+                "caption": script["description"],
+                "sources": [s["source"] for s in script["sources"]],
+                "link": primary["link"],
+                "video_url": public_url,
+                "buffer_response": pub_resp,
+                "published_at": datetime.now(timezone.utc).isoformat(),
+            }
+            _log_published(entry)
+            published_history.append(entry)
 
         for item in cluster:
             seen_ids.add(item["id"])

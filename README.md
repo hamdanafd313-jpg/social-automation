@@ -59,9 +59,15 @@ By default, both workflows run in **`dry_run: true`** mode so your first runs bu
 ## Channels
 
 ### YouTube News Shorts (`channels/youtube_news`)
-Polls RSS feeds in `config/news_sources.yaml` (BBC, Al Jazeera, Reuters, Dawn, Geo), clusters duplicate stories, ranks by coverage and freshness (max 5/run), filters sensitive keywords into `state/review_queue.json`, and builds `1080x1920` Shorts.
+Polls established English RSS feeds in `config/news_sources.yaml` (Reuters, AP, BBC, Al Jazeera English, DW, France 24, CNN, NPR, The Guardian, Dawn, Geo News), requires **at least 2 independent outlets** to confirm a story before posting, routes graphic/sensitive stories or post-publish updates to `state/review_queue.json`, and builds 30–45s `1080x1920` Shorts with flat illustrative/map visuals and YouTube's synthetic-content disclosure.
 
-- Add more feeds by editing `config/news_sources.yaml`.
+- **Best posting hours (UTC) for US / UK / Gulf audiences** (configured in `config/channels.yaml` under `best_posting_hours_utc`):
+  - `07:00 UTC` (Gulf late morning / UK morning)
+  - `12:00 UTC` (UK midday / US East morning)
+  - `15:00 UTC` (Gulf evening / US East late morning)
+  - `18:00 UTC` (UK evening / US East afternoon)
+  - `21:00 UTC` (US East evening / US West afternoon)
+- Add more established English RSS feeds by editing `config/news_sources.yaml`.
 - Local dry run:
   ```bash
   python -m channels.youtube_news.run --dry-run

@@ -1,23 +1,58 @@
-# RSS news sources for channels/youtube_news
-# Add or remove outlets here without changing any Python code.
+# Established international & Pakistan English RSS news sources for channels/youtube_news.
+# No blogs or social media sources. Each outlet has a trust_level.
 
 sources:
-  - name: BBC News
-    category: world
-    url: https://feeds.bbci.co.uk/news/world/rss.xml
-
-  - name: Al Jazeera
-    category: world
-    url: https://www.aljazeera.com/xml/rss/all.xml
-
   - name: Reuters
-    category: world
+    category: international
+    trust_level: high
     url: https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en
 
+  - name: AP News
+    category: international
+    trust_level: high
+    url: https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en
+
+  - name: BBC News
+    category: international
+    trust_level: high
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+
+  - name: Al Jazeera English
+    category: international
+    trust_level: high
+    url: https://www.aljazeera.com/xml/rss/all.xml
+
+  - name: DW
+    category: international
+    trust_level: high
+    url: https://rss.dw.com/rdf/rss-en-all
+
+  - name: France 24
+    category: international
+    trust_level: high
+    url: https://www.france24.com/en/rss
+
+  - name: CNN
+    category: international
+    trust_level: medium-high
+    url: http://rss.cnn.com/rss/edition_world.rss
+
+  - name: NPR
+    category: international
+    trust_level: high
+    url: https://feeds.npr.org/1004/rss.xml
+
+  - name: The Guardian
+    category: international
+    trust_level: high
+    url: https://www.theguardian.com/world/rss
+
   - name: Dawn
-    category: regional
+    category: pakistan
+    trust_level: high
     url: https://www.dawn.com/feeds/home
 
   - name: Geo News
-    category: regional
+    category: pakistan
+    trust_level: medium-high
     url: https://www.geo.tv/rss/1/1

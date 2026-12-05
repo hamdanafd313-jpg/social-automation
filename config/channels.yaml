@@ -4,14 +4,21 @@ channels:
   youtube_news:
     enabled: true
     buffer_profile_id: "${BUFFER_YOUTUBE_PROFILE_ID}"
-    schedule: "0 */6 * * *"
+    schedule: "*/10 * * * *"
     daily_limit: 5
+    max_posts_per_day: 12
     voice: "en-US-AndrewNeural"
+    best_posting_hours_utc:
+      - "07:00"  # Gulf late morning / UK morning
+      - "12:00"  # UK midday / US East morning
+      - "15:00"  # Gulf evening / US East late morning
+      - "18:00"  # UK evening / US East afternoon
+      - "21:00"  # US East evening / US West afternoon
 
   facebook_reels:
     enabled: true
     buffer_profile_id: "${BUFFER_FACEBOOK_PROFILE_ID}"
-    schedule: "0 12 * * *"
+    schedule: "0 6,14,22 * * *"
     daily_limit: 2
     voice: "en-US-AriaNeural"
 
