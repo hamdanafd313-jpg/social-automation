@@ -213,6 +213,12 @@ class BufferClient:
                     "isAiGenerated": is_ai_generated,
                 }
             }
+        elif resolved_service == "facebook":
+            post_input["metadata"] = {
+                "facebook": {
+                    "type": "reel",
+                }
+            }
 
         data = self._graphql(MUTATION_CREATE_POST, {"input": post_input})
         result = data.get("createPost", {})
