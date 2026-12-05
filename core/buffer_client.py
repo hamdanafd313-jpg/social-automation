@@ -1,4 +1,4 @@
-"""Buffer GraphQL API client (https://api.buffer.com) with quota and queue-size enforcement."""
+"""Buffer GraphQL API client (https://api.buffer.com) with immediate/queue modes and quota guard."""
 
 from __future__ import annotations
 
@@ -13,6 +13,7 @@ import requests
 from dotenv import load_dotenv
 
 from core.quota import DEFAULT_QUOTA_PATH, record_request, require_quota
+from core.storage import read_state, write_state
 
 load_dotenv()
 
@@ -20,6 +21,7 @@ logger = logging.getLogger(__name__)
 
 BUFFER_GRAPHQL_URL = "https://api.buffer.com"
 MAX_QUEUE_SIZE = 10
+FAILED_POSTS_PATH = Path("state/failed_posts.json")
 
 QUERY_ORGANIZATIONS = """
 query GetOrganizations {
@@ -59,6 +61,28 @@ query GetScheduledPosts($organizationId: OrganizationId!, $channelIds: [ChannelI
 }
 """
 
+QUERY_CHANNEL_POSTS = """
+query GetChannelPosts($organizationId: OrganizationId!, $channelIds: [ChannelId!]) {
+  posts(
+    first: 10
+    input: {
+      organizationId: $organizationId
+      filter: { channelIds: $channelIds }
+      sort: [{ field: createdAt, direction: desc }]
+    }
+  ) {
+    edges {
+      node {
+        id
+        status
+        sentAt
+        externalLink
+      }
+    }
+  }
+}
+"""
+
 MUTATION_CREATE_POST = """
 mutation CreatePost($input: CreatePostInput!) {
   createPost(input: $input) {
@@ -68,6 +92,7 @@ mutation CreatePost($input: CreatePostInput!) {
         text
         dueAt
         status
+        externalLink
       }
     }
     ... on MutationError {
@@ -103,13 +128,25 @@ def next_posting_slot(
     return chosen.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
+def _record_failed_post(
+    entry: dict[str, Any],
+    failed_path: str | Path = FAILED_POSTS_PATH,
+) -> None:
+    items = read_state(failed_path, default=[])
+    if not isinstance(items, list):
+        items = []
+    items.append(entry)
+    write_state(failed_path, items)
+
+
 class BufferClient:
-    """Client for Buffer's GraphQL API respecting monthly and queue limits."""
+    """Client for Buffer's GraphQL API respecting monthly quota and publish modes."""
 
     def __init__(
         self,
         token: str | None = None,
         quota_path: str | Path = DEFAULT_QUOTA_PATH,
+        failed_posts_path: str | Path = FAILED_POSTS_PATH,
         max_queue_size: int = MAX_QUEUE_SIZE,
         max_retries: int = 3,
         backoff_base: float = 2.0,
@@ -118,6 +155,7 @@ class BufferClient:
         if not self.token:
             raise ValueError("BUFFER_TOKEN is required.")
         self.quota_path = Path(quota_path)
+        self.failed_posts_path = Path(failed_posts_path)
         self.max_queue_size = max_queue_size
         self.max_retries = max_retries
         self.backoff_base = backoff_base
@@ -183,33 +221,60 @@ class BufferClient:
         edges = data.get("posts", {}).get("edges", [])
         return len(edges) if isinstance(edges, list) else 0
 
-    def publish_video(
+    def get_post_status(self, post_id: str, channel_id: str) -> dict[str, Any]:
+        """Check post status and externalLink via Buffer's posts query."""
+        try:
+            org_id = self._get_organization_id()
+            data = self._graphql(
+                QUERY_CHANNEL_POSTS,
+                {"organizationId": org_id, "channelIds": [channel_id]},
+            )
+            for edge in data.get("posts", {}).get("edges", []):
+                node = edge.get("node", {})
+                if node.get("id") == post_id:
+                    return {
+                        "id": post_id,
+                        "status": node.get("status", "unknown"),
+                        "external_link": node.get("externalLink"),
+                        "sent_at": node.get("sentAt"),
+                    }
+        except Exception as exc:
+            logger.warning("Could not query post status for %s: %s", post_id, exc)
+        return {"id": post_id, "status": "unknown", "external_link": None}
+
+    def publish(
         self,
         profile_id: str,
         video_url: str,
         caption: str,
         title: str = "",
-        now: bool = False,
+        *,
+        mode: str = "now",
         due_at: str | None = None,
         service: str = "",
         category_id: str = "25",
         is_ai_generated: bool = False,
     ) -> dict[str, Any]:
-        """Queue or publish a video to a Buffer channel, skipping if queue is full."""
-        queued = self.count_queued_posts(profile_id)
-        if queued >= self.max_queue_size:
-            logger.warning(
-                "Skipping Buffer post for channel %s: queue full (%d/%d).",
-                profile_id,
-                queued,
-                self.max_queue_size,
-            )
-            return {
-                "skipped": True,
-                "reason": "queue_full",
-                "queued": queued,
-                "max_queue_size": self.max_queue_size,
-            }
+        """Publish a video immediately (mode='now' -> shareNow) or add to queue (mode='queue')."""
+        normalized_mode = mode.strip().lower()
+        if normalized_mode not in ("now", "queue"):
+            raise ValueError(f"Unsupported publish mode '{mode}'. Use 'now' or 'queue'.")
+
+        if normalized_mode == "queue":
+            queued = self.count_queued_posts(profile_id)
+            if queued >= self.max_queue_size:
+                logger.warning(
+                    "Skipping Buffer post for channel %s: queue full (%d/%d).",
+                    profile_id,
+                    queued,
+                    self.max_queue_size,
+                )
+                return {
+                    "skipped": True,
+                    "reason": "queue_full",
+                    "queued": queued,
+                    "max_queue_size": self.max_queue_size,
+                }
 
         resolved_service = service.lower()
         if not resolved_service:
@@ -218,16 +283,21 @@ class BufferClient:
                     resolved_service = str(ch.get("service", "")).lower()
                     break
 
-        mode = "shareNow" if now else ("customScheduled" if due_at else "addToQueue")
+        share_mode = (
+            "shareNow"
+            if normalized_mode == "now"
+            else ("customScheduled" if due_at else "addToQueue")
+        )
         post_input: dict[str, Any] = {
             "channelId": profile_id,
             "text": caption,
             "schedulingType": "automatic",
-            "mode": mode,
+            "mode": share_mode,
             "assets": [{"video": {"url": video_url}}],
         }
-        if due_at and not now:
+        if normalized_mode == "queue" and due_at:
             post_input["dueAt"] = due_at
+
         if resolved_service == "youtube":
             post_input["metadata"] = {
                 "youtube": {
@@ -246,9 +316,96 @@ class BufferClient:
                 }
             }
 
-        data = self._graphql(MUTATION_CREATE_POST, {"input": post_input})
-        result = data.get("createPost", {})
-        if "message" in result:
-            raise BufferAPIError(f"Buffer createPost failed: {result['message']}")
-        logger.info("Scheduled video on Buffer channel %s.", profile_id)
-        return result
+        attempts = 2 if normalized_mode == "now" else 1
+        last_error = ""
+        for attempt in range(attempts):
+            try:
+                data = self._graphql(MUTATION_CREATE_POST, {"input": post_input})
+                result = data.get("createPost", {})
+                if "message" in result:
+                    raise BufferAPIError(f"Buffer createPost failed: {result['message']}")
+
+                post = result.get("post", {})
+                post_id = str(post.get("id", ""))
+                status_info = (
+                    self.get_post_status(post_id, profile_id)
+                    if post_id
+                    else {"status": post.get("status", "unknown"), "external_link": post.get("externalLink")}
+                )
+                raw_status = str(status_info.get("status") or post.get("status") or "unknown").lower()
+                outcome = (
+                    "published"
+                    if raw_status == "sent"
+                    else ("failed" if raw_status == "error" else raw_status)
+                )
+                external_link = status_info.get("external_link") or post.get("externalLink")
+                logger.info(
+                    "Buffer %s (%s) on channel %s -> status=%s link=%s",
+                    share_mode,
+                    post_id,
+                    profile_id,
+                    outcome,
+                    external_link,
+                )
+                return {
+                    **result,
+                    "outcome": outcome,
+                    "external_link": external_link,
+                }
+            except (BufferAPIError, requests.RequestException) as exc:
+                last_error = str(exc)
+                logger.error(
+                    "Buffer %s attempt %d/%d failed for channel %s: %s",
+                    share_mode,
+                    attempt + 1,
+                    attempts,
+                    profile_id,
+                    last_error,
+                )
+                if attempt < attempts - 1:
+                    time.sleep(2.0)
+
+        _record_failed_post(
+            {
+                "channel_id": profile_id,
+                "service": resolved_service,
+                "mode": normalized_mode,
+                "title": title,
+                "caption": caption,
+                "video_url": video_url,
+                "error": last_error,
+                "failed_at": datetime.now(timezone.utc).isoformat(),
+            },
+            failed_path=self.failed_posts_path,
+        )
+        return {
+            "failed": True,
+            "outcome": "failed",
+            "error": last_error,
+            "external_link": None,
+        }
+
+    def publish_video(
+        self,
+        profile_id: str,
+        video_url: str,
+        caption: str,
+        title: str = "",
+        now: bool = True,
+        due_at: str | None = None,
+        service: str = "",
+        category_id: str = "25",
+        is_ai_generated: bool = False,
+    ) -> dict[str, Any]:
+        """Backward-compatible wrapper around `publish()`."""
+        return self.publish(
+            profile_id=profile_id,
+            video_url=video_url,
+            caption=caption,
+            title=title,
+            mode="now" if now else "queue",
+            due_at=due_at,
+            service=service,
+            category_id=category_id,
+            is_ai_generated=is_ai_generated,
+        )

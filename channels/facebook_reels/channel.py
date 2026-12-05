@@ -221,6 +221,7 @@ def run(dry_run: bool = False, max_topics: int | None = None) -> list[dict[str, 
     cooldown_days = int(cfg.get("topic_cooldown_days", 14))
     voice = str(cfg.get("voice", DEFAULT_VOICE))
     profile_id = str(cfg.get("buffer_profile_id", ""))
+    publish_mode = str(cfg.get("publish_mode", "now")).lower()
     niche = str(cfg.get("niche", "practical daily productivity and life mindset"))
     posting_slots = cfg.get("posting_slots_utc", ["07:00", "14:00", "20:00"])
 
@@ -302,26 +303,32 @@ def run(dry_run: bool = False, max_topics: int | None = None) -> list[dict[str, 
             if not profile_id:
                 raise ValueError("BUFFER_FACEBOOK_PROFILE_ID / buffer_profile_id is required to publish.")
             public_url = upload_video_to_release(video_path)
-            due_at = next_posting_slot(posting_slots)
-            pub_resp = buffer_client.publish_video(
+            due_at = next_posting_slot(posting_slots) if publish_mode == "queue" else None
+            pub_resp = buffer_client.publish(
                 profile_id=profile_id,
                 video_url=public_url,
                 caption=script["caption"],
                 title=script["title"],
+                mode=publish_mode,
                 due_at=due_at,
                 service="facebook",
             )
-            published_log.append(
-                {
-                    "topic": topic,
-                    "title": script["title"],
-                    "format": chosen_format,
-                    "layout": chosen_layout,
-                    "video_url": public_url,
-                    "buffer_response": pub_resp,
-                    "published_at": now_iso,
-                }
-            )
+            payload["publish_status"] = pub_resp.get("outcome", "unknown")
+            payload["post_link"] = pub_resp.get("external_link") or ""
+            if not pub_resp.get("failed") and not pub_resp.get("skipped"):
+                published_log.append(
+                    {
+                        "topic": topic,
+                        "title": script["title"],
+                        "format": chosen_format,
+                        "layout": chosen_layout,
+                        "video_url": public_url,
+                        "publish_status": payload["publish_status"],
+                        "post_link": payload["post_link"],
+                        "buffer_response": pub_resp,
+                        "published_at": now_iso,
+                    }
+                )
 
         processed_ids.add(tid)
         topic_history[tid] = now_iso

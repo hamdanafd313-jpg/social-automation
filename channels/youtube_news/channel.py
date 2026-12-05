@@ -582,7 +582,8 @@ def run(dry_run: bool = False, max_stories: int = 4) -> list[dict[str, str]]:
 
     voice = str(cfg.get("voice", DEFAULT_VOICE))
     profile_id = str(cfg.get("buffer_profile_id", ""))
-    niche = str(cfg.get("niche", "world conflict and security explained"))
+    publish_mode = str(cfg.get("publish_mode", "now")).lower()
+    niche = str(cfg.get("niche", "autonomous trending international and Pakistan news"))
     allowed_categories = cfg.get("allowed_categories")
     posting_slots = cfg.get("posting_slots_utc", ["07:00", "14:00", "20:00"])
 
@@ -707,32 +708,38 @@ def run(dry_run: bool = False, max_stories: int = 4) -> list[dict[str, str]]:
             if not profile_id:
                 raise ValueError("BUFFER_YOUTUBE_PROFILE_ID / buffer_profile_id is required to publish.")
             public_url = upload_video_to_release(video_path)
-            due_at = next_posting_slot(posting_slots)
-            pub_resp = buffer_client.publish_video(
+            due_at = next_posting_slot(posting_slots) if publish_mode == "queue" else None
+            pub_resp = buffer_client.publish(
                 profile_id=profile_id,
                 video_url=public_url,
                 caption=script["description"],
                 title=script["title"],
+                mode=publish_mode,
                 due_at=due_at,
                 service="youtube",
                 category_id="25",
                 is_ai_generated=True,
             )
-            entry = {
-                "title": script["title"],
-                "caption": script["description"],
-                "format": chosen_format,
-                "layout": chosen_layout,
-                "playlist": script["playlist"],
-                "pinned_comment": script["pinned_comment"],
-                "sources": [s["source"] for s in script["sources"]],
-                "link": primary["link"],
-                "video_url": public_url,
-                "buffer_response": pub_resp,
-                "published_at": datetime.now(timezone.utc).isoformat(),
-            }
-            _log_published(entry)
-            published_history.append(entry)
+            payload["publish_status"] = pub_resp.get("outcome", "unknown")
+            payload["post_link"] = pub_resp.get("external_link") or ""
+            if not pub_resp.get("failed") and not pub_resp.get("skipped"):
+                entry = {
+                    "title": script["title"],
+                    "caption": script["description"],
+                    "format": chosen_format,
+                    "layout": chosen_layout,
+                    "playlist": script.get("playlist", ""),
+                    "pinned_comment": script.get("pinned_comment", ""),
+                    "sources": [s["source"] for s in script["sources"]],
+                    "link": primary["link"],
+                    "video_url": public_url,
+                    "publish_status": payload["publish_status"],
+                    "post_link": payload["post_link"],
+                    "buffer_response": pub_resp,
+                    "published_at": datetime.now(timezone.utc).isoformat(),
+                }
+                _log_published(entry)
+                published_history.append(entry)
 
         for item in cluster:
             seen_ids.add(item["id"])

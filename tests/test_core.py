@@ -176,7 +176,7 @@ def test_video_pure_helpers() -> None:
 
 # --- buffer_client.py ---
 
-def test_buffer_client_respects_queue_limit(tmp_path: Path) -> None:
+def test_buffer_client_respects_queue_limit_in_queue_mode(tmp_path: Path) -> None:
     qfile = tmp_path / "quota.json"
     client = BufferClient(token="fake-token", quota_path=qfile)
 
@@ -191,7 +191,82 @@ def test_buffer_client_respects_queue_limit(tmp_path: Path) -> None:
     }
 
     with patch("core.buffer_client.requests.post", side_effect=[org_resp, full_resp]) as mock_post:
-        res = client.publish_video("prof123", "https://example.com/v.mp4", "Caption")
+        res = client.publish("prof123", "https://example.com/v.mp4", "Caption", mode="queue")
         assert res["skipped"] is True
         assert res["reason"] == "queue_full"
         assert mock_post.call_count == 2
+
+
+def test_buffer_client_immediate_mode_uses_share_now_and_checks_status(tmp_path: Path) -> None:
+    qfile = tmp_path / "quota.json"
+    client = BufferClient(token="fake-token", quota_path=qfile)
+
+    org_resp = MagicMock()
+    org_resp.status_code = 200
+    org_resp.json.return_value = {"data": {"account": {"organizations": [{"id": "org1", "name": "Main"}]}}}
+
+    create_resp = MagicMock()
+    create_resp.status_code = 200
+    create_resp.json.return_value = {
+        "data": {
+            "createPost": {
+                "post": {"id": "post_1", "text": "Caption", "status": "sent", "externalLink": "https://youtube.com/shorts/abc"}
+            }
+        }
+    }
+
+    status_resp = MagicMock()
+    status_resp.status_code = 200
+    status_resp.json.return_value = {
+        "data": {
+            "posts": {
+                "edges": [
+                    {"node": {"id": "post_1", "status": "sent", "externalLink": "https://youtube.com/shorts/abc"}}
+                ]
+            }
+        }
+    }
+
+    with patch("core.buffer_client.requests.post", side_effect=[create_resp, org_resp, status_resp]) as mock_post:
+        res = client.publish(
+            "prof123",
+            "https://example.com/v.mp4",
+            "Caption",
+            title="Test Short",
+            mode="now",
+            service="youtube",
+        )
+        assert res["outcome"] == "published"
+        assert res["external_link"] == "https://youtube.com/shorts/abc"
+        sent_payload = mock_post.call_args_list[0].kwargs["json"]
+        assert sent_payload["variables"]["input"]["mode"] == "shareNow"
+
+
+def test_buffer_client_immediate_retry_and_failed_posts_log(tmp_path: Path) -> None:
+    qfile = tmp_path / "quota.json"
+    failed_file = tmp_path / "failed_posts.json"
+    client = BufferClient(token="fake-token", quota_path=qfile, failed_posts_path=failed_file)
+
+    err_resp = MagicMock()
+    err_resp.status_code = 200
+    err_resp.json.return_value = {"data": {"createPost": {"message": "YouTube upload rejected"}}}
+
+    with (
+        patch("core.buffer_client.requests.post", side_effect=[err_resp, err_resp]) as mock_post,
+        patch("core.buffer_client.time.sleep"),
+    ):
+        res = client.publish(
+            "prof123",
+            "https://example.com/v.mp4",
+            "Caption",
+            title="Failed Short",
+            mode="now",
+            service="youtube",
+        )
+        assert res["failed"] is True
+        assert res["outcome"] == "failed"
+        assert mock_post.call_count == 2
+        assert failed_file.exists()
+        saved = read_state(failed_file)
+        assert len(saved) == 1
+        assert saved[0]["title"] == "Failed Short"

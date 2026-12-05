@@ -3,6 +3,7 @@
 channels:
   youtube_news:
     enabled: true
+    publish_mode: "now"  # "now" (shareNow) or "queue" (addToQueue / customScheduled)
     niche: "autonomous trending international and Pakistan news"
     buffer_profile_id: "${BUFFER_YOUTUBE_PROFILE_ID}"
     schedule: "*/10 * * * *"
@@ -16,6 +17,7 @@ channels:
 
   facebook_reels:
     enabled: true
+    publish_mode: "now"  # "now" (shareNow) or "queue" (addToQueue / customScheduled)
     niche: "practical daily productivity and life mindset"
     buffer_profile_id: "${BUFFER_FACEBOOK_PROFILE_ID}"
     schedule: "0 7,14,20 * * *"
