@@ -8,7 +8,7 @@ channels:
     buffer_profile_id: "${BUFFER_YOUTUBE_PROFILE_ID}"
     schedule: "*/10 * * * *"
     daily_limit: 2
-    max_posts_per_day: 4
+    max_posts_per_day: 3
     voice: "en-US-AndrewNeural"
     posting_slots_utc:
       - "07:00"  # Gulf late morning / UK morning
