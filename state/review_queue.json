@@ -13,5 +13,17 @@
       "The Guardian"
     ],
     "queued_at": "2026-12-05T20:20:09.093049+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people - AP News",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
+    "sources": [
+      "AP News",
+      "Al Jazeera English"
+    ],
+    "queued_at": "2026-12-05T21:13:43.146001+00:00"
   }
 ]
