@@ -1,7 +1,11 @@
 {
   "processed_ids": [
-    "173c2404df1a3f39"
+    "173c2404df1a3f39",
+    "da312b2da3be6cbc"
   ],
+  "topic_history": {
+    "da312b2da3be6cbc": "2026-12-05T22:43:05.151309+00:00"
+  },
   "published": [
     {
       "topic": "5 habits of successful people",
@@ -16,6 +20,29 @@
         }
       },
       "published_at": "2026-12-05T15:24:28.864633+00:00"
+    },
+    {
+      "topic": "Why mornings decide your entire day",
+      "title": "One Morning Habit That Shifts Your Entire Day",
+      "format": "habit_breakdown",
+      "layout": "headline_card",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261205-224305/reel_20261205-224141_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122107775949564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b14937c1835e1e9e9f23f70",
+          "text": "Ever tried starting your day with just one habit? How did it change your routine? #MorningRoutine #ProductivityHack #DailyHabits\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-05T22:43:08.393Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122107775949564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122107775949564179"
+      },
+      "published_at": "2026-12-05T22:43:05.151309+00:00"
     }
-  ]
+  ],
+  "last_format": "habit_breakdown",
+  "last_layout": "headline_card"
 }
