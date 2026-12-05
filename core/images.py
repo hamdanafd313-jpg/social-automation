@@ -78,6 +78,45 @@ def _fetch_huggingface(prompt: str) -> bytes:
     return resp.content
 
 
+def _generate_local_fallback(
+    prompt: str,
+    output_path: Path,
+    width: int = 1080,
+    height: int = 1920,
+) -> Path:
+    """Generate a deterministic, stylish abstract gradient PNG when remote APIs fail."""
+    from PIL import ImageDraw
+
+    digest = hashlib.sha256(prompt.encode("utf-8")).digest()
+    c1 = (20 + digest[0] % 60, 25 + digest[1] % 60, 55 + digest[2] % 80)
+    c2 = (15 + digest[3] % 50, 45 + digest[4] % 70, 80 + digest[5] % 100)
+
+    img = Image.new("RGB", (width, height), c1)
+    draw = ImageDraw.Draw(img)
+    for y in range(0, height, 4):
+        ratio = y / max(1, height - 1)
+        r = int(c1[0] * (1 - ratio) + c2[0] * ratio)
+        g = int(c1[1] * (1 - ratio) + c2[1] * ratio)
+        b = int(c1[2] * (1 - ratio) + c2[2] * ratio)
+        draw.rectangle([(0, y), (width, min(height, y + 4))], fill=(r, g, b))
+
+    # Subtle abstract geometric accents seeded by prompt hash
+    for i in range(4):
+        cx = int((digest[6 + i] / 255.0) * width)
+        cy = int((digest[10 + i] / 255.0) * height)
+        rad = 120 + (digest[14 + i] % 180)
+        accent = (
+            min(255, c2[0] + 45),
+            min(255, c2[1] + 55),
+            min(255, c2[2] + 65),
+        )
+        draw.ellipse([(cx - rad, cy - rad), (cx + rad, cy + rad)], outline=accent, width=4)
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(output_path, format="PNG")
+    return output_path
+
+
 def generate_image(
     prompt: str,
     *,
@@ -112,4 +151,8 @@ def generate_image(
         if idx < len(providers) - 1:
             logger.warning("Image provider %s failed; falling back to Hugging Face.", name)
 
-    raise ImageGenerationError("All image providers failed: " + " | ".join(errors))
+    logger.warning(
+        "Remote image providers failed (%s); falling back to local abstract background.",
+        " | ".join(errors),
+    )
+    return _generate_local_fallback(safe_prompt, out_path, width=width, height=height)
