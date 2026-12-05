@@ -40,8 +40,8 @@ OUTPUT_DIR = Path("output/youtube_news")
 BLOCKLIST_KEYWORDS = (
     "graphic violence",
     "unconfirmed deaths",
-    "child victim",
     "child victims",
+    "child victim",
     "children killed",
     "children injured",
     "minor killed",
