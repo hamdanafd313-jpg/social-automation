@@ -2,6 +2,7 @@
   "seen_ids": [
     "02b035ffe16f6589",
     "09b763917a2325e9",
+    "0b10d470021612dc",
     "0c07fff247e4f8cb",
     "0c0c4cceb8fa37d2",
     "1b54ce9d43f85970",
@@ -38,9 +39,10 @@
     "e1daa974cefeae4f",
     "e4f6aed4ce71fa4a",
     "e81bda032918cb64",
+    "edb237f24ecc0a98",
     "f890a13297c7ee47",
     "fe4b3558e52e11bb"
   ],
-  "last_format": "timeline",
-  "last_layout": "split_timeline"
+  "last_format": "three_things",
+  "last_layout": "minimal_diagram"
 }
