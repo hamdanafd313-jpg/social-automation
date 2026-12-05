@@ -68,8 +68,19 @@ def _resolve_gemini_model(api_key: str) -> str:
             for m in models
             if "generateContent" in m.get("supportedGenerationMethods", [])
             and "flash" in m.get("name", "").lower()
-            and "lite" not in m.get("name", "").lower()
+            and not any(
+                skip in m.get("name", "").lower()
+                for skip in ("lite", "preview", "omni", "exp", "tts", "image", "audio", "thinking")
+            )
         ]
+        if not candidates:
+            candidates = [
+                m["name"].split("/")[-1]
+                for m in models
+                if "generateContent" in m.get("supportedGenerationMethods", [])
+                and "flash" in m.get("name", "").lower()
+                and "lite" not in m.get("name", "").lower()
+            ]
         if candidates:
             # Prefer latest version (reverse-sorted)
             return sorted(candidates, reverse=True)[0]
@@ -151,6 +162,9 @@ def _ask_groq(
         body["response_format"] = {"type": "json_object"}
 
     resp = requests.post(GROQ_URL, headers=headers, json=body, timeout=45)
+    if resp.status_code == 400 and "response_format" in body:
+        body.pop("response_format", None)
+        resp = requests.post(GROQ_URL, headers=headers, json=body, timeout=45)
     resp.raise_for_status()
     data = resp.json()
     choices = data.get("choices", [])
