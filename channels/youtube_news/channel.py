@@ -563,6 +563,9 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
                 video_url=public_url,
                 caption=script["description"],
                 title=script["title"],
+                service="youtube",
+                category_id="25",
+                is_ai_generated=True,
             )
             entry = {
                 "title": script["title"],

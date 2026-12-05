@@ -168,6 +168,9 @@ class BufferClient:
         caption: str,
         title: str = "",
         now: bool = False,
+        service: str = "",
+        category_id: str = "25",
+        is_ai_generated: bool = False,
     ) -> dict[str, Any]:
         """Queue or publish a video to a Buffer channel, skipping if queue is full."""
         queued = self.count_queued_posts(profile_id)
@@ -185,17 +188,32 @@ class BufferClient:
                 "max_queue_size": self.max_queue_size,
             }
 
-        video_asset: dict[str, Any] = {"url": video_url}
-        if title:
-            video_asset["metadata"] = {"title": title}
+        resolved_service = service.lower()
+        if not resolved_service:
+            for ch in self.list_channels():
+                if ch.get("id") == profile_id:
+                    resolved_service = str(ch.get("service", "")).lower()
+                    break
 
         post_input: dict[str, Any] = {
             "channelId": profile_id,
             "text": caption,
             "schedulingType": "automatic",
             "mode": "shareNow" if now else "addToQueue",
-            "assets": [{"video": video_asset}],
+            "assets": [{"video": {"url": video_url}}],
         }
+        if resolved_service == "youtube":
+            post_input["metadata"] = {
+                "youtube": {
+                    "title": (title or caption)[:99].strip(),
+                    "categoryId": category_id,
+                    "type": "short",
+                    "privacy": "public",
+                    "madeForKids": False,
+                    "isAiGenerated": is_ai_generated,
+                }
+            }
+
         data = self._graphql(MUTATION_CREATE_POST, {"input": post_input})
         result = data.get("createPost", {})
         if "message" in result:
