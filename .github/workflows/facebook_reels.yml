@@ -34,7 +34,7 @@ jobs:
       BUFFER_FACEBOOK_PROFILE_ID: ${{ secrets.BUFFER_FACEBOOK_PROFILE_ID }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GITHUB_REPOSITORY: ${{ github.repository }}
-      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || 'true' }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || vars.DRY_RUN || 'true' }}
 
     steps:
       - name: Checkout repository
