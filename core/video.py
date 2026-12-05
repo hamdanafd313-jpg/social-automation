@@ -80,14 +80,24 @@ def make_ken_burns_clip(
     return VideoClip(make_frame, duration=duration)
 
 
+LAYOUT_STYLES = {
+    "map_focus": {"bg": (15, 23, 42, 210), "y": 80, "accent": (20, 184, 166, 255)},
+    "headline_card": {"bg": (30, 41, 59, 225), "y": 110, "accent": (245, 158, 11, 255)},
+    "split_timeline": {"bg": (17, 24, 39, 215), "y": 70, "accent": (56, 189, 248, 255)},
+    "minimal_diagram": {"bg": (24, 24, 27, 210), "y": 95, "accent": (168, 85, 247, 255)},
+}
+
+
 def render_headline_overlay(
     headline: str,
     *,
     width: int = 1080,
     height: int = 220,
     font_size: int = 54,
+    layout: str = "headline_card",
 ) -> np.ndarray:
-    """Render a top headline banner on a semi-transparent pill."""
+    """Render a top headline banner on a semi-transparent pill styled by layout."""
+    style = LAYOUT_STYLES.get(layout, LAYOUT_STYLES["headline_card"])
     canvas = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(canvas)
     font = _load_font(font_size)
@@ -96,7 +106,9 @@ def render_headline_overlay(
     draw.rounded_rectangle(
         [(box_margin, 30), (width - box_margin, height - 30)],
         radius=28,
-        fill=(15, 23, 42, 200),
+        fill=style["bg"],
+        outline=style["accent"],
+        width=4,
     )
 
     text = headline.strip()
@@ -126,6 +138,7 @@ def build_video(
     music_path: str | Path | None = "auto",
     music_volume: float = 0.12,
     headline: str | None = None,
+    layout: str = "headline_card",
     fps: int = 30,
     size: tuple[int, int] = DEFAULT_SIZE,
 ) -> Path:
@@ -175,11 +188,12 @@ def build_video(
 
     layers = [base_video, *caption_clips]
     if headline:
-        banner = render_headline_overlay(headline, width=size[0])
+        style = LAYOUT_STYLES.get(layout, LAYOUT_STYLES["headline_card"])
+        banner = render_headline_overlay(headline, width=size[0], layout=layout)
         headline_clip = (
             ImageClip(banner, transparent=True)
             .set_duration(base_video.duration)
-            .set_position(("center", 80))
+            .set_position(("center", style["y"]))
         )
         layers.append(headline_clip)
 

@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import os
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -79,6 +80,27 @@ mutation CreatePost($input: CreatePostInput!) {
 
 class BufferAPIError(RuntimeError):
     """Raised when the Buffer GraphQL API returns an error."""
+
+
+def next_posting_slot(
+    slots_utc: list[str] | tuple[str, ...],
+    now: datetime | None = None,
+) -> str:
+    """Return the next upcoming ISO-8601 UTC posting slot from HH:MM strings."""
+    ref = now or datetime.now(timezone.utc)
+    if not slots_utc:
+        return (ref + timedelta(minutes=15)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+    candidates: list[datetime] = []
+    for day_offset in (0, 1):
+        day = ref + timedelta(days=day_offset)
+        for slot in slots_utc:
+            hour_s, min_s = slot.strip().split(":")
+            dt = day.replace(hour=int(hour_s), minute=int(min_s), second=0, microsecond=0)
+            if dt > ref + timedelta(minutes=5):
+                candidates.append(dt)
+    chosen = min(candidates)
+    return chosen.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
 class BufferClient:
@@ -168,6 +190,7 @@ class BufferClient:
         caption: str,
         title: str = "",
         now: bool = False,
+        due_at: str | None = None,
         service: str = "",
         category_id: str = "25",
         is_ai_generated: bool = False,
@@ -195,13 +218,16 @@ class BufferClient:
                     resolved_service = str(ch.get("service", "")).lower()
                     break
 
+        mode = "shareNow" if now else ("customScheduled" if due_at else "addToQueue")
         post_input: dict[str, Any] = {
             "channelId": profile_id,
             "text": caption,
             "schedulingType": "automatic",
-            "mode": "shareNow" if now else "addToQueue",
+            "mode": mode,
             "assets": [{"video": {"url": video_url}}],
         }
+        if due_at and not now:
+            post_input["dueAt"] = due_at
         if resolved_service == "youtube":
             post_input["metadata"] = {
                 "youtube": {

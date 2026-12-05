@@ -6,7 +6,11 @@ from pathlib import Path
 from unittest.mock import patch
 
 from channels.youtube_news.channel import (
+    SCRIPT_FORMATS,
+    VISUAL_LAYOUTS,
     check_for_story_update,
+    choose_next_format,
+    choose_next_layout,
     cluster_stories,
     generate_news_script,
     load_news_sources,
@@ -128,6 +132,32 @@ def test_generate_news_script_formats_title_source_and_disclosures() -> None:
         assert "Summary written by AI." in script["description"]
         assert "We update if facts change." in script["description"]
         assert "Altered or synthetic content" in script["description"]
+        assert script["playlist"]
+        assert script["pinned_comment"]
+
+
+def test_format_and_layout_rotation_never_repeats() -> None:
+    fmt1 = choose_next_format(None)
+    fmt2 = choose_next_format(fmt1)
+    assert fmt1 != fmt2
+    assert fmt1 in SCRIPT_FORMATS and fmt2 in SCRIPT_FORMATS
+
+    # Even with strong performance weights, never repeat the last format
+    scores = {fmt1: 99.0, fmt2: 50.0}
+    fmt3 = choose_next_format(fmt1, format_scores=scores)
+    assert fmt3 != fmt1
+    assert fmt3 == fmt2
+
+    lay1 = choose_next_layout(None)
+    lay2 = choose_next_layout(lay1)
+    assert lay1 != lay2
+    assert lay1 in VISUAL_LAYOUTS
+
+
+def test_load_news_sources_filters_by_category() -> None:
+    sec_only = load_news_sources(allowed_categories=["world_security"])
+    assert len(sec_only) >= 3
+    assert all(s["category"] == "world_security" for s in sec_only)
 
 
 def test_story_update_detection() -> None:

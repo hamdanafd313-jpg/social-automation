@@ -1,4 +1,4 @@
-"""YouTube International & Pakistan News Shorts pipeline with 2-source verification gate."""
+"""YouTube International & Pakistan News Shorts pipeline with 2-source gate, format rotation, and retention structure."""
 
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ import feedparser
 import requests
 import yaml
 
-from core.buffer_client import BufferClient
+from core.buffer_client import BufferClient, next_posting_slot
 from core.images import generate_image
 from core.llm import ask
 from core.storage import (
@@ -35,7 +35,29 @@ CHANNELS_CONFIG_PATH = Path("config/channels.yaml")
 SEEN_STATE_PATH = Path("state/youtube_news.json")
 PUBLISHED_STATE_PATH = Path("state/youtube_news_published.json")
 REVIEW_QUEUE_PATH = Path("state/review_queue.json")
+WEIGHTS_STATE_PATH = Path("state/performance_weights.json")
 OUTPUT_DIR = Path("output/youtube_news")
+
+SCRIPT_FORMATS = (
+    "breaking_update",
+    "explainer",
+    "timeline",
+    "three_things",
+)
+
+VISUAL_LAYOUTS = (
+    "map_focus",
+    "headline_card",
+    "split_timeline",
+    "minimal_diagram",
+)
+
+FORMAT_INSTRUCTIONS = {
+    "breaking_update": "Deliver a tight, verified breaking-news update comparing how 2+ outlets frame the event.",
+    "explainer": "Explain what happened and include a clear, plain-English definition of one key geopolitical or security term.",
+    "timeline": "Present a short 3-step chronological timeline of the verified events leading to today.",
+    "three_things": "Structure the middle as 3 crisp verified takeaways, noting any difference in emphasis across outlets.",
+}
 
 BLOCKLIST_KEYWORDS = (
     "graphic violence",
@@ -54,6 +76,10 @@ BLOCKLIST_KEYWORDS = (
     "torture",
     "sexual assault",
     "mutilation",
+    "violence",
+    "deaths",
+    "killed",
+    "casualties",
 )
 
 OPINION_OR_RUMOUR_PATTERNS = (
@@ -105,14 +131,25 @@ class _ParagraphExtractor(HTMLParser):
             self._current.append(data)
 
 
-def load_news_sources(path: str | Path = NEWS_SOURCES_PATH) -> list[dict[str, str]]:
-    """Load RSS feed definitions from config/news_sources.yaml."""
+def load_news_sources(
+    path: str | Path = NEWS_SOURCES_PATH,
+    allowed_categories: list[str] | set[str] | None = None,
+) -> list[dict[str, str]]:
+    """Load RSS feed definitions filtered by `allowed_categories` if provided."""
     cfg_path = Path(path)
     if not cfg_path.exists():
         return []
     data = yaml.safe_load(cfg_path.read_text(encoding="utf-8")) or {}
     sources = data.get("sources", [])
-    return [s for s in sources if isinstance(s, dict) and s.get("url")]
+    allowed = {c.lower() for c in allowed_categories} if allowed_categories else None
+    result = []
+    for s in sources:
+        if not isinstance(s, dict) or not s.get("url"):
+            continue
+        if allowed and str(s.get("category", "")).lower() not in allowed:
+            continue
+        result.append(s)
+    return result
 
 
 def load_channel_config(path: str | Path = CHANNELS_CONFIG_PATH) -> dict[str, Any]:
@@ -127,6 +164,29 @@ def load_channel_config(path: str | Path = CHANNELS_CONFIG_PATH) -> dict[str, An
         env_name = profile[2:-1]
         cfg["buffer_profile_id"] = os.getenv(env_name, "")
     return cfg
+
+
+def choose_next_format(
+    last_format: str | None = None,
+    format_scores: dict[str, float] | None = None,
+) -> str:
+    """Rotate across 4 script formats, preferring top performers without repeating."""
+    candidates = [f for f in SCRIPT_FORMATS if f != last_format]
+    if format_scores:
+        candidates.sort(key=lambda f: float(format_scores.get(f, 0.0)), reverse=True)
+        return candidates[0]
+    if last_format in SCRIPT_FORMATS:
+        idx = (SCRIPT_FORMATS.index(last_format) + 1) % len(SCRIPT_FORMATS)
+        return SCRIPT_FORMATS[idx]
+    return SCRIPT_FORMATS[0]
+
+
+def choose_next_layout(last_layout: str | None = None) -> str:
+    """Rotate across 4 visual layouts, never repeating the same layout twice."""
+    if last_layout in VISUAL_LAYOUTS:
+        idx = (VISUAL_LAYOUTS.index(last_layout) + 1) % len(VISUAL_LAYOUTS)
+        return VISUAL_LAYOUTS[idx]
+    return VISUAL_LAYOUTS[0]
 
 
 def _item_id(entry: dict[str, Any]) -> str:
@@ -219,7 +279,7 @@ def cluster_stories(
     return clusters
 
 
-def rank_clusters(clusters: list[list[dict[str, Any]]], max_stories: int = 5) -> list[list[dict[str, Any]]]:
+def rank_clusters(clusters: list[list[dict[str, Any]]], max_stories: int = 4) -> list[list[dict[str, Any]]]:
     """Rank story clusters by outlet coverage (importance) and freshness."""
     now_ts = datetime.now(timezone.utc).timestamp()
 
@@ -267,7 +327,7 @@ def resolve_conflicting_numbers(texts: list[str]) -> int | None:
 
 
 def verify_cluster(cluster: list[dict[str, Any]]) -> tuple[bool, str]:
-    """Enforce the 2-source verification gate, rumour filter, and blocklist check."""
+    """Enforce the 2-source verification gate, rumour filter, and sensitive review queue."""
     unique_outlets = {item["source"] for item in cluster}
     if len(unique_outlets) < 2:
         return False, "single_source"
@@ -336,8 +396,12 @@ def fetch_article_text(url: str, max_chars: int = 3500) -> str:
 def generate_news_script(
     cluster: list[dict[str, Any]],
     article_texts: list[str],
+    *,
+    script_format: str = "breaking_update",
+    visual_layout: str = "headline_card",
+    niche: str = "world conflict and security explained",
 ) -> dict[str, Any]:
-    """Use the LLM to write a 30-45s neutral script from facts verified in 2+ sources."""
+    """Use the LLM to write a 25-45s retention-focused, 2-source verified script."""
     unique_sources: list[dict[str, Any]] = []
     seen_outlets: set[str] = set()
     for item in cluster:
@@ -359,40 +423,56 @@ def generate_news_script(
         for item in unique_sources[:4]
     )
     excerpt_block = "\n---\n".join(t[:1200] for t in article_texts[:2] if t)
+    format_guide = FORMAT_INSTRUCTIONS.get(script_format, FORMAT_INSTRUCTIONS["breaking_update"])
 
     prompt = (
-        "You are a neutral international news editor creating a 30-45 second English YouTube Short "
-        "for viewers in the USA, UK, Canada, Europe, and the Gulf.\n"
+        f"You are a neutral international news editor for a channel focused on: {niche}.\n"
+        "Create a 25-45 second English YouTube Short (65-100 words total) for viewers in the "
+        "USA, UK, Canada, Europe, and the Gulf.\n"
+        f"FORMAT ({script_format}): {format_guide}\n"
+        "REQUIRED SCRIPT STRUCTURE (in your own words, short punchy sentences, NO copied text):\n"
+        "  Scene 1 (0-3s): Immediate hook—NO greeting, NO logo intro.\n"
+        "  Scene 2: What happened (ONLY facts in 2+ sources) + original value (timeline, outlet comparison, or term explanation).\n"
+        "  Scene 3: 'Why it matters' (clear context/background).\n"
+        "  Scene 4: 'What we know and don't know yet' + what to watch next.\n"
+        "  Scene 5: Closing question that loops back to Scene 1's opening idea.\n"
         "STRICT RULES:\n"
-        "1. Write 100% IN YOUR OWN WORDS. Never copy sentences from any outlet.\n"
-        "2. Include ONLY facts that appear in at least 2 independent sources.\n"
-        "3. Use careful attribution ('reported', 'according to officials'). Never name a suspect, "
-        "cause, or group as responsible unless 2+ sources say officials confirmed it.\n"
+        "1. Write 100% IN YOUR OWN WORDS.\n"
+        "2. Careful attribution ('reported', 'according to officials'). Never name a suspect, cause, "
+        "or group unless 2+ sources say officials confirmed it.\n"
+        "3. Honest, non-clickbait title under 70 characters.\n"
         + number_rule
-        + "5. Title MUST be under 70 characters, in English, and never misleading.\n"
-        "6. Write 3 to 4 scenes totaling 70 to 105 words (30-45 seconds spoken).\n"
-        "7. Visuals MUST be simple flat vector illustrations, a clean map of the region/country, "
-        "or a headline card—NEVER realistic photos, NEVER real people, NEVER faces, NEVER disaster realism.\n"
-        "8. Tags must be in English and include relevant country/region tags (e.g. USA, UK, Europe, Gulf, WorldNews).\n\n"
+        + "5. Visual prompts MUST specify flat vector maps, headline cards, or simple diagrams—"
+        "NEVER realistic photos, real people, faces, or disaster realism.\n"
+        "6. No engagement-bait ('like or share...').\n\n"
         f"Independent Sources:\n{combined_notes}\n\n"
         f"Article Excerpts:\n{excerpt_block}\n\n"
         "Return JSON with keys:\n"
         '  "title": string (< 70 chars),\n'
-        '  "headline": string (short 3-6 word banner),\n'
-        '  "tags": list of 6 English tags including country/region,\n'
-        '  "scenes": list of {"narration": string, "image_prompt": string}\n'
+        '  "headline": string (short 3-5 word banner),\n'
+        '  "keywords_line": string (1-sentence summary with core keywords for description line 1-2),\n'
+        '  "playlist": string (one of: Middle East & Gulf Explained, South Asia & Pakistan Briefs, Europe & NATO Security, US Foreign Policy & Diplomacy, Global Flashpoints: Timelines),\n'
+        '  "pinned_comment": string (1 thoughtful question inviting viewer perspective),\n'
+        '  "tags": list of 4-5 English tags including country/region,\n'
+        '  "scenes": list of 4-5 {"narration": string, "image_prompt": string}\n'
     )
     script = ask(prompt, json_mode=True)
     if not isinstance(script, dict) or not script.get("scenes"):
         raise ValueError(f"Invalid LLM script output for {unique_sources[0]['title']}")
 
     title = str(script.get("title", unique_sources[0]["title"]))[:69].strip()
-    tags = [str(t).lstrip("#").strip() for t in script.get("tags", ["WorldNews", "Shorts"])]
+    keywords_line = str(script.get("keywords_line", title)).strip()
+    tags = [str(t).lstrip("#").strip() for t in script.get("tags", ["WorldNews", "Security", "Explained"])][:5]
     sources_str = ", ".join(f"{s['source']} ({s['link']})" for s in unique_sources[:3])
-    hashtag_line = " ".join(f"#{t.replace(' ', '')}" for t in tags[:6] if t)
+    hashtag_line = " ".join(f"#{t.replace(' ', '')}" for t in tags[:4] if t)
+    playlist = str(script.get("playlist", "Global Flashpoints: Timelines")).strip()
+    pinned_comment = str(
+        script.get("pinned_comment", "Which detail of this story do you think will matter most next week?")
+    ).strip()
 
     description = (
-        f"{title}\n\n"
+        f"{title}\n"
+        f"{keywords_line}\n\n"
         f"Source: {sources_str}. Summary written by AI.\n"
         "We update if facts change.\n"
         "Altered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n"
@@ -404,6 +484,10 @@ def generate_news_script(
         "headline": str(script.get("headline", title[:36])).strip(),
         "description": description,
         "tags": tags,
+        "playlist": playlist,
+        "pinned_comment": pinned_comment,
+        "format": script_format,
+        "layout": visual_layout,
         "scenes": script["scenes"],
         "sources": unique_sources,
     }
@@ -440,7 +524,7 @@ def _log_published(entry: dict[str, Any]) -> None:
     write_state(PUBLISHED_STATE_PATH, history)
 
 
-def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
+def run(dry_run: bool = False, max_stories: int = 4) -> list[dict[str, str]]:
     """Run the YouTube International News Shorts pipeline."""
     cfg = load_channel_config()
     if cfg and not cfg.get("enabled", True):
@@ -451,22 +535,30 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
     if not isinstance(published_history, list):
         published_history = []
 
-    max_per_day = int(cfg.get("max_posts_per_day", 12))
+    max_per_day = int(cfg.get("max_posts_per_day", 4))
     posted_today = count_posts_today(published_history)
     if not dry_run and posted_today >= max_per_day:
         logger.info("Daily post cap reached (%d/%d); exiting.", posted_today, max_per_day)
         return []
 
-    limit = min(max_stories, int(cfg.get("daily_limit", max_stories)))
+    limit = min(max_stories, int(cfg.get("daily_limit", max_stories)), max_per_day)
     if not dry_run:
         limit = min(limit, max_per_day - posted_today)
 
     voice = str(cfg.get("voice", DEFAULT_VOICE))
     profile_id = str(cfg.get("buffer_profile_id", ""))
+    niche = str(cfg.get("niche", "world conflict and security explained"))
+    allowed_categories = cfg.get("allowed_categories")
+    posting_slots = cfg.get("posting_slots_utc", ["07:00", "14:00", "20:00"])
 
-    sources = load_news_sources()
-    seen_data = read_state(SEEN_STATE_PATH, default={"seen_ids": []})
+    sources = load_news_sources(allowed_categories=allowed_categories)
+    seen_data = read_state(SEEN_STATE_PATH, default={"seen_ids": [], "last_format": None, "last_layout": None})
     seen_ids = set(seen_data.get("seen_ids", []))
+    last_format = seen_data.get("last_format")
+    last_layout = seen_data.get("last_layout")
+
+    weights_data = read_state(WEIGHTS_STATE_PATH, default={})
+    format_scores = weights_data.get("youtube_format_scores", {}) if isinstance(weights_data, dict) else {}
 
     new_items = poll_feeds(sources, seen_ids)
     if not new_items:
@@ -507,11 +599,20 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
                 seen_ids.add(item["id"])
             continue
 
+        chosen_format = choose_next_format(last_format, format_scores=format_scores)
+        chosen_layout = choose_next_layout(last_layout)
+
         article_texts = [
             fetch_article_text(item["link"]) or item.get("summary", "")
             for item in cluster[:2]
         ]
-        script = generate_news_script(cluster, article_texts)
+        script = generate_news_script(
+            cluster,
+            article_texts,
+            script_format=chosen_format,
+            visual_layout=chosen_layout,
+            niche=niche,
+        )
 
         stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
         work_dir = OUTPUT_DIR / f"{stamp}_{idx}"
@@ -521,7 +622,7 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
         for s_idx, scene in enumerate(script["scenes"]):
             narration = str(scene.get("narration", "")).strip()
             img_prompt = (
-                "minimalist flat vector map or news headline card illustration, "
+                f"minimalist flat vector {chosen_layout.replace('_', ' ')}, "
                 "clean geometric shapes, no realistic photos, no real people, no faces, "
                 + str(scene.get("image_prompt", primary["title"]))
             )
@@ -544,6 +645,7 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
             video_scenes,
             work_dir / f"short_{stamp}_{idx}.mp4",
             headline=script["headline"],
+            layout=chosen_layout,
             music_path="auto",
         )
 
@@ -551,18 +653,27 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
             "video_path": str(video_path),
             "caption": script["description"],
             "title": script["title"],
+            "format": chosen_format,
+            "layout": chosen_layout,
+            "playlist": script["playlist"],
+            "pinned_comment": script["pinned_comment"],
         }
         results.append(payload)
+
+        last_format = chosen_format
+        last_layout = chosen_layout
 
         if not dry_run and buffer_client is not None:
             if not profile_id:
                 raise ValueError("BUFFER_YOUTUBE_PROFILE_ID / buffer_profile_id is required to publish.")
             public_url = upload_video_to_release(video_path)
+            due_at = next_posting_slot(posting_slots)
             pub_resp = buffer_client.publish_video(
                 profile_id=profile_id,
                 video_url=public_url,
                 caption=script["description"],
                 title=script["title"],
+                due_at=due_at,
                 service="youtube",
                 category_id="25",
                 is_ai_generated=True,
@@ -570,6 +681,10 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
             entry = {
                 "title": script["title"],
                 "caption": script["description"],
+                "format": chosen_format,
+                "layout": chosen_layout,
+                "playlist": script["playlist"],
+                "pinned_comment": script["pinned_comment"],
                 "sources": [s["source"] for s in script["sources"]],
                 "link": primary["link"],
                 "video_url": public_url,
@@ -582,7 +697,14 @@ def run(dry_run: bool = False, max_stories: int = 5) -> list[dict[str, str]]:
         for item in cluster:
             seen_ids.add(item["id"])
 
-    write_state(SEEN_STATE_PATH, {"seen_ids": sorted(seen_ids)})
+    write_state(
+        SEEN_STATE_PATH,
+        {
+            "seen_ids": sorted(seen_ids),
+            "last_format": last_format,
+            "last_layout": last_layout,
+        },
+    )
     if not dry_run:
         cleanup_old_releases(max_age_days=7)
     return results

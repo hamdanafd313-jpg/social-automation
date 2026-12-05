@@ -2,15 +2,37 @@
 
 from __future__ import annotations
 
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
 from channels.facebook_reels.channel import (
+    META_AI_DISCLOSURE,
+    REEL_FORMATS,
+    choose_next_format,
     generate_reel_script,
+    is_topic_on_cooldown,
     load_new_topics,
     run,
     topic_id,
 )
+
+
+def test_14_day_topic_cooldown() -> None:
+    now = datetime(2026, 12, 15, 12, 0, tzinfo=timezone.utc)
+    recent = (now - timedelta(days=5)).isoformat()
+    old = (now - timedelta(days=20)).isoformat()
+    history = {"t_recent": recent, "t_old": old}
+
+    assert is_topic_on_cooldown("t_recent", history, cooldown_days=14, now=now) is True
+    assert is_topic_on_cooldown("t_old", history, cooldown_days=14, now=now) is False
+
+
+def test_facebook_format_rotation() -> None:
+    f1 = choose_next_format(None)
+    f2 = choose_next_format(f1)
+    assert f1 != f2
+    assert f1 in REEL_FORMATS
 
 
 def test_load_new_topics_skips_comments_and_seen(tmp_path: Path) -> None:
@@ -39,6 +61,7 @@ def test_generate_reel_script() -> None:
         assert script["title"] == "5 Habits of Successful People"
         assert "?" in script["caption"]
         assert script["caption"].count("#") == 3
+        assert META_AI_DISCLOSURE in script["caption"]
 
 
 def test_facebook_reels_run_dry_run(tmp_path: Path, monkeypatch) -> None:

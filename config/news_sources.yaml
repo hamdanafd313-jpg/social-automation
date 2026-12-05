@@ -1,24 +1,24 @@
 # Established international & Pakistan English RSS news sources for channels/youtube_news.
-# No blogs or social media sources. Each outlet has a trust_level.
+# Filtered by config/channels.yaml -> youtube_news.allowed_categories.
 
 sources:
   - name: Reuters
-    category: international
+    category: world_security
     trust_level: high
     url: https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en
 
   - name: AP News
-    category: international
+    category: world_security
     trust_level: high
     url: https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en
 
   - name: BBC News
-    category: international
+    category: world_security
     trust_level: high
     url: https://feeds.bbci.co.uk/news/world/rss.xml
 
   - name: Al Jazeera English
-    category: international
+    category: world_security
     trust_level: high
     url: https://www.aljazeera.com/xml/rss/all.xml
 

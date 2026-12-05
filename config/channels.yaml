@@ -3,24 +3,34 @@
 channels:
   youtube_news:
     enabled: true
+    niche: "world conflict and security explained"
+    allowed_categories:
+      - world_security
+      - international
+      - pakistan
     buffer_profile_id: "${BUFFER_YOUTUBE_PROFILE_ID}"
     schedule: "*/10 * * * *"
-    daily_limit: 5
-    max_posts_per_day: 12
+    daily_limit: 2
+    max_posts_per_day: 4
     voice: "en-US-AndrewNeural"
-    best_posting_hours_utc:
+    posting_slots_utc:
       - "07:00"  # Gulf late morning / UK morning
-      - "12:00"  # UK midday / US East morning
-      - "15:00"  # Gulf evening / US East late morning
-      - "18:00"  # UK evening / US East afternoon
-      - "21:00"  # US East evening / US West afternoon
+      - "14:00"  # Gulf evening / UK afternoon / US East morning
+      - "20:00"  # UK evening / US East afternoon
 
   facebook_reels:
     enabled: true
+    niche: "practical daily productivity and life mindset"
     buffer_profile_id: "${BUFFER_FACEBOOK_PROFILE_ID}"
-    schedule: "0 6,14,22 * * *"
-    daily_limit: 2
+    schedule: "0 7,14,20 * * *"
+    daily_limit: 1
+    max_posts_per_day: 2
+    topic_cooldown_days: 14
     voice: "en-US-AriaNeural"
+    posting_slots_utc:
+      - "07:00"
+      - "14:00"
+      - "20:00"
 
   tiktok_cartoon:
     enabled: false
