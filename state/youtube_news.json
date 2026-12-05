@@ -21,6 +21,7 @@
     "83d3c1c5f14edbc9",
     "85270e7ac310d11d",
     "8f1107537b30209e",
+    "918c19a0cd79c64c",
     "9223d472d65829f8",
     "98452b15d4961cfa",
     "9a0fb2375b9f39fd",
@@ -37,8 +38,9 @@
     "e1daa974cefeae4f",
     "e4f6aed4ce71fa4a",
     "e81bda032918cb64",
-    "f890a13297c7ee47"
+    "f890a13297c7ee47",
+    "fe4b3558e52e11bb"
   ],
-  "last_format": "explainer",
-  "last_layout": "headline_card"
+  "last_format": "timeline",
+  "last_layout": "split_timeline"
 }
