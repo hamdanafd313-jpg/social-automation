@@ -1,0 +1,23 @@
+# RSS news sources for channels/youtube_news
+# Add or remove outlets here without changing any Python code.
+
+sources:
+  - name: BBC News
+    category: world
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+
+  - name: Al Jazeera
+    category: world
+    url: https://www.aljazeera.com/xml/rss/all.xml
+
+  - name: Reuters
+    category: world
+    url: https://www.reutersagency.com/feed/?best-topics=business-finance&post_type=best
+
+  - name: Dawn
+    category: regional
+    url: https://www.dawn.com/feeds/home
+
+  - name: Geo News
+    category: regional
+    url: https://www.geo.tv/rss/1/1

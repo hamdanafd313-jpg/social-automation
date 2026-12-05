@@ -1,0 +1,22 @@
+# Channel configuration for social-automation
+
+channels:
+  youtube_news:
+    enabled: true
+    buffer_profile_id: "${BUFFER_YOUTUBE_PROFILE_ID}"
+    schedule: "0 */6 * * *"
+    daily_limit: 5
+    voice: "en-US-AndrewNeural"
+
+  facebook_reels:
+    enabled: true
+    buffer_profile_id: "${BUFFER_FACEBOOK_PROFILE_ID}"
+    schedule: "0 12 * * *"
+    daily_limit: 2
+    voice: "en-US-AriaNeural"
+
+  tiktok_cartoon:
+    enabled: false
+    buffer_profile_id: ""
+    schedule: "0 18 * * *"
+    daily_limit: 1
