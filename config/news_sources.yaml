@@ -12,7 +12,7 @@ sources:
 
   - name: Reuters
     category: world
-    url: https://www.reutersagency.com/feed/?best-topics=business-finance&post_type=best
+    url: https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en
 
   - name: Dawn
     category: regional

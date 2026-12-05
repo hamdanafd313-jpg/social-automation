@@ -18,14 +18,25 @@ load_dotenv()
 
 logger = logging.getLogger(__name__)
 
+GEMINI_MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 GEMINI_URL = (
     "https://generativelanguage.googleapis.com/v1beta/models/"
     "{model}:generateContent"
 )
+GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
-DEFAULT_GROQ_MODEL = "llama-3.3-70b-versatile"
+DEFAULT_GEMINI_MODELS = (
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-2.5-flash",
+)
+DEFAULT_GROQ_MODELS = (
+    "llama-3.1-8b-instant",
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b",
+    "llama-3.3-70b-versatile",
+)
 DEFAULT_CACHE_DIR = Path("state/cache/llm")
 
 
@@ -47,14 +58,35 @@ def _cache_key(prompt: str, json_mode: bool) -> str:
     return hashlib.sha256(payload).hexdigest()
 
 
+def _resolve_gemini_model(api_key: str) -> str:
+    try:
+        resp = requests.get(GEMINI_MODELS_URL, params={"key": api_key}, timeout=15)
+        resp.raise_for_status()
+        models = resp.json().get("models", [])
+        candidates = [
+            m["name"].split("/")[-1]
+            for m in models
+            if "generateContent" in m.get("supportedGenerationMethods", [])
+            and "flash" in m.get("name", "").lower()
+            and "lite" not in m.get("name", "").lower()
+        ]
+        if candidates:
+            # Prefer latest version (reverse-sorted)
+            return sorted(candidates, reverse=True)[0]
+    except requests.RequestException:
+        pass
+    return DEFAULT_GEMINI_MODELS[0]
+
+
 def _ask_gemini(
     prompt: str,
     *,
     json_mode: bool,
     api_key: str,
-    model: str = DEFAULT_GEMINI_MODEL,
+    model: str | None = None,
 ) -> str:
-    url = GEMINI_URL.format(model=model)
+    chosen_model = model or _resolve_gemini_model(api_key)
+    url = GEMINI_URL.format(model=chosen_model)
     body: dict[str, Any] = {
         "contents": [{"parts": [{"text": prompt}]}],
     }
@@ -79,19 +111,40 @@ def _ask_gemini(
     return text
 
 
+def _resolve_groq_model(api_key: str) -> str:
+    try:
+        resp = requests.get(
+            GROQ_MODELS_URL,
+            headers={"Authorization": f"Bearer {api_key}"},
+            timeout=15,
+        )
+        resp.raise_for_status()
+        available = {m["id"] for m in resp.json().get("data", []) if "id" in m}
+        for preferred in DEFAULT_GROQ_MODELS:
+            if preferred in available:
+                return preferred
+        for mid in sorted(available):
+            if "whisper" not in mid.lower() and "guard" not in mid.lower():
+                return mid
+    except requests.RequestException:
+        pass
+    return DEFAULT_GROQ_MODELS[0]
+
+
 def _ask_groq(
     prompt: str,
     *,
     json_mode: bool,
     api_key: str,
-    model: str = DEFAULT_GROQ_MODEL,
+    model: str | None = None,
 ) -> str:
+    chosen_model = model or _resolve_groq_model(api_key)
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
     }
     body: dict[str, Any] = {
-        "model": model,
+        "model": chosen_model,
         "messages": [{"role": "user", "content": prompt}],
     }
     if json_mode:
