@@ -279,15 +279,50 @@ def cluster_stories(
     return clusters
 
 
-def rank_clusters(clusters: list[list[dict[str, Any]]], max_stories: int = 4) -> list[list[dict[str, Any]]]:
-    """Rank story clusters by outlet coverage (importance) and freshness."""
-    now_ts = datetime.now(timezone.utc).timestamp()
+TREND_RSS_URLS = (
+    "https://trends.google.com/trending/rss?geo=US",
+    "https://trends.google.com/trending/rss?geo=GB",
+    "https://trends.google.com/trending/rss?geo=PK",
+    "https://trends.google.com/trending/rss?geo=AE",
+)
 
-    def score(cluster: list[dict[str, Any]]) -> tuple[int, float]:
+
+def fetch_trending_terms(urls: tuple[str, ...] = TREND_RSS_URLS) -> set[str]:
+    """Fetch current trending topic keywords from Google Trends RSS (best-effort, free)."""
+    terms: set[str] = set()
+    for url in urls:
+        try:
+            resp = requests.get(
+                url,
+                timeout=5,
+                headers={"User-Agent": "Mozilla/5.0 (compatible; SocialAutomationBot/1.0)"},
+            )
+            resp.raise_for_status()
+            feed = feedparser.parse(resp.content)
+            for entry in getattr(feed, "entries", [])[:15]:
+                terms |= _tokenize(str(entry.get("title", "")))
+        except Exception:
+            continue
+    return terms
+
+
+def rank_clusters(
+    clusters: list[list[dict[str, Any]]],
+    max_stories: int = 4,
+    trending_terms: set[str] | None = None,
+) -> list[list[dict[str, Any]]]:
+    """Autonomously rank story clusters by outlet coverage, trending-topic match, and freshness."""
+    now_ts = datetime.now(timezone.utc).timestamp()
+    trends = trending_terms or set()
+
+    def score(cluster: list[dict[str, Any]]) -> tuple[int, int, float]:
         unique_outlets = len({item["source"] for item in cluster})
+        cluster_words = _tokenize(" ".join(i["title"] for i in cluster))
+        trend_hits = len(cluster_words & trends) if trends else 0
         newest_ts = max(item["published_ts"] for item in cluster)
         age_hours = max(0.0, (now_ts - newest_ts) / 3600.0)
-        return (unique_outlets, -age_hours)
+        # Multi-outlet velocity + trending keyword hits + freshness
+        return (unique_outlets, trend_hits, -age_hours)
 
     ranked = sorted(clusters, key=score, reverse=True)
     return ranked[:max_stories]
@@ -566,7 +601,12 @@ def run(dry_run: bool = False, max_stories: int = 4) -> list[dict[str, str]]:
         return []
 
     clusters = cluster_stories(new_items)
-    ranked_clusters = rank_clusters(clusters, max_stories=len(clusters))
+    trending_terms = fetch_trending_terms()
+    ranked_clusters = rank_clusters(
+        clusters,
+        max_stories=len(clusters),
+        trending_terms=trending_terms,
+    )
 
     results: list[dict[str, str]] = []
     buffer_client = None if dry_run else BufferClient()

@@ -92,7 +92,7 @@ def test_cluster_and_rank_stories() -> None:
     clusters = cluster_stories(items, similarity_threshold=0.30)
     assert len(clusters) == 2
 
-    ranked = rank_clusters(clusters, max_stories=5)
+    ranked = rank_clusters(clusters, max_stories=5, trending_terms={"climate", "summit"})
     assert len(ranked[0]) == 2
 
 

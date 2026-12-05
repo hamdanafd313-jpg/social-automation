@@ -3,11 +3,7 @@
 channels:
   youtube_news:
     enabled: true
-    niche: "world conflict and security explained"
-    allowed_categories:
-      - world_security
-      - international
-      - pakistan
+    niche: "autonomous trending international and Pakistan news"
     buffer_profile_id: "${BUFFER_YOUTUBE_PROFILE_ID}"
     schedule: "*/10 * * * *"
     daily_limit: 2
