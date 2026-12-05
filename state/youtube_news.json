@@ -1,18 +1,22 @@
 {
   "seen_ids": [
+    "02b035ffe16f6589",
     "1b54ce9d43f85970",
     "1ba4398cc97e56e0",
     "2398dd3a393c45a4",
     "44d21596f95346a1",
     "4ba0fd2871d5f570",
     "4d95e7064eb33ac5",
+    "5208aadad060f9b7",
     "5a022f645c69f05b",
     "5eb4924bfad5096a",
     "764401de10fe440c",
     "85270e7ac310d11d",
     "8f1107537b30209e",
+    "9223d472d65829f8",
     "98452b15d4961cfa",
     "9a0fb2375b9f39fd",
+    "9c98ca85f86013a2",
     "9e43cbe2ab8298c6",
     "9ee6c16aa4aaa683",
     "a03a0c2e8d793586",
@@ -26,6 +30,6 @@
     "e81bda032918cb64",
     "f890a13297c7ee47"
   ],
-  "last_format": "timeline",
-  "last_layout": "split_timeline"
+  "last_format": "breaking_update",
+  "last_layout": "map_focus"
 }
