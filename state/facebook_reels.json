@@ -1,4 +1,21 @@
 {
-  "processed_ids": [],
-  "published": []
+  "processed_ids": [
+    "173c2404df1a3f39"
+  ],
+  "published": [
+    {
+      "topic": "5 habits of successful people",
+      "title": "5 Habits of Successful People",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261205-152424/reel_20261205-152151_0.mp4",
+      "buffer_response": {
+        "post": {
+          "id": "6b142cac2a341611cd6c6b85",
+          "text": "Want to jumpstart your success? Tell me your top morning habit in the comments! 🌟 #SuccessHabits #MorningRoutine #DailyGrowth",
+          "dueAt": "2026-12-05T17:56:00.000Z",
+          "status": "scheduled"
+        }
+      },
+      "published_at": "2026-12-05T15:24:28.864633+00:00"
+    }
+  ]
 }
