@@ -1,10 +1,12 @@
 {
   "processed_ids": [
+    "01667a28c5e7a608",
     "173c2404df1a3f39",
     "da312b2da3be6cbc"
   ],
   "topic_history": {
-    "da312b2da3be6cbc": "2026-12-05T22:43:05.151309+00:00"
+    "da312b2da3be6cbc": "2026-12-05T22:43:05.151309+00:00",
+    "01667a28c5e7a608": "2026-12-06T07:00:52.196243+00:00"
   },
   "published": [
     {
@@ -41,8 +43,29 @@
         "external_link": "https://facebook.com/1475211612347241_122107775949564179"
       },
       "published_at": "2026-12-05T22:43:05.151309+00:00"
+    },
+    {
+      "topic": "The 2-minute rule to beat procrastination",
+      "title": "Beat Procrastination with 2 Minutes",
+      "format": "myth_vs_fact",
+      "layout": "minimal_diagram",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-070052/reel_20261206-065946_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122108140395564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1508268f3fff7d72c97f63",
+          "text": "How would you use just 2 minutes to tackle a big task? #ProductivityHack #BeatProcrastination #2MinuteRule #MindsetShift\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-06T07:00:54.908Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122108140395564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122108140395564179"
+      },
+      "published_at": "2026-12-06T07:00:52.196243+00:00"
     }
   ],
-  "last_format": "habit_breakdown",
-  "last_layout": "headline_card"
+  "last_format": "myth_vs_fact",
+  "last_layout": "minimal_diagram"
 }
