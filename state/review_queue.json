@@ -25,5 +25,17 @@
       "Al Jazeera English"
     ],
     "queued_at": "2026-12-05T21:13:43.146001+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+    "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+    "sources": [
+      "The Guardian",
+      "Dawn"
+    ],
+    "queued_at": "2026-12-06T03:53:35.001142+00:00"
   }
 ]
