@@ -49,5 +49,17 @@
       "France 24"
     ],
     "queued_at": "2026-12-06T10:26:20.481789+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXQ3a1RnWE1Qck9MaWQ1b2NLYmlZMko5bHJLeWRrS2Q2RTduM2tkb1VudGJBUUxtV2Vnd0U1OFFsYWZaLThEZFV0Z2czcVB4RGgyOU1La1dpSEhZbk5KdGFwSnZESzAtREM3ek1hSTkzeFpCUGFwcDJjMXNpVmVWVUpKNjdpam1Pc25BSzBGeXJDSHlhVFBKNWtQR3F0ZEhMX3FvMl9WUU12MmdsSWxlalZR?oc=5",
+    "sources": [
+      "Reuters",
+      "AP News"
+    ],
+    "queued_at": "2026-12-06T13:29:59.517769+00:00"
   }
 ]
