@@ -2,11 +2,13 @@
   "processed_ids": [
     "01667a28c5e7a608",
     "173c2404df1a3f39",
+    "4e06ea3b000cad0d",
     "da312b2da3be6cbc"
   ],
   "topic_history": {
     "da312b2da3be6cbc": "2026-12-05T22:43:05.151309+00:00",
-    "01667a28c5e7a608": "2026-12-06T07:00:52.196243+00:00"
+    "01667a28c5e7a608": "2026-12-06T07:00:52.196243+00:00",
+    "4e06ea3b000cad0d": "2026-12-06T14:48:56.952139+00:00"
   },
   "published": [
     {
@@ -64,8 +66,29 @@
         "external_link": "https://facebook.com/1475211612347241_122108140395564179"
       },
       "published_at": "2026-12-06T07:00:52.196243+00:00"
+    },
+    {
+      "topic": "How compound learning changes your career",
+      "title": "Unlock Growth: The Power of Compound Learning",
+      "format": "two_minute_challenge",
+      "layout": "split_timeline",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-144856/reel_20261206-144643_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122108567877564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1575ddc6ec56036c76de23",
+          "text": "What small skill have you added that’s reshaping your career? #LearningEveryday #CareerGrowth #CompoundSkill\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-06T14:49:01.165Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122108567877564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122108567877564179"
+      },
+      "published_at": "2026-12-06T14:48:56.952139+00:00"
     }
   ],
-  "last_format": "myth_vs_fact",
-  "last_layout": "minimal_diagram"
+  "last_format": "two_minute_challenge",
+  "last_layout": "split_timeline"
 }
