@@ -28,5 +28,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-050140/short_20261206-045917_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-06T05:01:46.966260+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "CIA Chief: Russia Unlikely to Weigh Ukraine Deal Until Spring",
+    "caption": "CIA Chief: Russia Unlikely to Weigh Ukraine Deal Until Spring\nUS intelligence assessments indicate Russia is unlikely to consider a deal to end the war in Ukraine before spring.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5), AP News (https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Ukraine #Russia #CIA #Europe #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-071241/short_20261206-071000_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-06T07:12:46.925745+00:00"
   }
 ]
