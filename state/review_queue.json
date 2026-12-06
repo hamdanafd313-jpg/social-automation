@@ -61,5 +61,17 @@
       "AP News"
     ],
     "queued_at": "2026-12-06T13:29:59.517769+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages - AP News",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN0UtU0lYNmM2ck1vRkQwTm9ZMlBtZnIwUkc2T1JsU2JmYk54LW9pZlFRQnEteU5FbFRYd3lJUjJzMldZTE01UF9zZEpxMXktLUtmMGFsdkltb01FbFdKTUdPRjM5Q2NBcGxoRlJ1cHN0MjJHWnZlUko2Uk0wQi1OaXZ6dGRKejFIRXNWUzU4c1JnbE1GUGZBYWJCTTQ0LXJsYnUtY0MtMnh1aG9hRjhsbFF6czhNajVROWtQbzJMaWo5d2lR?oc=5",
+    "sources": [
+      "AP News",
+      "NPR"
+    ],
+    "queued_at": "2026-12-06T14:25:21.500922+00:00"
   }
 ]
