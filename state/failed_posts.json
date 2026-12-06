@@ -58,5 +58,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-112926/short_20261206-112900_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-06T11:29:31.658254+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "NYC Subway Attack: Chef's Death Sparks Hate Crime Demand",
+    "caption": "NYC Subway Attack: Chef's Death Sparks Hate Crime Demand\nNYC subway assault kills chef, sparks hate crime demand.\n\nSource: AP News (https://news.google.com/rss/articles/CBMinAFBVV95cUxNemhwcEZDYzE1R0xCT1RWN2s4c3VCbkVDeEw2NjVpSjNVaEI0YXoyVnBydDd5bjhqekstTjJ5ZXppUVp2S0JOelRkQ25OWWtoYWxvZUlqc2Y1a1BkWVpYR0hiS1I2ckluSlFOVy1NaU5PMnhLM1FSQm8yRGI0T3ZJVDRfaS1QelBGVmlDNGVmaVRrb1NGWFVkc1ppVHQ?oc=5), Al Jazeera English (https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#NYC #UnitedStates #HateCrime #SubwayAttack #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-122452/short_20261206-122255_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-06T12:24:57.877899+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Schumer Announces 2028 Exit, Reshaping U.S. Senate",
+    "caption": "Schumer Announces 2028 Exit, Reshaping U.S. Senate\nSenate leadership change: Chuck Schumer's 2028 exit reshapes U.S. politics amid post‑midterm dynamics.\n\nSource: AP News (https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5), The Guardian (https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#USSenate #ChuckSchumer #USpolitics #Midtermelections #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-122803/short_20261206-122557_1.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-06T12:28:08.024943+00:00"
   }
 ]
