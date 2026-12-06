@@ -37,5 +37,17 @@
       "Dawn"
     ],
     "queued_at": "2026-12-06T03:53:35.001142+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+    "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+    "sources": [
+      "DW",
+      "France 24"
+    ],
+    "queued_at": "2026-12-06T10:26:20.481789+00:00"
   }
 ]
