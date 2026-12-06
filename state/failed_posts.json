@@ -38,5 +38,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-071241/short_20261206-071000_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-06T07:12:46.925745+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Bondi Beach Marks 1st Anniversary of 2025 Massacre",
+    "caption": "Bondi Beach Marks 1st Anniversary of 2025 Massacre\nBondi Beach, 2025 massacre anniversary, Jewish community, Australia, remembrance\n\nSource: Reuters (https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUI0bGs1czhVRjRNMm5fRXBKczFjV1QzN05ENC1XTkRIM1g2NktHZk1GRDdFbDYtaVEyZkFRSWUzQ0tlU1cxbUhIZ05Md3AtMXJZbzFtQnIyOE5qZWF3OGMyRGtWYU5WRk1FYlZzRFhxYUk2VkFtaXY0aWtKQ1dXbkt4RjFWTEcxOUg5NnBlVk5iYWxzSUFnNnR3NExFZDc5aHlxOS0xX3Rha0ZIU3lSTTFRbHkybU9nTEZLb0tjcXFsZk5tYkE?oc=5), BBC News (https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Australia #BondiBeach #Hanukkah #Massacre #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-112626/short_20261206-112341_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-06T11:26:32.657848+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Hezbollah Protests Escalate: Lebanon Faces Political Tension",
+    "caption": "Hezbollah Protests Escalate: Lebanon Faces Political Tension\nHezbollah protests, Lebanese army, political campaign, court case.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5), BBC News (https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Lebanon #Hezbollah #MiddleEast #PoliticalTension #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-112926/short_20261206-112900_1.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-06T11:29:31.658254+00:00"
   }
 ]
