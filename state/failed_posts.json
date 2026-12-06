@@ -88,5 +88,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-161647/short_20261206-161421_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-06T16:16:53.530438+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Trump Names Michael Waltz as Press Secretary – What It Means",
+    "caption": "Trump Names Michael Waltz as Press Secretary – What It Means\nMichael Waltz appointed Trump press secretary amid campaign strategy shift.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5), AP News (https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1FtdFBrQ0FnVHMycVBoaEtJTWlLdU5rR2YzcXd4UjBHTS1sTW5GVzBXdmh0MDBsQ1pMN1ZYSm9CY1pEQVZnNnBvUjhjemlCOHZGY3pabmItZjE3dGJ6Vlc4QVh2MFBVU1BFaVBScFZ4WFRySTdKN2tlNl83NjI0cU5CamhQX29SMWJMYXFLbFBlRXZYSVhGMWY3TXpOaU4xTlIzdlI2bVR6Mms?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Trump #MichaelWaltz #USPolitics #UnitedStates #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261206-171342/short_20261206-171151_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-06T17:13:48.134569+00:00"
   }
 ]

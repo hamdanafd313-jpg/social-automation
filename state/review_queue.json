@@ -73,5 +73,17 @@
       "NPR"
     ],
     "queued_at": "2026-12-06T14:25:21.500922+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Hamas military chief killed in overnight Gaza strike",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "France 24"
+    ],
+    "queued_at": "2026-12-06T17:13:48.135193+00:00"
   }
 ]
