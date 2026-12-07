@@ -177,5 +177,33 @@
       "external_link": null
     },
     "published_at": "2026-12-07T00:10:22.634165+00:00"
+  },
+  {
+    "title": "Bondi Beach Anniversary: One Year After the Tragedy",
+    "caption": "Bondi Beach Anniversary: One Year After the Tragedy\nBondi Beach anniversary, Hanukkah, Australia shooting, memorial, community solidarity.\n\nSource: BBC News (https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss), France 24 (https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#BondiBeach #Australia #Hanukkah #MassShootings #Shorts",
+    "format": "timeline",
+    "layout": "split_timeline",
+    "playlist": "Global Flashpoints: Timelines",
+    "pinned_comment": "How do communities rebuild after such tragedies?",
+    "sources": [
+      "BBC News",
+      "France 24"
+    ],
+    "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261207-012258/short_20261207-012046_0.mp4",
+    "publish_status": "failed",
+    "post_link": "",
+    "buffer_response": {
+      "post": {
+        "id": "6b160a74ae5ec0475a85a1e2",
+        "text": "Bondi Beach Anniversary: One Year After the Tragedy\nBondi Beach anniversary, Hanukkah, Australia shooting, memorial, community solidarity.\n\nSource: BBC News (https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss), France 24 (https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#BondiBeach #Australia #Hanukkah #MassShootings #Shorts",
+        "dueAt": "2026-12-07T01:23:00.894Z",
+        "status": "error",
+        "externalLink": null
+      },
+      "outcome": "failed",
+      "external_link": null
+    },
+    "published_at": "2026-12-07T01:23:02.228737+00:00"
   }
 ]
