@@ -3,12 +3,14 @@
     "01667a28c5e7a608",
     "173c2404df1a3f39",
     "4e06ea3b000cad0d",
+    "b10dd5234318c5e8",
     "da312b2da3be6cbc"
   ],
   "topic_history": {
     "da312b2da3be6cbc": "2026-12-05T22:43:05.151309+00:00",
     "01667a28c5e7a608": "2026-12-06T07:00:52.196243+00:00",
-    "4e06ea3b000cad0d": "2026-12-06T14:48:56.952139+00:00"
+    "4e06ea3b000cad0d": "2026-12-06T14:48:56.952139+00:00",
+    "b10dd5234318c5e8": "2026-12-07T07:28:30.483304+00:00"
   },
   "published": [
     {
@@ -87,8 +89,29 @@
         "external_link": "https://facebook.com/1475211612347241_122108567877564179"
       },
       "published_at": "2026-12-06T14:48:56.952139+00:00"
+    },
+    {
+      "topic": "3 mindset shifts for deep focus",
+      "title": "3 Mindset Shifts for Deep Focus",
+      "format": "surprising_science",
+      "layout": "map_focus",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261207-072830/reel_20261207-072609_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122109277041564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b16602185735df213a49af7",
+          "text": "Which shift do you find hardest to stick to? #DeepFocus #Productivity #MindsetShift #StayFocused\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-07T07:28:33.217Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122109277041564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122109277041564179"
+      },
+      "published_at": "2026-12-07T07:28:30.483304+00:00"
     }
   ],
-  "last_format": "two_minute_challenge",
-  "last_layout": "split_timeline"
+  "last_format": "surprising_science",
+  "last_layout": "map_focus"
 }
