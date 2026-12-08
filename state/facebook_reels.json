@@ -2,6 +2,7 @@
   "processed_ids": [
     "01667a28c5e7a608",
     "173c2404df1a3f39",
+    "27fc047db379ad04",
     "4e06ea3b000cad0d",
     "b10dd5234318c5e8",
     "da312b2da3be6cbc",
@@ -14,7 +15,8 @@
     "4e06ea3b000cad0d": "2026-12-06T14:48:56.952139+00:00",
     "b10dd5234318c5e8": "2026-12-07T07:28:30.483304+00:00",
     "fff71cafe0d56a07": "2026-12-07T14:58:47.665796+00:00",
-    "ea9b8d4ba313794c": "2026-12-08T07:09:17.721460+00:00"
+    "ea9b8d4ba313794c": "2026-12-08T07:09:17.721460+00:00",
+    "27fc047db379ad04": "2026-12-08T15:02:48.686209+00:00"
   },
   "published": [
     {
@@ -156,8 +158,29 @@
         "external_link": "https://facebook.com/1475211612347241_122110316031564179"
       },
       "published_at": "2026-12-08T07:09:17.721460+00:00"
+    },
+    {
+      "topic": "3 simple ways to remember people's names",
+      "title": "Remember Names in 3 Simple Steps",
+      "format": "two_minute_challenge",
+      "layout": "split_timeline",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261208-150248/reel_20261208-150124_0.mp4",
+      "publish_status": "sending",
+      "post_link": "",
+      "buffer_response": {
+        "post": {
+          "id": "6b181c1cf4ed5f4a283280dc",
+          "text": "What’s your favorite quick trick to remember someone’s name? #Productivity #LifeMindset #RememberNames #DailyHabits\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-08T15:02:52.160Z",
+          "status": "sending",
+          "externalLink": null
+        },
+        "outcome": "sending",
+        "external_link": null
+      },
+      "published_at": "2026-12-08T15:02:48.686209+00:00"
     }
   ],
-  "last_format": "myth_vs_fact",
-  "last_layout": "minimal_diagram"
+  "last_format": "two_minute_challenge",
+  "last_layout": "split_timeline"
 }
