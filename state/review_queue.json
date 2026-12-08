@@ -85,5 +85,18 @@
       "France 24"
     ],
     "queued_at": "2026-12-06T17:13:48.135193+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Belgian murderer swaps clothes with daughter to escape prison",
+    "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "Al Jazeera English",
+      "The Guardian"
+    ],
+    "queued_at": "2026-12-08T00:42:25.497151+00:00"
   }
 ]
