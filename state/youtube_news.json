@@ -32,6 +32,7 @@
     "5602132f03822986",
     "5886e85bf9453ab4",
     "5a022f645c69f05b",
+    "5bb27f4fde06e333",
     "5eb4924bfad5096a",
     "6edc38fa1c07cc0e",
     "7340d0740c88a4b4",
@@ -50,6 +51,7 @@
     "918c19a0cd79c64c",
     "9223d472d65829f8",
     "93a4098a5608eb57",
+    "93c7b929693d0ab6",
     "95fa041657680ac0",
     "98452b15d4961cfa",
     "9950d5e2ebe5f71f",
@@ -92,6 +94,6 @@
     "f890a13297c7ee47",
     "fe4b3558e52e11bb"
   ],
-  "last_format": "breaking_update",
-  "last_layout": "map_focus"
+  "last_format": "explainer",
+  "last_layout": "headline_card"
 }
