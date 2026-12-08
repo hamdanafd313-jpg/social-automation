@@ -5,6 +5,7 @@
     "4e06ea3b000cad0d",
     "b10dd5234318c5e8",
     "da312b2da3be6cbc",
+    "ea9b8d4ba313794c",
     "fff71cafe0d56a07"
   ],
   "topic_history": {
@@ -12,7 +13,8 @@
     "01667a28c5e7a608": "2026-12-06T07:00:52.196243+00:00",
     "4e06ea3b000cad0d": "2026-12-06T14:48:56.952139+00:00",
     "b10dd5234318c5e8": "2026-12-07T07:28:30.483304+00:00",
-    "fff71cafe0d56a07": "2026-12-07T14:58:47.665796+00:00"
+    "fff71cafe0d56a07": "2026-12-07T14:58:47.665796+00:00",
+    "ea9b8d4ba313794c": "2026-12-08T07:09:17.721460+00:00"
   },
   "published": [
     {
@@ -133,8 +135,29 @@
         "external_link": "https://facebook.com/1475211612347241_122109714597564179"
       },
       "published_at": "2026-12-07T14:58:47.665796+00:00"
+    },
+    {
+      "topic": "The 5-second rule to start hard tasks",
+      "title": "The 5-Second Rule: Start Hard Tasks Fast",
+      "format": "myth_vs_fact",
+      "layout": "minimal_diagram",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261208-070917/reel_20261208-070725_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122110316031564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b17ad21eec48920d0f5e497",
+          "text": "Ever felt stuck before you even begin a tough task? #Productivity #Mindset #TimeManagement #StartNow\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-08T07:09:21.402Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122110316031564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122110316031564179"
+      },
+      "published_at": "2026-12-08T07:09:17.721460+00:00"
     }
   ],
-  "last_format": "habit_breakdown",
-  "last_layout": "headline_card"
+  "last_format": "myth_vs_fact",
+  "last_layout": "minimal_diagram"
 }
