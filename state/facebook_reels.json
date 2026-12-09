@@ -5,6 +5,7 @@
     "27fc047db379ad04",
     "4e06ea3b000cad0d",
     "6c6ba0c768e35fa0",
+    "96f562715bb5058c",
     "b10dd5234318c5e8",
     "da312b2da3be6cbc",
     "ea9b8d4ba313794c",
@@ -18,7 +19,8 @@
     "fff71cafe0d56a07": "2026-12-07T14:58:47.665796+00:00",
     "ea9b8d4ba313794c": "2026-12-08T07:09:17.721460+00:00",
     "27fc047db379ad04": "2026-12-08T15:02:48.686209+00:00",
-    "6c6ba0c768e35fa0": "2026-12-09T07:39:22.761698+00:00"
+    "6c6ba0c768e35fa0": "2026-12-09T07:39:22.761698+00:00",
+    "96f562715bb5058c": "2026-12-09T15:38:33.660491+00:00"
   },
   "published": [
     {
@@ -202,8 +204,29 @@
         "external_link": "https://facebook.com/1475211612347241_122110895895564179"
       },
       "published_at": "2026-12-09T07:39:22.761698+00:00"
+    },
+    {
+      "topic": "How to organize your desk in 5 minutes",
+      "title": "Reset Your Desk in 5 Minutes—Quick Declutter",
+      "format": "habit_breakdown",
+      "layout": "headline_card",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261209-153833/reel_20261209-153739_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122111101587564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1975fc5f0fd5b727994d92",
+          "text": "What’s the first thing you clear off your desk? #DeskLife #ProductivityHack #5MinuteFix\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-09T15:38:36.921Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122111101587564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122111101587564179"
+      },
+      "published_at": "2026-12-09T15:38:33.660491+00:00"
     }
   ],
-  "last_format": "surprising_science",
-  "last_layout": "map_focus"
+  "last_format": "habit_breakdown",
+  "last_layout": "headline_card"
 }
