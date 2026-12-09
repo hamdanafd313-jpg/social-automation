@@ -4,6 +4,7 @@
     "173c2404df1a3f39",
     "27fc047db379ad04",
     "4e06ea3b000cad0d",
+    "6c6ba0c768e35fa0",
     "b10dd5234318c5e8",
     "da312b2da3be6cbc",
     "ea9b8d4ba313794c",
@@ -16,7 +17,8 @@
     "b10dd5234318c5e8": "2026-12-07T07:28:30.483304+00:00",
     "fff71cafe0d56a07": "2026-12-07T14:58:47.665796+00:00",
     "ea9b8d4ba313794c": "2026-12-08T07:09:17.721460+00:00",
-    "27fc047db379ad04": "2026-12-08T15:02:48.686209+00:00"
+    "27fc047db379ad04": "2026-12-08T15:02:48.686209+00:00",
+    "6c6ba0c768e35fa0": "2026-12-09T07:39:22.761698+00:00"
   },
   "published": [
     {
@@ -179,8 +181,29 @@
         "external_link": null
       },
       "published_at": "2026-12-08T15:02:48.686209+00:00"
+    },
+    {
+      "topic": "Why writing down goals doubles your follow-through",
+      "title": "Why Writing Down Goals Doubles Your Follow‑Through",
+      "format": "surprising_science",
+      "layout": "map_focus",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261209-073922/reel_20261209-073800_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122110895895564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1905ad22af886300eff11b",
+          "text": "Ever wondered why writing goals actually doubles your follow‑through? #productivity #goalsetting #mindset #dailyhabits\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-09T07:39:25.993Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122110895895564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122110895895564179"
+      },
+      "published_at": "2026-12-09T07:39:22.761698+00:00"
     }
   ],
-  "last_format": "two_minute_challenge",
-  "last_layout": "split_timeline"
+  "last_format": "surprising_science",
+  "last_layout": "map_focus"
 }
