@@ -1,6 +1,7 @@
 {
   "processed_ids": [
     "01667a28c5e7a608",
+    "0aeacecf2b526d20",
     "173c2404df1a3f39",
     "27fc047db379ad04",
     "4e06ea3b000cad0d",
@@ -22,7 +23,8 @@
     "27fc047db379ad04": "2026-12-08T15:02:48.686209+00:00",
     "6c6ba0c768e35fa0": "2026-12-09T07:39:22.761698+00:00",
     "96f562715bb5058c": "2026-12-09T15:38:33.660491+00:00",
-    "8296db319676accd": "2026-12-10T07:47:27.869125+00:00"
+    "8296db319676accd": "2026-12-10T07:47:27.869125+00:00",
+    "0aeacecf2b526d20": "2026-12-10T15:40:50.000440+00:00"
   },
   "published": [
     {
@@ -248,8 +250,29 @@
         "external_link": "https://facebook.com/1475211612347241_122111436963564179"
       },
       "published_at": "2026-12-10T07:47:27.869125+00:00"
+    },
+    {
+      "topic": "Why octopuses have three hearts and blue blood",
+      "title": "Three Hearts & Blue Blood: Octopus Life Secrets",
+      "format": "two_minute_challenge",
+      "layout": "split_timeline",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261210-154050/reel_20261210-153844_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122111654667564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1ac8051d992dce05cdca1b",
+          "text": "What other ocean creatures surprise you with unique hearts or blood? #OctopusFacts #MarineMystery #SeaLife #Curiosity\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-10T15:40:53.545Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122111654667564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122111654667564179"
+      },
+      "published_at": "2026-12-10T15:40:50.000440+00:00"
     }
   ],
-  "last_format": "myth_vs_fact",
-  "last_layout": "minimal_diagram"
+  "last_format": "two_minute_challenge",
+  "last_layout": "split_timeline"
 }
