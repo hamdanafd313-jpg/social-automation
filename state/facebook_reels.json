@@ -3,6 +3,7 @@
     "01667a28c5e7a608",
     "0aeacecf2b526d20",
     "173c2404df1a3f39",
+    "18d12dfd05dcb3cb",
     "27fc047db379ad04",
     "4e06ea3b000cad0d",
     "6c6ba0c768e35fa0",
@@ -24,7 +25,8 @@
     "6c6ba0c768e35fa0": "2026-12-09T07:39:22.761698+00:00",
     "96f562715bb5058c": "2026-12-09T15:38:33.660491+00:00",
     "8296db319676accd": "2026-12-10T07:47:27.869125+00:00",
-    "0aeacecf2b526d20": "2026-12-10T15:40:50.000440+00:00"
+    "0aeacecf2b526d20": "2026-12-10T15:40:50.000440+00:00",
+    "18d12dfd05dcb3cb": "2026-12-11T07:39:47.507946+00:00"
   },
   "published": [
     {
@@ -271,8 +273,29 @@
         "external_link": "https://facebook.com/1475211612347241_122111654667564179"
       },
       "published_at": "2026-12-10T15:40:50.000440+00:00"
+    },
+    {
+      "topic": "How trees talk to each other underground",
+      "title": "The Secret Underground Network of Trees",
+      "format": "surprising_science",
+      "layout": "map_focus",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261211-073947/reel_20261211-073741_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122111992629564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1ba8c7623bb28540547cba",
+          "text": "Have you built an invisible support circle that backs you up when work gets overwhelming? #GrowthMindset #ProductivityTips #MentalResilience #NatureWisdom\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-11T07:39:51.688Z",
+          "status": "sending",
+          "externalLink": null
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122111992629564179"
+      },
+      "published_at": "2026-12-11T07:39:47.507946+00:00"
     }
   ],
-  "last_format": "two_minute_challenge",
-  "last_layout": "split_timeline"
+  "last_format": "surprising_science",
+  "last_layout": "map_focus"
 }
