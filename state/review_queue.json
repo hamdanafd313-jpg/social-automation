@@ -98,5 +98,18 @@
       "The Guardian"
     ],
     "queued_at": "2026-12-08T00:42:25.497151+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:deaths",
+    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "DW",
+      "France 24"
+    ],
+    "queued_at": "2026-12-12T00:00:27.386563+00:00"
   }
 ]
