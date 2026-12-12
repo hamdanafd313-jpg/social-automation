@@ -111,5 +111,18 @@
       "France 24"
     ],
     "queued_at": "2026-12-12T00:00:27.386563+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "Al Jazeera English",
+      "The Guardian"
+    ],
+    "queued_at": "2026-12-12T01:34:52.268124+00:00"
   }
 ]
