@@ -11,6 +11,7 @@
     "8296db319676accd",
     "96f562715bb5058c",
     "b10dd5234318c5e8",
+    "d3e746fe4945e81c",
     "da312b2da3be6cbc",
     "ea9b8d4ba313794c",
     "fff71cafe0d56a07"
@@ -28,7 +29,8 @@
     "8296db319676accd": "2026-12-10T07:47:27.869125+00:00",
     "0aeacecf2b526d20": "2026-12-10T15:40:50.000440+00:00",
     "18d12dfd05dcb3cb": "2026-12-11T07:39:47.507946+00:00",
-    "1c6ad281c8a2372f": "2026-12-11T15:33:11.596918+00:00"
+    "1c6ad281c8a2372f": "2026-12-11T15:33:11.596918+00:00",
+    "d3e746fe4945e81c": "2026-12-12T07:22:35.031422+00:00"
   },
   "published": [
     {
@@ -317,8 +319,29 @@
         "external_link": "https://facebook.com/1475211612347241_122112192483564179"
       },
       "published_at": "2026-12-11T15:33:11.596918+00:00"
+    },
+    {
+      "topic": "3 tiny habits that save an hour every day",
+      "title": "Tiny Habits, Big Time: Save 60 Minutes Daily",
+      "format": "myth_vs_fact",
+      "layout": "minimal_diagram",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261212-072235/reel_20261212-072211_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122112490299564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1cf63df30f22d706b0c5b3",
+          "text": "How do you keep those tiny habits in check? #ProductivityHack #TinyHabits #TimeSaving #DailyRoutine\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-12T07:22:37.735Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122112490299564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122112490299564179"
+      },
+      "published_at": "2026-12-12T07:22:35.031422+00:00"
     }
   ],
-  "last_format": "habit_breakdown",
-  "last_layout": "headline_card"
+  "last_format": "myth_vs_fact",
+  "last_layout": "minimal_diagram"
 }
