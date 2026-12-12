@@ -8,6 +8,7 @@
     "27fc047db379ad04",
     "4e06ea3b000cad0d",
     "6c6ba0c768e35fa0",
+    "6c90d19a4ad765c8",
     "8296db319676accd",
     "96f562715bb5058c",
     "b10dd5234318c5e8",
@@ -30,7 +31,8 @@
     "0aeacecf2b526d20": "2026-12-10T15:40:50.000440+00:00",
     "18d12dfd05dcb3cb": "2026-12-11T07:39:47.507946+00:00",
     "1c6ad281c8a2372f": "2026-12-11T15:33:11.596918+00:00",
-    "d3e746fe4945e81c": "2026-12-12T07:22:35.031422+00:00"
+    "d3e746fe4945e81c": "2026-12-12T07:22:35.031422+00:00",
+    "6c90d19a4ad765c8": "2026-12-12T15:02:55.016079+00:00"
   },
   "published": [
     {
@@ -340,8 +342,29 @@
         "external_link": "https://facebook.com/1475211612347241_122112490299564179"
       },
       "published_at": "2026-12-12T07:22:35.031422+00:00"
+    },
+    {
+      "topic": "How to build a realistic Sunday reset routine",
+      "title": "Sunday Reset Blueprint in 45 Seconds",
+      "format": "two_minute_challenge",
+      "layout": "split_timeline",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261212-150255/reel_20261212-150039_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122112660765564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1d62226424bceeb222d13f",
+          "text": "What’s your must‑do Sunday ritual? #SundayReset #Productivity #Mindset #LifeHack\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-12T15:02:58.155Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122112660765564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122112660765564179"
+      },
+      "published_at": "2026-12-12T15:02:55.016079+00:00"
     }
   ],
-  "last_format": "myth_vs_fact",
-  "last_layout": "minimal_diagram"
+  "last_format": "two_minute_challenge",
+  "last_layout": "split_timeline"
 }
