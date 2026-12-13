@@ -124,5 +124,29 @@
       "The Guardian"
     ],
     "queued_at": "2026-12-12T01:34:52.268124+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "France 24"
+    ],
+    "queued_at": "2026-12-13T04:46:06.567495+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "link": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "sources": [
+      "France 24",
+      "NPR"
+    ],
+    "queued_at": "2026-12-13T04:46:06.567956+00:00"
   }
 ]
