@@ -148,5 +148,17 @@
       "NPR"
     ],
     "queued_at": "2026-12-13T04:46:06.567956+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:violence",
+    "title": "Thousands evacuated from a community near Haiti’s capital as forces battle local gangs - AP News",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmVwemExejJnd0FJVUtXMEU3MmlrcXR6T1VTd0o5d1hKbS1ibUtKRlRxcG1LczhVa2poTUFsdjZ1dzRmM3VTT2stWDdPVHNSREduY05EdTVnUWpZQjdETUVwWkdYYjR6T3FVRDBtdVhKSjJ5b2hjWk9IUEEwd1IxRGNYb0h3SHI3RkdaeEtmQzVrcE42ZExIZ01ONA?oc=5",
+    "sources": [
+      "AP News",
+      "DW"
+    ],
+    "queued_at": "2026-12-13T22:19:56.902213+00:00"
   }
 ]
