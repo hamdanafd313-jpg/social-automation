@@ -5,6 +5,7 @@
     "173c2404df1a3f39",
     "18d12dfd05dcb3cb",
     "1c6ad281c8a2372f",
+    "25d315732beb4419",
     "27fc047db379ad04",
     "4e06ea3b000cad0d",
     "6c6ba0c768e35fa0",
@@ -32,7 +33,8 @@
     "18d12dfd05dcb3cb": "2026-12-11T07:39:47.507946+00:00",
     "1c6ad281c8a2372f": "2026-12-11T15:33:11.596918+00:00",
     "d3e746fe4945e81c": "2026-12-12T07:22:35.031422+00:00",
-    "6c90d19a4ad765c8": "2026-12-12T15:02:55.016079+00:00"
+    "6c90d19a4ad765c8": "2026-12-12T15:02:55.016079+00:00",
+    "25d315732beb4419": "2026-12-13T07:53:18.181275+00:00"
   },
   "published": [
     {
@@ -363,8 +365,29 @@
         "external_link": "https://facebook.com/1475211612347241_122112660765564179"
       },
       "published_at": "2026-12-12T15:02:55.016079+00:00"
+    },
+    {
+      "topic": "Why taking a 10-minute walk boosts creativity",
+      "title": "Boost Creativity with a 10‑Minute Walk",
+      "format": "surprising_science",
+      "layout": "map_focus",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261213-075318/reel_20261213-075100_0.mp4",
+      "publish_status": "sending",
+      "post_link": "",
+      "buffer_response": {
+        "post": {
+          "id": "6b1e4ef12efac0defc02f60f",
+          "text": "What’s your favorite way to spark creativity on the go? #CreativityWalk #BrainBoost #ProductivityHacks #WalkingMind\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-13T07:53:21.103Z",
+          "status": "sending",
+          "externalLink": null
+        },
+        "outcome": "sending",
+        "external_link": null
+      },
+      "published_at": "2026-12-13T07:53:18.181275+00:00"
     }
   ],
-  "last_format": "two_minute_challenge",
-  "last_layout": "split_timeline"
+  "last_format": "surprising_science",
+  "last_layout": "map_focus"
 }
