@@ -118,5 +118,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261213-025936/short_20261213-025627_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-13T02:59:41.760933+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Escaped Tiger Recaptured in India After Massive Search",
+    "caption": "Escaped Tiger Recaptured in India After Massive Search\nIndian authorities have recaptured an escaped tiger near Chennai following an extensive search operation involving drones and tracking teams.\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss), DW (https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#India #Chennai #WildlifeSecurity #SouthAsia #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261213-065629/short_20261213-065415_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-13T06:56:35.037092+00:00"
   }
 ]
