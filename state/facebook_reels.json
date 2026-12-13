@@ -13,6 +13,7 @@
     "8296db319676accd",
     "96f562715bb5058c",
     "b10dd5234318c5e8",
+    "b422c5413f2951c3",
     "d3e746fe4945e81c",
     "da312b2da3be6cbc",
     "ea9b8d4ba313794c",
@@ -34,7 +35,8 @@
     "1c6ad281c8a2372f": "2026-12-11T15:33:11.596918+00:00",
     "d3e746fe4945e81c": "2026-12-12T07:22:35.031422+00:00",
     "6c90d19a4ad765c8": "2026-12-12T15:02:55.016079+00:00",
-    "25d315732beb4419": "2026-12-13T07:53:18.181275+00:00"
+    "25d315732beb4419": "2026-12-13T07:53:18.181275+00:00",
+    "b422c5413f2951c3": "2026-12-13T15:02:17.554722+00:00"
   },
   "published": [
     {
@@ -386,8 +388,29 @@
         "external_link": null
       },
       "published_at": "2026-12-13T07:53:18.181275+00:00"
+    },
+    {
+      "topic": "The 80/20 rule explained in 30 seconds",
+      "title": "The 80/20 Rule Explained in 30 Seconds",
+      "format": "habit_breakdown",
+      "layout": "headline_card",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261213-150217/reel_20261213-150003_0.mp4",
+      "publish_status": "sending",
+      "post_link": "",
+      "buffer_response": {
+        "post": {
+          "id": "6b1eb37cbee0e9daaee97c22",
+          "text": "What is one low-value task eating up most of your focus this week? #ProductivityHacks #MindsetShift #TimeManagement\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-13T15:02:20.689Z",
+          "status": "sending",
+          "externalLink": null
+        },
+        "outcome": "sending",
+        "external_link": null
+      },
+      "published_at": "2026-12-13T15:02:17.554722+00:00"
     }
   ],
-  "last_format": "surprising_science",
-  "last_layout": "map_focus"
+  "last_format": "habit_breakdown",
+  "last_layout": "headline_card"
 }
