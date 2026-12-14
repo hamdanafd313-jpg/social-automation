@@ -160,5 +160,17 @@
       "DW"
     ],
     "queued_at": "2026-12-13T22:19:56.902213+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+    "link": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
+    "sources": [
+      "France 24",
+      "NPR"
+    ],
+    "queued_at": "2026-12-14T16:25:10.753507+00:00"
   }
 ]
