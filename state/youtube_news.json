@@ -9,6 +9,7 @@
     "0c07fff247e4f8cb",
     "0c0c4cceb8fa37d2",
     "0fd4a653b5cb089e",
+    "132984f1419a2c6b",
     "147b0ddb1bea8d94",
     "17f7227078c272f8",
     "1880af8316aca4a5",
@@ -91,6 +92,7 @@
     "7aa6808f403a2214",
     "7b5c847aabc60ea5",
     "7bbb274e96d0ef55",
+    "7d9d7080e3768b1e",
     "8126d9ca4f20eda2",
     "8331f175de964204",
     "8371b641d5f1d7e3",
@@ -170,6 +172,6 @@
     "fcca31b4935325b9",
     "fe4b3558e52e11bb"
   ],
-  "last_format": "explainer",
-  "last_layout": "headline_card"
+  "last_format": "timeline",
+  "last_layout": "split_timeline"
 }

@@ -188,5 +188,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-041929/short_20261214-041606_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-14T04:19:35.312558+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Former Canadian Prime Minister Paul Martin Dies at 88",
+    "caption": "Former Canadian Prime Minister Paul Martin Dies at 88\nFormer Canadian Prime Minister and G20 founder Paul Martin has passed away at the age of 88.\n\nSource: DW (https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf), The Guardian (https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Canada #PaulMartin #G20 #CanadianPolitics #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-062417/short_20261214-062102_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-14T06:24:23.432083+00:00"
   }
 ]
