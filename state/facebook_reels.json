@@ -13,6 +13,7 @@
     "6c90d19a4ad765c8",
     "8296db319676accd",
     "96f562715bb5058c",
+    "ab5960cec619f478",
     "b10dd5234318c5e8",
     "b422c5413f2951c3",
     "d3e746fe4945e81c",
@@ -40,7 +41,8 @@
     "25d315732beb4419": "2026-12-13T07:53:18.181275+00:00",
     "b422c5413f2951c3": "2026-12-13T15:02:17.554722+00:00",
     "0ea2d03c99c84575": "2026-12-14T08:08:50.932440+00:00",
-    "f3b0c00d43c90600": "2026-12-14T15:53:05.028883+00:00"
+    "f3b0c00d43c90600": "2026-12-14T15:53:05.028883+00:00",
+    "ab5960cec619f478": "2026-12-14T23:18:14.539905+00:00"
   },
   "published": [
     {
@@ -434,8 +436,29 @@
         "external_link": "https://facebook.com/1475211612347241_122113380411564179"
       },
       "published_at": "2026-12-14T08:08:50.932440+00:00"
+    },
+    {
+      "topic": "Why bananas are technically berries and strawberries are not",
+      "title": "Why Bananas Are Berries (And Strawberries Aren't)",
+      "format": "surprising_science",
+      "layout": "map_focus",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-231814/reel_20261214-231532_0.mp4",
+      "publish_status": "sending",
+      "post_link": "",
+      "buffer_response": {
+        "post": {
+          "id": "6b20793a48a3319c55048d90",
+          "text": "What is another everyday assumption you had that turned out to be completely backwards? #mindsetshift #criticalthinking #curiosity #dailyknowledge\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-14T23:18:18.229Z",
+          "status": "sending",
+          "externalLink": null
+        },
+        "outcome": "sending",
+        "external_link": null
+      },
+      "published_at": "2026-12-14T23:18:14.539905+00:00"
     }
   ],
-  "last_format": "two_minute_challenge",
-  "last_layout": "split_timeline"
+  "last_format": "surprising_science",
+  "last_layout": "map_focus"
 }
