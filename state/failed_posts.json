@@ -208,5 +208,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-090534/short_20261214-090314_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-14T09:05:40.779801+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Deadly Earthquake Strikes China Amid Freezing Rescue Efforts",
+    "caption": "Deadly Earthquake Strikes China Amid Freezing Rescue Efforts\nA deadly earthquake in northwestern China's Gansu province leaves dozens trapped as rescuers race against sub-zero temperatures.\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss), NPR (https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#China #Gansu #Earthquake #AsiaNews #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-110239/short_20261214-110003_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-14T11:02:46.890626+00:00"
   }
 ]
