@@ -228,5 +228,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-124916/short_20261214-124553_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-14T12:49:22.555999+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "France's Budget Vote Keeps Macron’s Cabinet Alive",
+    "caption": "France's Budget Vote Keeps Macron’s Cabinet Alive\nFrance budget no-confidence vote, Macron government, EU stability, parliamentary showdown\n\nSource: Reuters (https://news.google.com/rss/articles/CBMimgFBVV95cUxORkVDeDJuaVlnUVdVRHRiWHJFWXVlX0pnNmlKQUVtSGRab3dvOGpfX3V0ODNMdWtFZ3FzUWFyV0FrMzVCa0NqTlpKU3VMM0RCcmJFSzNwb0psRG9ZNGpPekpWMEFsSnI1YWFhalpZVEhVS0JaUnlKaHJ3amo5MXFKWlBPb2ZDZURQeEJiMXVVcmpnMHJ3c1RxNGxB?oc=5), AP News (https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1prM2xTOUNBenhudEFlM2JldmkxZkZZWElJRWRZZDRmeVFwN1c4UWl2QW4tNFRBSS1vaVBqRjNCdjl3VVV2ZU1YY01aUFhEMlhnYzcwTDBtMFlyLVloeUlsenRhcTQyVUJaS0tsRmw2Mk5TOTRIdG1lY3QtZWltMk1mNUJENWlBdzZ6dXFNNG5Rd0s2RUtCc19Yckh6bVVqam9MN2hEYnAyZTVxYmNmN3F5OA?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#France #EU #BudgetCrisis #Parliament #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-150837/short_20261214-150527_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-14T15:08:43.915776+00:00"
   }
 ]
