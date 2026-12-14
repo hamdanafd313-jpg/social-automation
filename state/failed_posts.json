@@ -198,5 +198,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-062417/short_20261214-062102_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-14T06:24:23.432083+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Gansu Quake: 60+ Dead, 900 Rescuers Rushing",
+    "caption": "Gansu Quake: 60+ Dead, 900 Rescuers Rushing\nGansu earthquake, 5.8 magnitude, 60 deaths, rescue efforts\n\nSource: Al Jazeera English (https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss), France 24 (https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#China #Earthquake #Rescue #Gansu #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-090534/short_20261214-090314_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-14T09:05:40.779801+00:00"
   }
 ]
