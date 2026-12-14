@@ -238,5 +238,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-150837/short_20261214-150527_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-14T15:08:43.915776+00:00"
+  },
+  {
+    "channel_id": "6b13eb918541f09ecb543672",
+    "service": "facebook",
+    "mode": "now",
+    "title": "How to Break Big Goals into 15-Minute Wins",
+    "caption": "What is one big project on your list that could use just 15 minutes of focused attention today? #ProductivityHacks #DailyHabits #GoalSetting #FocusMindset\n\nNote: Voiceover and visuals were created with AI assistance.",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-155305/reel_20261214-155055_0.mp4",
+    "error": "Buffer createPost failed: An unexpected error occurred",
+    "failed_at": "2026-12-14T15:53:10.348111+00:00"
   }
 ]
