@@ -2,6 +2,7 @@
   "processed_ids": [
     "01667a28c5e7a608",
     "0aeacecf2b526d20",
+    "0ea2d03c99c84575",
     "173c2404df1a3f39",
     "18d12dfd05dcb3cb",
     "1c6ad281c8a2372f",
@@ -36,7 +37,8 @@
     "d3e746fe4945e81c": "2026-12-12T07:22:35.031422+00:00",
     "6c90d19a4ad765c8": "2026-12-12T15:02:55.016079+00:00",
     "25d315732beb4419": "2026-12-13T07:53:18.181275+00:00",
-    "b422c5413f2951c3": "2026-12-13T15:02:17.554722+00:00"
+    "b422c5413f2951c3": "2026-12-13T15:02:17.554722+00:00",
+    "0ea2d03c99c84575": "2026-12-14T08:08:50.932440+00:00"
   },
   "published": [
     {
@@ -409,8 +411,29 @@
         "external_link": null
       },
       "published_at": "2026-12-13T15:02:17.554722+00:00"
+    },
+    {
+      "topic": "3 questions to ask yourself before buying anything",
+      "title": "3 Questions to Stop Impulse Buying",
+      "format": "myth_vs_fact",
+      "layout": "minimal_diagram",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261214-080850/reel_20261214-080653_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122113380411564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b1fa4154e5641fbcc1248ef",
+          "text": "Which of these three questions would save you the most money this week? #mindfulspending #intentionality #budgetingtips #smartspending\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-14T08:08:53.853Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122113380411564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122113380411564179"
+      },
+      "published_at": "2026-12-14T08:08:50.932440+00:00"
     }
   ],
-  "last_format": "habit_breakdown",
-  "last_layout": "headline_card"
+  "last_format": "myth_vs_fact",
+  "last_layout": "minimal_diagram"
 }
