@@ -59,6 +59,7 @@
     "4830f38de0395c54",
     "4a294cb8c014de4e",
     "4ba0fd2871d5f570",
+    "4c93444a3bc7ffb8",
     "4d0ba6c158cd6cc0",
     "4d95e7064eb33ac5",
     "50117f7554960a89",
@@ -67,6 +68,7 @@
     "543694854358a831",
     "555fdf8c07e74229",
     "5602132f03822986",
+    "561d9e536582d21c",
     "5886e85bf9453ab4",
     "59c528e170f84d7c",
     "5a022f645c69f05b",
@@ -117,6 +119,7 @@
     "93c7b929693d0ab6",
     "95fa041657680ac0",
     "97a81c12fbd00688",
+    "9842f27fe4d0223f",
     "98452b15d4961cfa",
     "98a5bf024f1749d7",
     "98be97cf6e8c0679",
@@ -143,6 +146,7 @@
     "b3a49862a02ca42a",
     "b71c021708a48c5a",
     "b849ed010120364a",
+    "b9717c1339244501",
     "bc5264acf2c1ef7f",
     "bd09c215a52645c4",
     "c0acf1912b2c4a63",
@@ -151,6 +155,7 @@
     "c41e6d4ebe089e2f",
     "c7d93901413f0d10",
     "c94b1c911f25b49b",
+    "cc76feec8ee187b5",
     "cef72ae4d26394da",
     "d18fc28c8968af6f",
     "d309107ecd3648f3",
@@ -163,6 +168,7 @@
     "d8a47ad56dce4c0d",
     "d91a60f5e42d6235",
     "d996a66ee9e5dc0c",
+    "dbbc4e024b7d939d",
     "dbec65b0ee56bdf0",
     "ddf8cb2936c8f03a",
     "e045d7cc4011594e",
@@ -188,6 +194,6 @@
     "fcca31b4935325b9",
     "fe4b3558e52e11bb"
   ],
-  "last_format": "breaking_update",
-  "last_layout": "map_focus"
+  "last_format": "timeline",
+  "last_layout": "split_timeline"
 }
