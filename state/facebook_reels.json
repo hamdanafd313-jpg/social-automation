@@ -13,6 +13,7 @@
     "6c90d19a4ad765c8",
     "8296db319676accd",
     "96f562715bb5058c",
+    "a3b0b30e911dce3b",
     "ab5960cec619f478",
     "b10dd5234318c5e8",
     "b422c5413f2951c3",
@@ -42,7 +43,8 @@
     "b422c5413f2951c3": "2026-12-13T15:02:17.554722+00:00",
     "0ea2d03c99c84575": "2026-12-14T08:08:50.932440+00:00",
     "f3b0c00d43c90600": "2026-12-14T15:53:05.028883+00:00",
-    "ab5960cec619f478": "2026-12-14T23:18:14.539905+00:00"
+    "ab5960cec619f478": "2026-12-14T23:18:14.539905+00:00",
+    "a3b0b30e911dce3b": "2026-12-15T07:46:55.732583+00:00"
   },
   "published": [
     {
@@ -457,8 +459,29 @@
         "external_link": null
       },
       "published_at": "2026-12-14T23:18:14.539905+00:00"
+    },
+    {
+      "topic": "How astronauts sleep in zero gravity",
+      "title": "The Astronaut Secret to Deeper Sleep",
+      "format": "habit_breakdown",
+      "layout": "headline_card",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261215-074655/reel_20261215-074413_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122114025717564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b20f07280293ebbbd4265c5",
+          "text": "What is the one pre-bed habit that instantly calms your mind? #sleephabits #eveningroutine #productivitytips #mindsetshift\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-15T07:46:58.992Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122114025717564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122114025717564179"
+      },
+      "published_at": "2026-12-15T07:46:55.732583+00:00"
     }
   ],
-  "last_format": "surprising_science",
-  "last_layout": "map_focus"
+  "last_format": "habit_breakdown",
+  "last_layout": "headline_card"
 }
