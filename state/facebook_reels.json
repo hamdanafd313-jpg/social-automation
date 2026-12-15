@@ -21,6 +21,7 @@
     "da312b2da3be6cbc",
     "ea9b8d4ba313794c",
     "f3b0c00d43c90600",
+    "f567f7041bf115a5",
     "fff71cafe0d56a07"
   ],
   "topic_history": {
@@ -44,7 +45,8 @@
     "0ea2d03c99c84575": "2026-12-14T08:08:50.932440+00:00",
     "f3b0c00d43c90600": "2026-12-14T15:53:05.028883+00:00",
     "ab5960cec619f478": "2026-12-14T23:18:14.539905+00:00",
-    "a3b0b30e911dce3b": "2026-12-15T07:46:55.732583+00:00"
+    "a3b0b30e911dce3b": "2026-12-15T07:46:55.732583+00:00",
+    "f567f7041bf115a5": "2026-12-15T15:34:19.638481+00:00"
   },
   "published": [
     {
@@ -480,8 +482,29 @@
         "external_link": "https://facebook.com/1475211612347241_122114025717564179"
       },
       "published_at": "2026-12-15T07:46:55.732583+00:00"
+    },
+    {
+      "topic": "3 polite ways to say no without feeling guilty",
+      "title": "3 Polite Ways to Say No Without Guilt",
+      "format": "myth_vs_fact",
+      "layout": "minimal_diagram",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261215-153419/reel_20261215-153229_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122114178939564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b215dfe82bce36363b3e72a",
+          "text": "What’s your go-to guilt‑free no? #ProductivityTips #MindsetHack #SayNo\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-15T15:34:23.006Z",
+          "status": "sending",
+          "externalLink": null
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122114178939564179"
+      },
+      "published_at": "2026-12-15T15:34:19.638481+00:00"
     }
   ],
-  "last_format": "habit_breakdown",
-  "last_layout": "headline_card"
+  "last_format": "myth_vs_fact",
+  "last_layout": "minimal_diagram"
 }
