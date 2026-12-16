@@ -338,5 +338,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-083708/short_20261216-083430_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-16T08:37:17.196672+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "G20 Summit Ends, Ukraine War Omitted",
+    "caption": "G20 Summit Ends, Ukraine War Omitted\nG20 summit conclusion, Trump, Ukraine omission, global politics\n\nSource: France 24 (https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus), NPR (https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#G20 #Trump #Ukraine #US #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-093613/short_20261216-093400_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-16T09:36:23.225129+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Ukraine-Russia Prisoner Swap Stalled by Overnight Strikes",
+    "caption": "Ukraine-Russia Prisoner Swap Stalled by Overnight Strikes\nUkraine-Russia prisoner swap unfolds amid overnight missile strikes, highlighting fragile peace talks.\n\nSource: BBC News (https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Ukraine #Russia #Belarus #PrisonerSwap #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-093928/short_20261216-093717_1.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-16T09:39:35.388785+00:00"
   }
 ]
