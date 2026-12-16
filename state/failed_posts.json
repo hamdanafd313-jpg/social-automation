@@ -308,5 +308,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-023716/short_20261216-023407_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-16T02:37:22.818797+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Pike River Mine: 16 Years Later, First Arrest",
+    "caption": "Pike River Mine: 16 Years Later, First Arrest\nPike River mine explosion, New Zealand, manslaughter charges, extradition, 2010 disaster\n\nSource: Reuters (https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXFpTGp2ckJBQnlycUJoZmZFRlNMaklzRUEwRmVyNVNXT2NtSDBOd3Zjdk5McFQ0Y3V2N0padTZMVHRzRElnV1ZxWmlmNTROZGxyNHhaRHhKUnM3MVJHVmJxRFhPV19SQzBoSUY4UmdJWHJuWnp0bVRZS29DQUY5U0lreklYanRSTzV3RUlneTd4dWdYZUQtcnhQTEpDYnRsdmpRT1J5RlZiNU03Z0ZjNnBKVUVqdE9vaE96eERUYVdzOWY0?oc=5), Al Jazeera English (https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#NewZealand #PikeRiverMine #IndustrialSafety #Extradition #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-062715/short_20261216-062510_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-16T06:27:21.520651+00:00"
   }
 ]
