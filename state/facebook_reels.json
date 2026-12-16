@@ -9,6 +9,7 @@
     "25d315732beb4419",
     "27fc047db379ad04",
     "4e06ea3b000cad0d",
+    "63123d5eea98fbf2",
     "6c6ba0c768e35fa0",
     "6c90d19a4ad765c8",
     "8296db319676accd",
@@ -48,7 +49,8 @@
     "ab5960cec619f478": "2026-12-14T23:18:14.539905+00:00",
     "a3b0b30e911dce3b": "2026-12-15T07:46:55.732583+00:00",
     "f567f7041bf115a5": "2026-12-15T15:34:19.638481+00:00",
-    "e4d6a30d83226b88": "2026-12-16T06:48:25.987669+00:00"
+    "e4d6a30d83226b88": "2026-12-16T06:48:25.987669+00:00",
+    "63123d5eea98fbf2": "2026-12-16T14:49:41.242789+00:00"
   },
   "published": [
     {
@@ -526,8 +528,29 @@
         "external_link": "https://facebook.com/1475211612347241_122114413323564179"
       },
       "published_at": "2026-12-16T06:48:25.987669+00:00"
+    },
+    {
+      "topic": "How one small skill learned each month adds up",
+      "title": "Tiny Skills, Big Growth",
+      "format": "surprising_science",
+      "layout": "map_focus",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-144941/reel_20261216-144651_0.mp4",
+      "publish_status": "sending",
+      "post_link": "",
+      "buffer_response": {
+        "post": {
+          "id": "6b22a50d7b4a91dfccfeb53c",
+          "text": "Which tiny skill will you start learning this month? #Productivity #Mindset #HabitBuilding\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-16T14:49:49.247Z",
+          "status": "sending",
+          "externalLink": null
+        },
+        "outcome": "sending",
+        "external_link": null
+      },
+      "published_at": "2026-12-16T14:49:41.242789+00:00"
     }
   ],
-  "last_format": "two_minute_challenge",
-  "last_layout": "split_timeline"
+  "last_format": "surprising_science",
+  "last_layout": "map_focus"
 }
