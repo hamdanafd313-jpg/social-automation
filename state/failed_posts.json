@@ -318,5 +318,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-062715/short_20261216-062510_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-16T06:27:21.520651+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Ukraine-Russia POW Swap: 500 Each Exchange Marks Milestone",
+    "caption": "Ukraine-Russia POW Swap: 500 Each Exchange Marks Milestone\n500 Ukraine-Russia prisoners exchanged; record swap; war negotiation; future phases\n\nSource: France 24 (https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says), NPR (https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Ukraine #Russia #POW #Conflict #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-073849/short_20261216-073622_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-16T07:38:57.569635+00:00"
   }
 ]

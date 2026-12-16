@@ -3,6 +3,7 @@
     "02b035ffe16f6589",
     "03d5fada204d6a6a",
     "05745204590600bd",
+    "06fcf04ca7e7d9a9",
     "09b763917a2325e9",
     "0ac3c34a7bd33c01",
     "0b10d470021612dc",
@@ -208,9 +209,10 @@
     "f87b333dea7be4ac",
     "f890a13297c7ee47",
     "fc9ec107657a1121",
+    "fcc8e5c3960e0d7b",
     "fcca31b4935325b9",
     "fe4b3558e52e11bb"
   ],
-  "last_format": "timeline",
-  "last_layout": "split_timeline"
+  "last_format": "three_things",
+  "last_layout": "minimal_diagram"
 }
