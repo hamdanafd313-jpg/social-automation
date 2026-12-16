@@ -378,5 +378,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-113541/short_20261216-113138_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-16T11:35:47.553127+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Far‑Right Party Attends Holocaust Tribute, Sparks Outrage",
+    "caption": "Far‑Right Party Attends Holocaust Tribute, Sparks Outrage\nFrance far‑right party to attend Holocaust survivor tribute sparks controversy.\n\nSource: France 24 (https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes), The Guardian (https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#France #Holocaust #NationalRally #Far-Right #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-133049/short_20261216-132553_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-16T13:31:05.532153+00:00"
   }
 ]

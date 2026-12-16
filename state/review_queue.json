@@ -172,5 +172,17 @@
       "NPR"
     ],
     "queued_at": "2026-12-14T16:25:10.753507+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:violence",
+    "title": "South Africa's top court strikes down rape law loophole over consent - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGxWRWpyNkFGcWtoSC1ORDBuY1pJeE1lYzBUZnJqS2dSWXhNdmdBMkVLN1dXZ1VRWUxwVWpMb2FvelFFRFMtVkIwMXNxTXRFOGtxUUFtdjVIampVYlptVWpwTENuRVljTmlCS3lqVEU5a1U3cHVyQmxVU0ZPSU0xc3lLTWNTQ1I0b3ZXR0RmQ21WSW9oc3FqTDZCdl9BRG9XTGl0eUplaGNGam5TVjhtdkZjb2c5ZHc?oc=5",
+    "sources": [
+      "Reuters",
+      "BBC News"
+    ],
+    "queued_at": "2026-12-16T13:31:05.533919+00:00"
   }
 ]
