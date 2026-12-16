@@ -388,5 +388,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-133049/short_20261216-132553_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-16T13:31:05.532153+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Brazil, Canada, Mexico Sign Pact – US Unfazed",
+    "caption": "Brazil, Canada, Mexico Sign Pact – US Unfazed\nBrazil, Canada, Mexico trade pact, US stance, organized crime, G20.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMimwFBVV95cUxOXzZMY3h3Mlp6bUJpaTgtNlEzdHN4OVJoWXpxeTZzT1pLSWNiNm9GVDBsLXZFQjA2c3h4aTVpOHRpQ0dZNDFnTkhPeE1CQVZyRVFzVGtSeUpNN2pMaHRPTEpKMVhDdk1IUWkyVk9zTmk3V2pMRDBZVTQtMWE3cVpEM3BfdExoOFVKZnFyWjc1Tm40WW5HWWlWUzBCUQ?oc=5), AP News (https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdW9HNkVzTmx3NTNxZGhsbUpfeUJsQlF2VTE1UzhEYUFmVDBLRmdaZlJrRjZYdUdDRm5uRlhKMkQtWUJ1VWN1a3puX2RHbXlBeTdGeWFxV2dtV202alRiV3B3VHkxbk9NY2dpeVhzRU5mWkw0VlZnckVBRWRlazZkUUZEc2NONEFFc3JNbjY4S0RzQVkxOFFobTlSWFN1RExOT3FNeEx4cUZldw?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Brazil #Canada #Mexico #UnitedStates #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-151930/short_20261216-151602_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-16T15:19:52.456422+00:00"
   }
 ]
