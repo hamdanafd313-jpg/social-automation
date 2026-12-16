@@ -184,5 +184,18 @@
       "BBC News"
     ],
     "queued_at": "2026-12-16T13:31:05.533919+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+    "sources": [
+      "Reuters",
+      "BBC News",
+      "DW"
+    ],
+    "queued_at": "2026-12-16T17:18:42.106139+00:00"
   }
 ]
