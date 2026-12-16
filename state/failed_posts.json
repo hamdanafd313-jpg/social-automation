@@ -268,5 +268,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-004357/short_20261216-004045_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-16T00:44:03.603098+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "US Border Patrol Agent Charged With Murder in Minneapolis",
+    "caption": "US Border Patrol Agent Charged With Murder in Minneapolis\nA US Border Patrol agent faces state murder charges in Minneapolis following the fatal shooting of Alex Pretti.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5), AP News (https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#USNews #Minneapolis #BorderPatrol #LegalNews #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-014929/short_20261216-014638_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-16T01:49:35.376123+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "500 POWs Exchanged Between Russia & Ukraine – First Day of Swap",
+    "caption": "500 POWs Exchanged Between Russia & Ukraine – First Day of Swap\nRussia and Ukraine exchange 500 prisoners each in first swap day, a key step in ongoing conflict.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5), AP News (https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Russia #Ukraine #PrisonerSwap #Europe #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-015238/short_20261216-015026_1.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-16T01:52:44.527551+00:00"
   }
 ]
