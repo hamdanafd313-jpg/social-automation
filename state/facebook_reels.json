@@ -19,6 +19,7 @@
     "b422c5413f2951c3",
     "d3e746fe4945e81c",
     "da312b2da3be6cbc",
+    "e4d6a30d83226b88",
     "ea9b8d4ba313794c",
     "f3b0c00d43c90600",
     "f567f7041bf115a5",
@@ -46,7 +47,8 @@
     "f3b0c00d43c90600": "2026-12-14T15:53:05.028883+00:00",
     "ab5960cec619f478": "2026-12-14T23:18:14.539905+00:00",
     "a3b0b30e911dce3b": "2026-12-15T07:46:55.732583+00:00",
-    "f567f7041bf115a5": "2026-12-15T15:34:19.638481+00:00"
+    "f567f7041bf115a5": "2026-12-15T15:34:19.638481+00:00",
+    "e4d6a30d83226b88": "2026-12-16T06:48:25.987669+00:00"
   },
   "published": [
     {
@@ -503,8 +505,29 @@
         "external_link": "https://facebook.com/1475211612347241_122114178939564179"
       },
       "published_at": "2026-12-15T15:34:19.638481+00:00"
+    },
+    {
+      "topic": "Why keeping a done list beats a to-do list",
+      "title": "Done List Wins: Why It Outshines To-Do Lists",
+      "format": "two_minute_challenge",
+      "layout": "split_timeline",
+      "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261216-064825/reel_20261216-064634_0.mp4",
+      "publish_status": "published",
+      "post_link": "https://facebook.com/1475211612347241_122114413323564179",
+      "buffer_response": {
+        "post": {
+          "id": "6b22343d1052e0dcc42221d7",
+          "text": "What’s your biggest win of the day? #DoneList #ProductivityTips #SuccessMindset\n\nNote: Voiceover and visuals were created with AI assistance.",
+          "dueAt": "2026-12-16T06:48:29.747Z",
+          "status": "sent",
+          "externalLink": "https://facebook.com/1475211612347241_122114413323564179"
+        },
+        "outcome": "published",
+        "external_link": "https://facebook.com/1475211612347241_122114413323564179"
+      },
+      "published_at": "2026-12-16T06:48:25.987669+00:00"
     }
   ],
-  "last_format": "myth_vs_fact",
-  "last_layout": "minimal_diagram"
+  "last_format": "two_minute_challenge",
+  "last_layout": "split_timeline"
 }
