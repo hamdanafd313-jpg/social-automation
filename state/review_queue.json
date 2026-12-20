@@ -197,5 +197,17 @@
       "DW"
     ],
     "queued_at": "2026-12-16T17:18:42.106139+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+    "sources": [
+      "Reuters",
+      "Al Jazeera English"
+    ],
+    "queued_at": "2026-12-20T00:10:19.339754+00:00"
   }
 ]
