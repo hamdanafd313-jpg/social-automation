@@ -247,5 +247,17 @@
       "NPR"
     ],
     "queued_at": "2026-12-20T06:44:19.906324+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:deaths",
+    "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+    "link": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+    "sources": [
+      "DW",
+      "France 24"
+    ],
+    "queued_at": "2026-12-20T10:53:35.048550+00:00"
   }
 ]
