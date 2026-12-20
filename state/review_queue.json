@@ -222,5 +222,18 @@
       "Al Jazeera English"
     ],
     "queued_at": "2026-12-20T01:13:02.753569+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:violence",
+    "title": "Anti-govt protests erupt in Israel",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+    "sources": [
+      "Al Jazeera English",
+      "DW",
+      "France 24"
+    ],
+    "queued_at": "2026-12-20T03:59:54.138650+00:00"
   }
 ]
