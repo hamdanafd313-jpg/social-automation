@@ -209,5 +209,18 @@
       "Al Jazeera English"
     ],
     "queued_at": "2026-12-20T00:10:19.339754+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Three people survive strike on drug boat in Pacific, US military says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+    "sources": [
+      "Reuters",
+      "Reuters",
+      "Al Jazeera English"
+    ],
+    "queued_at": "2026-12-20T01:13:02.753569+00:00"
   }
 ]
