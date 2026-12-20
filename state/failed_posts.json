@@ -578,5 +578,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261220-113049/short_20261220-112752_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-20T11:30:56.053521+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "US Senate Bans Sexual Relations Between Members and Staff",
+    "caption": "US Senate Bans Sexual Relations Between Members and Staff\nThe US Senate has adopted a formal ethics rule prohibiting sexual relations between senators and their staff members.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5), AP News (https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0YyXzgzZ0w3WXhVLUJndUhBeTVGaXVHMm9tRTMyT253Q0hRM24yT0liSTVINTdVMU82bkc1am1jb2ZPdmpsZGRWNnFVVlJpU2pfMnZ0eElKOElmUjVuN1l4RFZPT0FrOFAtTF9WLXVPTWl3Tm1vNS1LdzhXdjR6cFhyNEdlSHluczQydWpQTk1vazU3?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#USPolitics #SenateEthics #CapitolHill #UnitedStates #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261220-160128/short_20261220-155737_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-20T16:01:34.646440+00:00"
   }
 ]

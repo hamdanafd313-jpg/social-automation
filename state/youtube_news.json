@@ -80,8 +80,10 @@
     "411a6f3bd658d10f",
     "411fb2c77434a8e9",
     "41be9522245ac1d4",
+    "41cdd858f62aec30",
     "41d30bc88ec68c6e",
     "424c38b3b4e62838",
+    "42d146c21847e1a5",
     "42e318aa907ec237",
     "44d21596f95346a1",
     "44d4211db21aa420",
@@ -307,6 +309,6 @@
     "fcca31b4935325b9",
     "fe4b3558e52e11bb"
   ],
-  "last_format": "breaking_update",
-  "last_layout": "map_focus"
+  "last_format": "explainer",
+  "last_layout": "headline_card"
 }
