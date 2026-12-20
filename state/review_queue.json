@@ -235,5 +235,17 @@
       "France 24"
     ],
     "queued_at": "2026-12-20T03:59:54.138650+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:violence",
+    "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office - AP News",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
+    "sources": [
+      "AP News",
+      "NPR"
+    ],
+    "queued_at": "2026-12-20T06:44:19.906324+00:00"
   }
 ]
