@@ -678,5 +678,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261221-171431/short_20261221-171017_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-21T17:14:38.815256+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Macron visits Lebanon as UN peacekeepers withdraw",
+    "caption": "Macron visits Lebanon as UN peacekeepers withdraw\nFrench President Emmanuel Macron visits UN peacekeepers in Lebanon amid tensions with Hezbollah and UNIFIL withdrawal.\n\nSource: Al Jazeera English (https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss), France 24 (https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Lebanon #UNIFIL #France #Hezbollah #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261221-175741/short_20261221-175405_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-21T17:57:47.915652+00:00"
   }
 ]
