@@ -668,5 +668,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261221-162320/short_20261221-161933_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-21T16:23:30.734254+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "UK Life Sentence Stuns, Echoing French Horror",
+    "caption": "UK Life Sentence Stuns, Echoing French Horror\nBritish councilor sentenced to life for drugging and raping wife, case mirrors French Gisèle Pelicot case.\n\nSource: France 24 (https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence), The Guardian (https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#UK #UKCourt #ConsentLaws #GisèlePelicot #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261221-171431/short_20261221-171017_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-21T17:14:38.815256+00:00"
   }
 ]
