@@ -70,6 +70,7 @@
     "36ccd83c76977b0d",
     "38d727c0c4f1d6b4",
     "392e1d9027acff5c",
+    "399252cc285eafbb",
     "3bfdd720a88962b9",
     "3c211a2f3fbaceb2",
     "3c5de64275b5824f",
@@ -315,8 +316,9 @@
     "fc9ec107657a1121",
     "fcc8e5c3960e0d7b",
     "fcca31b4935325b9",
-    "fe4b3558e52e11bb"
+    "fe4b3558e52e11bb",
+    "fedfd229f74c8f72"
   ],
-  "last_format": "explainer",
-  "last_layout": "headline_card"
+  "last_format": "timeline",
+  "last_layout": "split_timeline"
 }
