@@ -618,5 +618,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261221-043440/short_20261221-043129_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-21T04:34:47.040447+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Frankie Valli, Four Seasons Legend, Dies at 92",
+    "caption": "Frankie Valli, Four Seasons Legend, Dies at 92\nIconic singer Frankie Valli dies at 92, remembered for soaring falsetto and cultural impact.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5), AP News (https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#FrankieValli #TheFourSeasons #Music #UnitedStates #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261221-063912/short_20261221-063637_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-21T06:39:19.787220+00:00"
   }
 ]
