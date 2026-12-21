@@ -658,5 +658,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261221-153650/short_20261221-153230_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-21T15:36:57.828732+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Libya’s Military Power Shift: Haftar's Son Takes Helm",
+    "caption": "Libya’s Military Power Shift: Haftar's Son Takes Helm\nLibya leadership change, Khalifa Haftar, Saddam Haftar, eastern NLA, military transition\n\nSource: Reuters (https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5), France 24 (https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Libya #MiddleEast #Military #Haftar #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261221-162320/short_20261221-161933_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-21T16:23:30.734254+00:00"
   }
 ]
