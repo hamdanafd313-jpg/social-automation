@@ -137,6 +137,7 @@
     "63f4da7775ed2ea8",
     "66f7cac8cee0424d",
     "6837d365fe165f2c",
+    "68782def47747d06",
     "68bc3603307a096f",
     "697a434cef248c09",
     "69e2321c98ed5df7",
@@ -237,6 +238,7 @@
     "a8efdba41f80b0f7",
     "a9584b271e789409",
     "a99f9a4d98513e2d",
+    "aafd74b16c103cd4",
     "ab09e2ef6a53f7ba",
     "ab30aa5824c51f7d",
     "adf1e5beb8bf7d15",
@@ -338,6 +340,6 @@
     "fe4b3558e52e11bb",
     "fedfd229f74c8f72"
   ],
-  "last_format": "timeline",
-  "last_layout": "split_timeline"
+  "last_format": "three_things",
+  "last_layout": "minimal_diagram"
 }
