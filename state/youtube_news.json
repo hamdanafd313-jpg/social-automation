@@ -333,10 +333,12 @@
     "f241d37e88181195",
     "f4f8f643e3d5047d",
     "f4fbd68c87a96eae",
+    "f5912a9c6ca03c55",
     "f704d4c690ef349d",
     "f84c0558bb4c2499",
     "f87b333dea7be4ac",
     "f890a13297c7ee47",
+    "f99c1c171b782648",
     "fc9ec107657a1121",
     "fcc8e5c3960e0d7b",
     "fcca31b4935325b9",
@@ -344,6 +346,6 @@
     "fe4b3558e52e11bb",
     "fedfd229f74c8f72"
   ],
-  "last_format": "explainer",
-  "last_layout": "headline_card"
+  "last_format": "timeline",
+  "last_layout": "split_timeline"
 }
