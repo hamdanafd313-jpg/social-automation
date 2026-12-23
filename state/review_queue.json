@@ -272,5 +272,17 @@
       "DW"
     ],
     "queued_at": "2026-12-21T06:39:19.788554+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+    "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "sources": [
+      "Al Jazeera English",
+      "DW"
+    ],
+    "queued_at": "2026-12-23T00:53:52.744543+00:00"
   }
 ]
