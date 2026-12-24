@@ -778,5 +778,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261224-054618/short_20261224-054352_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-24T05:46:24.424353+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "US-China Trade Truce Extended to 2027",
+    "caption": "US-China Trade Truce Extended to 2027\nUS, China, trade truce, June 2024, economic stability\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#US-China #Trade #USForeignPolicy #China #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261224-063331/short_20261224-063016_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-24T06:33:37.261300+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "South Korean Students Protest Supreme Court Ousting",
+    "caption": "South Korean Students Protest Supreme Court Ousting\nStudents rally in Seoul against Supreme Court chief justice removal, Democratic Party, judicial independence, South Korea political turmoil\n\nSource: AP News (https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVW1QMEwzSjFtX2Eyd1hwOC1TLWhqZmpVYzJqUy1BQUpiRDlKWXRrSGY2RmswLVBEQ0Q0eFFwX01tODNFV2tPQVBrT0hJZ0ducE9UVGd6N0JYZU45eDVidFRibTJiS2JJUzk2UFMzcDhwek9Vcy03Y3pvSWxrMEh5c2hNR2owamJVWHNONTc5ZXpUcDlzbFJodXBDUERzZmFsWGpsR2VjUVE?oc=5), Al Jazeera English (https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#SouthKorea #SupremeCourt #JudicialIndependence #StudentProtest #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261224-063611/short_20261224-063343_1.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-24T06:36:35.680648+00:00"
   }
 ]
