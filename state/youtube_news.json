@@ -203,6 +203,7 @@
     "83a0eaab801d0017",
     "83d3c1c5f14edbc9",
     "85270e7ac310d11d",
+    "85acaf813468416d",
     "8603284ce43b608b",
     "880bb6a4e46d6daf",
     "885b27fb9dd62819",
@@ -237,6 +238,7 @@
     "998d6a05c3b6c97b",
     "99c77bf4d93fbdfc",
     "9a0fb2375b9f39fd",
+    "9a37b6bcfd9d844d",
     "9c2177793a9f07cd",
     "9c98ca85f86013a2",
     "9d00e35753f8da37",
@@ -265,6 +267,7 @@
     "ab30aa5824c51f7d",
     "adf1e5beb8bf7d15",
     "af12d36c929ea0e9",
+    "af2b0a79c3d32c60",
     "aff2ae1ed3bcf7af",
     "b04c22336c518e91",
     "b143251a7b56caa7",
@@ -278,6 +281,7 @@
     "b849ed010120364a",
     "b8c1c904934a149f",
     "b9717c1339244501",
+    "ba181f8a26d4e90f",
     "bc436b15e1a952b6",
     "bc5264acf2c1ef7f",
     "bd09c215a52645c4",
@@ -342,6 +346,7 @@
     "e7c97c20e85af1fb",
     "e81bda032918cb64",
     "eac37784687df120",
+    "eb1173fe4861bcda",
     "eb1ef8f7fac10008",
     "eb2301312137b16f",
     "ec1774e8cdf5e9b3",
@@ -372,6 +377,6 @@
     "fedfd229f74c8f72",
     "fee12c07c23c3eca"
   ],
-  "last_format": "explainer",
-  "last_layout": "headline_card"
+  "last_format": "three_things",
+  "last_layout": "minimal_diagram"
 }
