@@ -296,5 +296,29 @@
       "Al Jazeera English"
     ],
     "queued_at": "2026-12-24T11:26:30.841309+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Bangladesh: Hasina plans return despite death sentence",
+    "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+    "sources": [
+      "France 24",
+      "The Guardian"
+    ],
+    "queued_at": "2026-12-24T12:11:35.148301+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:suicide",
+    "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - AP News",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5",
+    "sources": [
+      "AP News",
+      "NPR"
+    ],
+    "queued_at": "2026-12-24T12:11:35.149231+00:00"
   }
 ]
