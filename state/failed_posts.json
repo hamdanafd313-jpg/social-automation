@@ -848,5 +848,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261224-161512/short_20261224-161146_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-24T16:15:19.323522+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Myanmar's 36-Hour Christmas Ceasefire Explained",
+    "caption": "Myanmar's 36-Hour Christmas Ceasefire Explained\nMyanmar military announces 36‑hour ceasefire for Christmas amid ongoing conflict.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0V4ZnJUNjN2YVBYMEtTaTlCaU4yZEVUY1ZiZ2Q2UVc4ajY3WU9GcWpjSnluZll5bEJrcVNMaU9ieVZBX0U4bzJ0TXE3enB6Sk85STlHODVwdTJuYmpuS3VLUUFpLTlySHVLZEpreTVYYS1Rd1llYmxIalhNd0RGSjBvMVpkdXBwM242VmJKeUFjQjN5TDROM3dKbHRVdGI4c25kazVCcGRPSTVxRDQ4UmROMWVFN2M?oc=5), AP News (https://news.google.com/rss/articles/CBMingFBVV95cUxQbV95S2ZZWlZwVmxQSEIwT2J2Q0JkTnJJTWxSa2NHRlQ4UnRsU2hJSDhxdnZPUzRsTnRxZnZOdHVZdGc2SnNmeVl0bnZ5YWNxSklBbjM2N29uR1U4bXVZYU5YRzBsTnZ0MjEyb2ctNFNqazc5SWNtWTdVTF9iWGlwVDkwYkpGQ1FIbVFBclJyZFlyMDk3cFl1WlJJSDhWZw?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Myanmar #Ceasefire #Christmas #Asia #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261225-035343/short_20261225-035052_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-25T03:54:06.795473+00:00"
   }
 ]
