@@ -320,5 +320,17 @@
       "NPR"
     ],
     "queued_at": "2026-12-24T12:11:35.149231+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+    "sources": [
+      "AP News",
+      "Al Jazeera English"
+    ],
+    "queued_at": "2026-12-25T04:41:01.100736+00:00"
   }
 ]
