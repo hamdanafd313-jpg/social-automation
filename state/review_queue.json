@@ -344,5 +344,29 @@
       "The Guardian"
     ],
     "queued_at": "2026-12-26T07:32:56.175300+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
+    "sources": [
+      "Reuters",
+      "DW"
+    ],
+    "queued_at": "2026-12-26T08:21:19.766508+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "Al Jazeera English"
+    ],
+    "queued_at": "2026-12-26T08:21:19.766977+00:00"
   }
 ]
