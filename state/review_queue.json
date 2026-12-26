@@ -380,5 +380,19 @@
       "France 24"
     ],
     "queued_at": "2026-12-26T09:10:55.697918+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+    "sources": [
+      "Reuters",
+      "AP News",
+      "Al Jazeera English",
+      "DW"
+    ],
+    "queued_at": "2026-12-26T09:50:30.320572+00:00"
   }
 ]
