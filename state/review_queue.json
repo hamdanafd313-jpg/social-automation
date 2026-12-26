@@ -332,5 +332,17 @@
       "Al Jazeera English"
     ],
     "queued_at": "2026-12-25T04:41:01.100736+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:violence",
+    "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+    "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+    "sources": [
+      "France 24",
+      "The Guardian"
+    ],
+    "queued_at": "2026-12-26T07:32:56.175300+00:00"
   }
 ]
