@@ -394,5 +394,17 @@
       "DW"
     ],
     "queued_at": "2026-12-26T09:50:30.320572+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "20 women killed in second Nigeria stampede during Christmas food distribution - AP News",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5",
+    "sources": [
+      "AP News",
+      "DW"
+    ],
+    "queued_at": "2026-12-26T19:41:28.779988+00:00"
   }
 ]
