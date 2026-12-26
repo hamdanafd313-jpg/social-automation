@@ -1617,5 +1617,33 @@
       "external_link": null
     },
     "published_at": "2026-12-25T22:48:10.638730+00:00"
+  },
+  {
+    "title": "Kyiv Hit by Missile After Christmas Ceasefire Ends",
+    "caption": "Kyiv Hit by Missile After Christmas Ceasefire Ends\nRussian missile strikes, Kyiv, ceasefire, Ukraine conflict\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Ukraine #Russia #Ceasefire #Kyiv #Shorts",
+    "format": "explainer",
+    "layout": "headline_card",
+    "playlist": "Global Flashpoints: Timelines",
+    "pinned_comment": "Do you think the ceasefire is a genuine pause or a tactic? Share your thoughts.",
+    "sources": [
+      "BBC News",
+      "Al Jazeera English"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261226-023427/short_20261226-023122_0.mp4",
+    "publish_status": "failed",
+    "post_link": "",
+    "buffer_response": {
+      "post": {
+        "id": "6b2f27b69150bd720a80262a",
+        "text": "Kyiv Hit by Missile After Christmas Ceasefire Ends\nRussian missile strikes, Kyiv, ceasefire, Ukraine conflict\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Ukraine #Russia #Ceasefire #Kyiv #Shorts",
+        "dueAt": "2026-12-26T02:34:30.688Z",
+        "status": "error",
+        "externalLink": null
+      },
+      "outcome": "failed",
+      "external_link": null
+    },
+    "published_at": "2026-12-26T02:34:32.184989+00:00"
   }
 ]
