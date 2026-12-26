@@ -368,5 +368,17 @@
       "Al Jazeera English"
     ],
     "queued_at": "2026-12-26T08:21:19.766977+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "17 people killed in landslides and floods in Ecuador",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+    "sources": [
+      "Al Jazeera English",
+      "France 24"
+    ],
+    "queued_at": "2026-12-26T09:10:55.697918+00:00"
   }
 ]
