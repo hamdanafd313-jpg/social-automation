@@ -938,5 +938,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261226-114426/short_20261226-114056_0.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-26T11:44:31.998665+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Kyiv Hit After Christmas Ceasefire: What Now?",
+    "caption": "Kyiv Hit After Christmas Ceasefire: What Now?\nRussia fires missiles at Kyiv after Christmas ceasefire ends – why it matters.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5), AP News (https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5), NPR (https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Russia #Ukraine #Kyiv #Ceasefire #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261226-174427/short_20261226-174104_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-26T17:44:34.138054+00:00"
   }
 ]
