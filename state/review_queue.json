@@ -406,5 +406,17 @@
       "DW"
     ],
     "queued_at": "2026-12-26T19:41:28.779988+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
+    "sources": [
+      "AP News",
+      "NPR"
+    ],
+    "queued_at": "2026-12-27T00:27:47.312184+00:00"
   }
 ]

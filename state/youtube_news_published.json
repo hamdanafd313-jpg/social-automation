@@ -1701,5 +1701,33 @@
       "external_link": null
     },
     "published_at": "2026-12-26T19:46:35.877771+00:00"
+  },
+  {
+    "title": "Beirut Airport Shut: Protests Block Roads, Flights Halted",
+    "caption": "Beirut Airport Shut: Protests Block Roads, Flights Halted\nLebanon's Beirut airport shut as Hezbollah protests block roads during holiday travel rush.\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Beirut #Hezbollah #Lebanon #Airports #Shorts",
+    "format": "breaking_update",
+    "layout": "map_focus",
+    "playlist": "Middle East & Gulf Explained",
+    "pinned_comment": "How will this disruption affect international travel plans for the holiday season?",
+    "sources": [
+      "BBC News",
+      "Al Jazeera English"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261227-002740/short_20261227-002438_0.mp4",
+    "publish_status": "failed",
+    "post_link": "",
+    "buffer_response": {
+      "post": {
+        "id": "6b305b8108ffecf39eb2a06f",
+        "text": "Beirut Airport Shut: Protests Block Roads, Flights Halted\nLebanon's Beirut airport shut as Hezbollah protests block roads during holiday travel rush.\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Beirut #Hezbollah #Lebanon #Airports #Shorts",
+        "dueAt": "2026-12-27T00:27:45.936Z",
+        "status": "error",
+        "externalLink": null
+      },
+      "outcome": "failed",
+      "external_link": null
+    },
+    "published_at": "2026-12-27T00:27:47.309240+00:00"
   }
 ]
