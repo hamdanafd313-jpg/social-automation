@@ -418,5 +418,17 @@
       "NPR"
     ],
     "queued_at": "2026-12-27T00:27:47.312184+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+    "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+    "sources": [
+      "France 24",
+      "The Guardian"
+    ],
+    "queued_at": "2026-12-27T06:46:22.703021+00:00"
   }
 ]
