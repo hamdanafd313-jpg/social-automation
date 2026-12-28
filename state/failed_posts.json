@@ -1018,5 +1018,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261228-120457/short_20261228-120008_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-28T12:05:20.890708+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Hasina Barred at Bangladesh Border, Vows to Try Again",
+    "caption": "Hasina Barred at Bangladesh Border, Vows to Try Again\nSheikh Hasina blocked from Bangladesh entry, death sentence, political crisis in South Asia\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Bangladesh #SheikhHasina #SouthAsia #PoliticalCrisis #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261228-163851/short_20261228-163609_0.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-28T16:38:58.231540+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Serbia's Student-List Victor: A New Era?",
+    "caption": "Serbia's Student-List Victor: A New Era?\nSerbian presidential election, Radomir Saicic, student movement, European Commission, political shift.\n\nSource: France 24 (https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote), The Guardian (https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Serbia #EuropeanUnion #StudentMovement #Politics #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261228-164256/short_20261228-163903_1.mp4",
+    "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "failed_at": "2026-12-28T16:43:02.971613+00:00"
   }
 ]
