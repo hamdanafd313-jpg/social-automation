@@ -479,5 +479,17 @@
       "Dawn"
     ],
     "queued_at": "2026-12-28T02:23:30.042233+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Japan executes 2 death row inmates including 2016 care home killer - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
+    "sources": [
+      "AP News",
+      "Al Jazeera English"
+    ],
+    "queued_at": "2026-12-28T04:24:35.791583+00:00"
   }
 ]
