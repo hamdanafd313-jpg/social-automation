@@ -430,5 +430,30 @@
       "The Guardian"
     ],
     "queued_at": "2026-12-27T06:46:22.703021+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Helicopter crash in Nepal kills all four on board",
+    "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+    "sources": [
+      "Al Jazeera English",
+      "DW"
+    ],
+    "queued_at": "2026-12-28T01:16:43.719593+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "At least 21 killed in Cameroon stadium crush ahead of concert - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
+    "sources": [
+      "Reuters",
+      "Reuters",
+      "France 24"
+    ],
+    "queued_at": "2026-12-28T01:16:43.720211+00:00"
   }
 ]
