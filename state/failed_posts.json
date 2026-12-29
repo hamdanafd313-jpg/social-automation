@@ -1088,5 +1088,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261229-074836/short_20261229-074557_1.mp4",
     "error": "Buffer createPost failed: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
     "failed_at": "2026-12-29T07:48:41.708608+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "MSF Closes South Sudan Clinics After Staff Attacks",
+    "caption": "MSF Closes South Sudan Clinics After Staff Attacks\nMSF shuts clinics in South Sudan after armed staff attacks, six‑week halt sparks healthcare crisis.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMizwFBVV95cUxQeDBlWEpxVWNuazhDc1Z1OHRieVFzeTVYQm1sQWMyckpnNFhTUHhGcFBac2pHalRZb0FXMl85Vmw1NTZsaFhzMVdTdU9ZNTl1NGM1YVh1Z180Y2lGbjV2RnRSbWhrZEFRbWJhd0xseEJtbzJrV3ZDNzkyS2sxUUh3MnNKT2tfbkRCSl93bzlfcDNtSTZlVlFjN2hnSFFkOVhXN0VzNzdOQmxTZlBfNTB5VkRQSzIzNndUalplbExiU3U1YlRaWHd1bFBVc204cFk?oc=5), Al Jazeera English (https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#MSF #SouthSudan #HumanitarianAid #HealthCrisis #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261229-210612/short_20261229-210541_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-29T21:06:17.489903+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Argentina Raises Golden Passport Fee to $500K – What It Means",
+    "caption": "Argentina Raises Golden Passport Fee to $500K – What It Means\nArgentina boosts golden passport fees to $500k, adds residency, amid Milei's investment push.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk?oc=5), Al Jazeera English (https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Argentina #GoldenPassport #Milei #ForeignInvestment #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261229-211023/short_20261229-210625_1.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-29T21:10:27.860374+00:00"
   }
 ]
