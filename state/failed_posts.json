@@ -1108,5 +1108,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261229-211023/short_20261229-210625_1.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2026-12-29T21:10:27.860374+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "US Defends Cuba Strikes Amid UN Debate",
+    "caption": "US Defends Cuba Strikes Amid UN Debate\nU.S. envoy defends Trump’s Cuba strike order at UN, sparking international debate.\n\nSource: Al Jazeera English (https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss), NPR (https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#US #Cuba #UNSecurityCouncil #Trump #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261229-222547/short_20261229-222152_1.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-29T22:26:04.862428+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Has Hasina Finally Crossed the Border?",
+    "caption": "Has Hasina Finally Crossed the Border?\nSheikh Hasina's denied return, political exile, India-Bangladesh relations.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5), Al Jazeera English (https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Bangladesh #India #PoliticalExile #SouthAsia #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261229-223014/short_20261229-222658_2.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-29T22:30:19.228083+00:00"
   }
 ]
