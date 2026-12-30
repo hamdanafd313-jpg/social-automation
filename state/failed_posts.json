@@ -1218,5 +1218,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261230-062435/short_20261230-062154_0.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2026-12-30T06:24:40.693123+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Pope Leo Welcomes New Puppy Max into the Palace",
+    "caption": "Pope Leo Welcomes New Puppy Max into the Palace\nPope Leo, Vatican, new puppy, Habemus canem, Vatican household\n\nSource: Reuters (https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVzU4SmNvc01CcHVHOVBuM0h1Y0EwQ1Z2MDIzMEdVbzRMcFA3RzhaTGVubmJrNWtYclF5akhKRGkxYkIyRUFrNUt3RmxRMzBneVdZVlFacXhpcmc2VmJmUlNpRlp1YzhxNnUzWXBrRkI2ajdzSVgzSl9TYmJUTzh4ZnkzZmZyQkZHQ0RmYUZ3V3h1NTFRcW5haXBkYjhYRVJpWDZUNl9HQnF1UQ?oc=5), AP News (https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Vatican #PopeLeo #Italy #Religion #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261230-084201/short_20261230-084028_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-30T08:42:11.787721+00:00"
   }
 ]
