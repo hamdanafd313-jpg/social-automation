@@ -104,6 +104,7 @@
     "319263160f178b3e",
     "32544598797cfd41",
     "327b9a918c977d87",
+    "331a50e8738f208f",
     "337fdb5d436451fa",
     "33ae7cca3ff04890",
     "340e1b3cd6195719",
@@ -114,6 +115,7 @@
     "3543e58d90772d08",
     "360a32cc8057b5fb",
     "36ccd83c76977b0d",
+    "37015bfb516f78c1",
     "3732f58376c9c438",
     "373f1a60bca5d5a8",
     "38d727c0c4f1d6b4",
@@ -240,9 +242,11 @@
     "71c3cffd11e9ebc8",
     "724eb0b1730b2261",
     "72bab5cdd779f3e8",
+    "72ef2c5be3f0493a",
     "730570ef6084c019",
     "7340d0740c88a4b4",
     "7342a5bb327af01c",
+    "7388d5b5b516895b",
     "738cefd6d0159f35",
     "73e7c353a990d0bb",
     "73f3b16335fa05c1",
@@ -519,6 +523,7 @@
     "f170846b93dd9635",
     "f17ddc6ed7da072b",
     "f241d37e88181195",
+    "f34233462c616d27",
     "f4687d4eea4d5824",
     "f49b0c9f13169ea2",
     "f4f8f643e3d5047d",
@@ -547,6 +552,6 @@
     "fedfd229f74c8f72",
     "fee12c07c23c3eca"
   ],
-  "last_format": "timeline",
-  "last_layout": "split_timeline"
+  "last_format": "breaking_update",
+  "last_layout": "map_focus"
 }
