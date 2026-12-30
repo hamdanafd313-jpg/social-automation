@@ -1278,5 +1278,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261230-145741/short_20261230-145327_1.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2026-12-30T14:57:48.759541+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Somali Remittances at Risk: Trump's Proposed Ban",
+    "caption": "Somali Remittances at Risk: Trump's Proposed Ban\nUS proposes ban on remittances to Somalia, risking $3.1B lifeline for families amid hunger.\n\nSource: AP News (https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2h3eFBuSDVQZFd0RmtJSzZHbDIzOVZXT2tOd3dUT2FNLTB5NnhVMjg4c1ZqVXpVZ3ZWLVg5UFhRODRGbFFULV9vYkRBV0lFN3RielEwWWd5blhtdDlxQ3dJXzVZLUpqanlKZ2QwZ0ZPSkRFaktHMnRjc1FrMjFZdF9YVzVtenduQUZtb3ZGWF9OdkFtTVhZ?oc=5), Al Jazeera English (https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Somalia #UnitedStates #Remittances #Hunger #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261230-194945/short_20261230-194643_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-30T19:49:57.863795+00:00"
   }
 ]
