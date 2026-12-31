@@ -552,5 +552,17 @@
       "DW"
     ],
     "queued_at": "2026-12-31T14:07:03.540215+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "Al Jazeera English"
+    ],
+    "queued_at": "2026-12-31T16:34:05.564244+00:00"
   }
 ]
