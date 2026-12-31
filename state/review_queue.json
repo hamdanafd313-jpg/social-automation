@@ -564,5 +564,17 @@
       "Al Jazeera English"
     ],
     "queued_at": "2026-12-31T16:34:05.564244+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+    "sources": [
+      "Reuters",
+      "DW"
+    ],
+    "queued_at": "2026-12-31T21:16:38.351086+00:00"
   }
 ]
