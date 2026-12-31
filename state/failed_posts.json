@@ -1348,5 +1348,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-131842/short_20261231-131427_1.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2026-12-31T13:18:47.430060+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Turkey Bus Crash Kills 23 on Icy Mountain Highway",
+    "caption": "Turkey Bus Crash Kills 23 on Icy Mountain Highway\nAt least 23 people have died after a tour bus plunged off an icy highway in northeastern Turkey en route to Georgia.\n\nSource: France 24 (https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people), The Guardian (https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Turkey #BusCrash #WinterTravel #RoadSafety #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-141040/short_20261231-140724_1.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-31T14:10:45.791125+00:00"
   }
 ]
