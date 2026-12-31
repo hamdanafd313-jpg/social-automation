@@ -432,6 +432,7 @@
     "bad4cd227016169f",
     "bc2f4d42f29c3c15",
     "bc436b15e1a952b6",
+    "bc453931222e18de",
     "bc5264acf2c1ef7f",
     "bd09c215a52645c4",
     "bd492229d93b6218",
@@ -554,6 +555,7 @@
     "f34233462c616d27",
     "f4687d4eea4d5824",
     "f49b0c9f13169ea2",
+    "f4ac656f86d4cc92",
     "f4f8f643e3d5047d",
     "f4fbd68c87a96eae",
     "f51241f599de5296",
@@ -566,6 +568,7 @@
     "f8800bcb48089224",
     "f890a13297c7ee47",
     "f8a9f9fd9410e657",
+    "f8c5cefe17f1a47c",
     "f8d6e4bf68a9608e",
     "f99c1c171b782648",
     "f9ed4d4533b796e4",
@@ -582,6 +585,6 @@
     "fedfd229f74c8f72",
     "fee12c07c23c3eca"
   ],
-  "last_format": "explainer",
-  "last_layout": "headline_card"
+  "last_format": "timeline",
+  "last_layout": "split_timeline"
 }
