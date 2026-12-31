@@ -1358,5 +1358,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-141040/short_20261231-140724_1.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2026-12-31T14:10:45.791125+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "2027 Fireworks Amid Heightened Security",
+    "caption": "2027 Fireworks Amid Heightened Security\nGlobal fireworks in Sydney & Auckland mark 2027, amid heightened security amid rising tensions.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5), AP News (https://news.google.com/rss/articles/CBMiogFBVV95cUxQdkNnaEpuTWFVa29ndEUwVnFfRVJOcm9JcW5idVd0WWpaS2FsMEJRNHNLRXhfbHRtc1hiTmUyVklWU09HQWtXeHF4elM0U2pCN1BOOTRGRXdodHcycXVVdDdhZkg3WGpjZC05M0NPYzQwQ1FWeE9qQVFmMkVZNEZzX3BNbU91NUh4WEgzMEt2aHM2S2xiRGpTMnNrSVpJcFJLZkE?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Sydney #Auckland #NewYear2027 #Security #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-224034/short_20261231-223743_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-31T22:40:40.780757+00:00"
   }
 ]
