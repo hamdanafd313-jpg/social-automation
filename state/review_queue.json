@@ -527,5 +527,17 @@
       "Al Jazeera English"
     ],
     "queued_at": "2026-12-31T08:49:10.095126+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "sources": [
+      "BBC News",
+      "NPR"
+    ],
+    "queued_at": "2026-12-31T11:26:34.627902+00:00"
   }
 ]
