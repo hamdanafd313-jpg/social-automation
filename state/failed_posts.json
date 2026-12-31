@@ -1308,5 +1308,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261230-203531/short_20261230-203304_1.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2026-12-30T20:35:49.158729+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Trump Bans U.S. Money Transfers to Somalia – What It Means",
+    "caption": "Trump Bans U.S. Money Transfers to Somalia – What It Means\nU.S. ban on money transfers to Somalia, central bank warns of economic impact.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5), Al Jazeera English (https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#USpolicy #Somalia #remittances #sanctions #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-075748/short_20261231-075458_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-31T07:57:56.657119+00:00"
   }
 ]

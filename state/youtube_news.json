@@ -409,6 +409,7 @@
     "b85c017ca0dc4f20",
     "b8a0789482119a6c",
     "b8c1c904934a149f",
+    "b96fe75f94e5ea71",
     "b9717c1339244501",
     "ba181f8a26d4e90f",
     "bad4cd227016169f",
@@ -555,9 +556,10 @@
     "fde7ce3b616a0cec",
     "fe4b3558e52e11bb",
     "fe6ce27fc2726334",
+    "fe97e98266b00c09",
     "fedfd229f74c8f72",
     "fee12c07c23c3eca"
   ],
-  "last_format": "three_things",
-  "last_layout": "minimal_diagram"
+  "last_format": "breaking_update",
+  "last_layout": "map_focus"
 }
