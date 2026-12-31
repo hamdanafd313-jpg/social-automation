@@ -1328,5 +1328,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-121423/short_20261231-121127_0.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2026-12-31T12:14:28.062297+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Hungary Shooting of 9-Year-Old Roma Girl Sparks Outrage",
+    "caption": "Hungary Shooting of 9-Year-Old Roma Girl Sparks Outrage\nA timeline of events following the fatal shooting of a nine-year-old Roma girl in Hungary amid reports of online threats.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5), AP News (https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0kwTGpOdXFlVElLOHZtUHdrd0RWREFER2hEWXkzZG93TTYtRy0tOGdWenlkV1FwS0dNcnZkRkVnNkJpZkVIblc3RHVwY3gwSnUzUzdKWXNwTS1iTEE3ZWNQUEQwYUIxc0psUU9EQWlEQThaakhMUFlqai1yUUNmTHJibnRqRGY5T3c3aDZIbXdkb0I1M3BXSUo0T3F4R24zNHZ2UQ?oc=5), Al Jazeera English (https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Hungary #Europe #RomaCommunity #HumanRights #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-131344/short_20261231-130917_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-31T13:14:02.824796+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Trump Mulls New Iran Strikes, Oil Soars – What Next?",
+    "caption": "Trump Mulls New Iran Strikes, Oil Soars – What Next?\nTrump considers Iran strikes, oil prices jump, global security tense.\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss), Al Jazeera English (https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Iran #US #Oil #MiddleEast #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-131842/short_20261231-131427_1.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2026-12-31T13:18:47.430060+00:00"
   }
 ]
