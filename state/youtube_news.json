@@ -69,6 +69,7 @@
     "1dacd9cec0a72d68",
     "1e0cc53142a68d24",
     "1eef0a35180bfe8f",
+    "1f845129af5b4c79",
     "1fce51451e9b8508",
     "2028e47db18aac36",
     "20ec5dd9a2b3cb65",
@@ -270,6 +271,7 @@
     "738cefd6d0159f35",
     "73e7c353a990d0bb",
     "73f3b16335fa05c1",
+    "740fa1b6f57a3617",
     "742ee69a403a0a93",
     "75931d97bfc42d0d",
     "75aadb04d836c5e9",
@@ -307,6 +309,7 @@
     "8047d01a5a546129",
     "8049639e90f7ae91",
     "8126d9ca4f20eda2",
+    "81d55863015c0118",
     "81dea78387be2d3c",
     "82716438b3df5be0",
     "82b860fabe05be92",
@@ -419,6 +422,7 @@
     "af6d0701498272e2",
     "aff2ae1ed3bcf7af",
     "b04c22336c518e91",
+    "b0f7b62fd3d2ad2e",
     "b143251a7b56caa7",
     "b1ba9af4bb974d8f",
     "b1df9eba043efe75",
@@ -599,6 +603,6 @@
     "fedfd229f74c8f72",
     "fee12c07c23c3eca"
   ],
-  "last_format": "breaking_update",
-  "last_layout": "map_focus"
+  "last_format": "timeline",
+  "last_layout": "split_timeline"
 }

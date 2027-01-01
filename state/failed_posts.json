@@ -1438,5 +1438,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270101-154609/short_20270101-154438_1.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2027-01-01T15:46:14.132860+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Pope Leo XIV Calls for Peace Amid Power Worship",
+    "caption": "Pope Leo XIV Calls for Peace Amid Power Worship\nPope Leo XIV urges global peace, criticizes worship of power and tech progress.\n\nSource: DW (https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf), NPR (https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#PopeLeoXIV #Peace #USA #Europe #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270101-163423/short_20270101-163045_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2027-01-01T16:34:28.712545+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "US Raises Tariffs on Canadian Vehicles: Trade War Escalates",
+    "caption": "US Raises Tariffs on Canadian Vehicles: Trade War Escalates\nU.S. tariffs on Canadian vehicles spark trade conflict, affecting North American automotive industry.\n\nSource: DW (https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf), France 24 (https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#US #Canada #Trade #Automotive #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270101-163854/short_20270101-163458_1.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2027-01-01T16:39:14.151049+00:00"
   }
 ]
