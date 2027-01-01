@@ -428,6 +428,27 @@ def fetch_article_text(url: str, max_chars: int = 3500) -> str:
         return ""
 
 
+def _normalize_scene(scene: Any, fallback_title: str = "News update") -> dict[str, str] | None:
+    """Normalize LLM scene output so downstream code always receives a dictionary."""
+    if isinstance(scene, str):
+        narration = scene.strip()
+        image_prompt = fallback_title
+    elif isinstance(scene, dict):
+        narration = str(scene.get("narration", "") or "").strip()
+        image_prompt = str(
+            scene.get("image_prompt", "") or scene.get("visual_prompt", "") or fallback_title
+        ).strip()
+    else:
+        return None
+
+    if not narration:
+        return None
+    return {
+        "narration": narration,
+        "image_prompt": image_prompt or fallback_title,
+    }
+
+
 def generate_news_script(
     cluster: list[dict[str, Any]],
     article_texts: list[str],
@@ -495,6 +516,18 @@ def generate_news_script(
     if not isinstance(script, dict) or not script.get("scenes"):
         raise ValueError(f"Invalid LLM script output for {unique_sources[0]['title']}")
 
+    raw_scenes = script.get("scenes", [])
+    if isinstance(raw_scenes, (str, dict)):
+        raw_scenes = [raw_scenes]
+    normalized_scenes = [
+        scene
+        for raw_scene in raw_scenes
+        if (scene := _normalize_scene(raw_scene, str(script.get("title", unique_sources[0]["title"]))))
+        is not None
+    ]
+    if not normalized_scenes:
+        raise ValueError(f"LLM returned no usable scenes for {unique_sources[0]['title']}")
+
     title = str(script.get("title", unique_sources[0]["title"]))[:69].strip()
     keywords_line = str(script.get("keywords_line", title)).strip()
     tags = [str(t).lstrip("#").strip() for t in script.get("tags", ["WorldNews", "Security", "Explained"])][:5]
@@ -523,7 +556,7 @@ def generate_news_script(
         "pinned_comment": pinned_comment,
         "format": script_format,
         "layout": visual_layout,
-        "scenes": script["scenes"],
+        "scenes": normalized_scenes,
         "sources": unique_sources,
     }
 
@@ -660,12 +693,16 @@ def run(dry_run: bool = False, max_stories: int = 4) -> list[dict[str, str]]:
         work_dir.mkdir(parents=True, exist_ok=True)
 
         video_scenes: list[dict[str, Any]] = []
-        for s_idx, scene in enumerate(script["scenes"]):
-            narration = str(scene.get("narration", "")).strip()
+        for s_idx, raw_scene in enumerate(script["scenes"]):
+            scene = _normalize_scene(raw_scene, primary["title"])
+            if scene is None:
+                logger.warning("Skipping invalid scene %d for story: %s", s_idx, primary["title"])
+                continue
+            narration = scene["narration"]
             img_prompt = (
                 f"minimalist flat vector {chosen_layout.replace('_', ' ')}, "
                 "clean geometric shapes, no realistic photos, no real people, no faces, "
-                + str(scene.get("image_prompt", primary["title"]))
+                + scene["image_prompt"]
             )
             audio_path, timestamps = synthesize(
                 narration,
