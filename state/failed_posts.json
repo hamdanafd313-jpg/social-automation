@@ -1408,5 +1408,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270101-095353/short_20270101-095052_1.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2027-01-01T09:54:09.181585+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Pope Urges Against 'Worship of Power' in New Year Speech",
+    "caption": "Pope Urges Against 'Worship of Power' in New Year Speech\nPope Leo warns of power worship, tech progress, global peace – key message from New Year's homily.\n\nSource: Reuters (https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5), Al Jazeera English (https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#PopeLeo #NewYearSpeech #Vatican #PowerEthics #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270101-140317/short_20270101-140016_1.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2027-01-01T14:03:22.470519+00:00"
   }
 ]

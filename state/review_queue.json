@@ -576,5 +576,17 @@
       "DW"
     ],
     "queued_at": "2026-12-31T21:16:38.351086+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+    "link": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+    "sources": [
+      "France 24",
+      "The Guardian"
+    ],
+    "queued_at": "2027-01-01T13:59:06.919154+00:00"
   }
 ]
