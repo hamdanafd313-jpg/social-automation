@@ -1378,5 +1378,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20261231-231748/short_20261231-231515_0.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2026-12-31T23:17:54.603771+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Kashmir Avalanche: 30 Dead, Rescue in Heavy Snow",
+    "caption": "Kashmir Avalanche: 30 Dead, Rescue in Heavy Snow\nAvalanche in Kashmir kills at least 30, heavy snowfall hampers rescue, Gurez Valley near Line of Control.\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss), DW (https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Kashmir #Avalanche #MountainRescue #India #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270101-080207/short_20270101-075945_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2027-01-01T08:02:12.074243+00:00"
   }
 ]
