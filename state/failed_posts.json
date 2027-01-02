@@ -1508,5 +1508,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270102-020009/short_20270102-015707_0.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2027-01-02T02:00:16.386792+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "US- Israel Strike Iran: What’s Next?",
+    "caption": "US- Israel Strike Iran: What’s Next?\nU.S. and Israel launch strikes on Iran, triggering Iranian retaliation amid escalating Middle East tensions.\n\nSource: France 24 (https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran), NPR (https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#USA #Israel #Iran #MiddleEast #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270102-024558/short_20270102-024335_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2027-01-02T02:46:04.637185+00:00"
   }
 ]
