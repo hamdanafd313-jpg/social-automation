@@ -237,6 +237,7 @@
     "5d875bf496bfb2ab",
     "5dbf9582eadef5c5",
     "5e27a83c7d2e2ad1",
+    "5e2bd7be552b02a5",
     "5e66e62414e3a334",
     "5e6d8c27b1eeb626",
     "5e84e864a89b6deb",
@@ -545,6 +546,7 @@
     "dfa4a0be2a84aa20",
     "dfe6d1b55be1e301",
     "e045d7cc4011594e",
+    "e0645c39d77340f5",
     "e134bd6720434fb3",
     "e1daa974cefeae4f",
     "e24ed3e1e6d9c4fc",
@@ -568,6 +570,7 @@
     "e8b8ec1d58364c2b",
     "e9c9cfa8fb8a3d44",
     "eac37784687df120",
+    "eb084ff4a59d6305",
     "eb1173fe4861bcda",
     "eb1ef8f7fac10008",
     "eb2301312137b16f",
@@ -600,6 +603,7 @@
     "f60520caf50bc53d",
     "f704d4c690ef349d",
     "f77cd1968c74e34d",
+    "f80f7188c6068d37",
     "f84c0558bb4c2499",
     "f87b333dea7be4ac",
     "f8800bcb48089224",
@@ -623,6 +627,6 @@
     "fedfd229f74c8f72",
     "fee12c07c23c3eca"
   ],
-  "last_format": "explainer",
-  "last_layout": "headline_card"
+  "last_format": "three_things",
+  "last_layout": "minimal_diagram"
 }

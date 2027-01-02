@@ -1528,5 +1528,25 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270102-033307/short_20270102-033024_0.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2027-01-02T03:33:22.377644+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "US Drops MOAB on Iranian Island—What Happens Next?",
+    "caption": "US Drops MOAB on Iranian Island—What Happens Next?\nUS MOAB, Iran, Middle East, military strike, geopolitical tension\n\nSource: Reuters (https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk1XYnZWQ3hxVDBRVktKYlRZUTRqT0llZVZMaHo2NGs2R3hOSVlPb25Od2pzUkJqVmlabC1COFpkY1V2YjQxMWRCUVJMdlBwckRvRFJsa3h4QXVmQmpjWjZqbFZ3dTFYcFJHODJKLS1vQ3BwenEyTWRpQUQ1UFpzRlN2VFU4LWZOQ3pMSEpzMnd5ODVvT3BONWotdHpMUDlOSXJqV2xYS0ttOUxw?oc=5), AP News (https://news.google.com/rss/articles/CBMimgFBVV95cUxPck5CRW9VaWFlZTJuUmRQSDMydFJ2MHc2X080LU9TTnNheHhkeXZXVklGTUNvWHNNdzRhb2R4LVN6emJRNUZBTEZReGlsWmJXeVpCWHk5ZXZ3UWJOQXRON3VoclVPX3lGU0loQUlRU2pNTmZRQVM3WDg4aUdvX3U3bTNQUmxwTmxJMlIyOFVhZjBsRW43NzRkMEZB?oc=5). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#US #Iran #MiddleEast #MOAB #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270102-175632/short_20270102-175352_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2027-01-02T17:56:54.473833+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "MOAB Strikes Iran’s Farsi Island – First Use in Decade",
+    "caption": "MOAB Strikes Iran’s Farsi Island – First Use in Decade\nUS uses powerful MOAB bomb on Iranian Farsi Island—first combat use in a decade, sparking international debate.\n\nSource: BBC News (https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss), DW (https://www.dw.com/en/us-strikes-in-iran-what-to-know-about-the-mother-of-all-bombs/a-80336094?maca=en-rss-en-all-1573-rdf). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#US #Iran #MOAB #FarsiIsland #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270102-180142/short_20270102-175751_1.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2027-01-02T18:01:59.637621+00:00"
   }
 ]
