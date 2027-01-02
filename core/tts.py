@@ -1,4 +1,4 @@
-"""Text-to-speech using edge-tts with word-level timestamp extraction."""
+"""Text-to-speech using Edge TTS with a Google TTS fallback."""
 
 from __future__ import annotations
 
@@ -45,7 +45,11 @@ async def synthesize_async(
     max_retries: int = 3,
     backoff_base: float = 2.0,
 ) -> tuple[Path, list[dict[str, Any]]]:
-    """Generate an MP3 file and word-level timestamps asynchronously with retries."""
+    """Generate MP3 audio; fall back to gTTS if Edge TTS is unavailable.
+
+    gTTS does not expose word-boundary events. An empty timestamp list is
+    intentional: core.video estimates caption timings from the audio duration.
+    """
     if not text.strip():
         raise ValueError("TTS input text must not be empty.")
 
@@ -66,16 +70,40 @@ async def synthesize_async(
                         entry = parse_word_boundary(chunk)
                         if entry is not None:
                             timestamps.append(entry)
-            return out, timestamps
+            if out.exists() and out.stat().st_size:
+                return out, timestamps
+            raise RuntimeError("Edge TTS returned an empty audio file.")
         except Exception as exc:
             last_exc = exc
+            try:
+                out.unlink(missing_ok=True)
+            except OSError:
+                pass
             if attempt < max_retries - 1:
                 wait_s = backoff_base ** attempt
-                logger.warning("edge-tts attempt %d failed (%s); retrying in %.1fs", attempt + 1, exc, wait_s)
+                logger.warning(
+                    "edge-tts attempt %d failed (%s); retrying in %.1fs",
+                    attempt + 1, exc, wait_s,
+                )
                 await asyncio.sleep(wait_s)
-            else:
-                raise
-    raise RuntimeError(f"edge-tts failed: {last_exc}")
+
+    logger.warning("Edge TTS unavailable after %d attempts; trying gTTS fallback: %s", max_retries, last_exc)
+    try:
+        from gtts import gTTS
+
+        await asyncio.to_thread(gTTS(text=text, lang="en", slow=False).save, str(out))
+        if not out.exists() or not out.stat().st_size:
+            raise RuntimeError("gTTS returned an empty audio file.")
+        logger.info("TTS fallback succeeded using gTTS; caption timings will be estimated.")
+        return out, []
+    except Exception as fallback_exc:
+        try:
+            out.unlink(missing_ok=True)
+        except OSError:
+            pass
+        raise RuntimeError(
+            f"Both Edge TTS and gTTS failed. Edge TTS error: {last_exc}; gTTS error: {fallback_exc}"
+        ) from fallback_exc
 
 
 def synthesize(
@@ -85,7 +113,7 @@ def synthesize(
     voice: str = DEFAULT_VOICE,
     rate: str = "+0%",
 ) -> tuple[Path, list[dict[str, Any]]]:
-    """Synchronous wrapper for edge-tts synthesis returning (mp3_path, word_timestamps)."""
+    """Synchronous wrapper for TTS synthesis returning (mp3_path, word_timestamps)."""
     return asyncio.run(
         synthesize_async(text, output_path, voice=voice, rate=rate)
     )
