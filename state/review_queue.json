@@ -600,5 +600,18 @@
       "AP News"
     ],
     "queued_at": "2027-01-02T04:22:55.103885+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "Nearly 100 people killed in US and Israeli strikes on Iran Saturday, health ministry says - AP News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+    "sources": [
+      "AP News",
+      "France 24",
+      "France 24"
+    ],
+    "queued_at": "2027-01-02T11:51:50.341509+00:00"
   }
 ]
