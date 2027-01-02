@@ -1518,5 +1518,15 @@
     "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270102-024558/short_20270102-024335_0.mp4",
     "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "failed_at": "2027-01-02T02:46:04.637185+00:00"
+  },
+  {
+    "channel_id": "6b13ed638541f09ecb54428c",
+    "service": "youtube",
+    "mode": "now",
+    "title": "Ukraine New Year's Ceasefire: 48 Hours of Peace",
+    "caption": "Ukraine New Year's Ceasefire: 48 Hours of Peace\nRussia‑Ukraine ceasefire, holiday pause, prisoner swap, war updates, peace brief\n\nSource: AP News (https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5), NPR (https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire). Summary written by AI.\nWe update if facts change.\nAltered or synthetic content: AI-generated voiceover and flat illustrative visuals.\n\n#Russia #Ukraine #Ceasefire #Europe #Shorts",
+    "video_url": "https://github.com/hamdanafd313-jpg/social-automation/releases/download/media-20270102-033307/short_20270102-033024_0.mp4",
+    "error": "Buffer createPost failed: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "failed_at": "2027-01-02T03:33:22.377644+00:00"
   }
 ]
