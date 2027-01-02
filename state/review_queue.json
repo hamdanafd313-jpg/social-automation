@@ -588,5 +588,17 @@
       "The Guardian"
     ],
     "queued_at": "2027-01-01T13:59:06.919154+00:00"
+  },
+  {
+    "channel": "youtube_news",
+    "type": "review",
+    "reason": "blocklist:killed",
+    "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+    "sources": [
+      "Reuters",
+      "AP News"
+    ],
+    "queued_at": "2027-01-02T04:22:55.103885+00:00"
   }
 ]
