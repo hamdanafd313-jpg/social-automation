@@ -1,6 +1,7 @@
 {
   "seen_ids": [
     "0008758a5b1db17e",
+    "010db3a530e9b6d4",
     "01e97fa77cd728cf",
     "02b035ffe16f6589",
     "036b01a16e3615e6",
@@ -509,6 +510,7 @@
     "d57f930f19e6c1af",
     "d589b0cf785dd8df",
     "d58d899056ffd285",
+    "d59ac4782f55dec8",
     "d62276bd6bc72c80",
     "d6b22e950c8efe26",
     "d76cc8928e819185",
@@ -560,6 +562,7 @@
     "ec1774e8cdf5e9b3",
     "ec1b392f11bb8cf8",
     "ec948d0ec139cda2",
+    "edaeb5ad09b4a9d6",
     "edb237f24ecc0a98",
     "ede6934d012aa4ad",
     "eec09be0a48dd2d1",
@@ -588,6 +591,7 @@
     "f84c0558bb4c2499",
     "f87b333dea7be4ac",
     "f8800bcb48089224",
+    "f88adf4ae3fdb568",
     "f890a13297c7ee47",
     "f8a9f9fd9410e657",
     "f8c5cefe17f1a47c",
@@ -607,6 +611,6 @@
     "fedfd229f74c8f72",
     "fee12c07c23c3eca"
   ],
-  "last_format": "breaking_update",
-  "last_layout": "map_focus"
+  "last_format": "timeline",
+  "last_layout": "split_timeline"
 }
